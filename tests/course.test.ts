@@ -68,3 +68,35 @@ describe('estados de dominio', () => {
     expect(topicState(t, p3, [])).toBe('confirmado')
   })
 })
+
+describe('módulos Vocabulary y Data Analyst English', () => {
+  const mods = MODULES.filter((m) => m.id === 'vocabulary' || m.id === 'da')
+  it('tienen 12 y 10 temas con contenido de estudio', () => {
+    expect(mods.map((m) => m.topics.length)).toEqual([12, 10])
+    for (const t of mods.flatMap((m) => m.topics)) {
+      expect(t.fichas.length, t.id).toBeGreaterThanOrEqual(2)
+      expect(t.antes.length, t.id).toBeGreaterThanOrEqual(3)
+      expect((t.words?.length ?? 0) + (t.phrases?.length ?? 0), t.id).toBeGreaterThanOrEqual(8)
+    }
+  })
+
+  it('cada tema tiene ejercicios en los 3 niveles, suficientes para habilitar la prueba, y 12+ preguntas de prueba válidas', () => {
+    for (const t of mods.flatMap((m) => m.topics)) {
+      for (const l of LEVELS) expect(t.exercises.filter((e) => levelOf(e) === l.key).length, `${t.id} ${l.key}`).toBeGreaterThanOrEqual(3)
+      expect(t.exercises.length, t.id).toBeGreaterThanOrEqual(RULES.exForTest)
+      expect(t.test.length, t.id).toBeGreaterThanOrEqual(12)
+      for (const e of [...t.exercises, ...t.test]) {
+        if (e.kind === 'choice') {
+          expect(e.options.length, e.id).toBe(3)
+          expect(new Set(e.options.map((o) => o.toLowerCase())).size, e.id).toBe(3)
+        }
+        if (e.kind === 'fill') {
+          expect(e.prompt.split('___').length - 1, e.id).toBe(1)
+          expect(e.answers.every(Boolean), e.id).toBe(true)
+        }
+      }
+      const ids = [...t.exercises, ...t.test].map((e) => e.id)
+      expect(new Set(ids).size, t.id).toBe(ids.length)
+    }
+  })
+})
