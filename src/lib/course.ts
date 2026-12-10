@@ -1,13 +1,14 @@
 // Estructura del curso: módulos → temas → (Aprende · Practica en 3 niveles · Demuestra).
 // Misma lógica que la web «Dominio de Datos»: avanzas por dominio, no por días, y ningún módulo bloquea a otro.
-import { daPhrases, exerciseById, grammarTopics, vocabOrder } from '../content'
+import { daPhrases, dialogues, exerciseById, grammarTopics, readings, speakingTasks, vocabOrder, writingTasks } from '../content'
+import { listeningCourse, readWriteCourse, speakingCourse } from '../content/skillsCourse'
 import { daCourse } from '../content/daCourse'
 import { vocabCourse } from '../content/vocabCourse'
 import { grammarCourse1 } from '../content/grammarCourse1'
 import { grammarCourse2 } from '../content/grammarCourse2'
-import type { Attempt, DaPhrase, Exercise, Ficha, GrammarCourse, Level, Profile, Skill, TestResult, TopicRecord, VocabWord, WordTopicSrc } from '../types'
+import type { Attempt, DaPhrase, Exercise, ExerciseMedia, Ficha, GrammarCourse, Level, Profile, Skill, TestResult, TopicRecord, MediaTopicSrc, VocabWord, WordTopicSrc } from '../types'
 import type { IconName } from '../components/icons'
-import { buildWordTopic } from './generate'
+import { buildMediaTopic, buildWordTopic, type MediaItem } from './generate'
 import { parseExercises } from './parse'
 
 export type LevelKey = 'guiado' | 'practica' | 'reto'
@@ -47,6 +48,10 @@ export interface Topic {
   words?: VocabWord[]
   phrases?: DaPhrase[]
   links?: { href: string; label: string }[]
+  /** Audio y/o texto que acompaña a cada ejercicio (por id). */
+  media?: Record<string, ExerciseMedia>
+  /** Diálogos, role-plays, lecturas y escrituras del tema, para trabajarlos completos. */
+  items?: MediaItem[]
 }
 
 export interface Module {
@@ -82,8 +87,18 @@ const wordTopics = (list: WordTopicSrc[], moduleId: string, skill: Skill): Topic
 const vocabulary = wordTopics(vocabCourse, 'vocabulary', 'vocabulary')
 const dataEnglish = wordTopics(daCourse, 'da', 'vocabulary')
 
+const content = { dialogues, readings, speaking: speakingTasks, writing: writingTasks }
+const mediaTopics = (list: MediaTopicSrc[], moduleId: string, skill: Skill): Topic[] =>
+  list.map((src, i) => {
+    const { dialogues: _d, speaking: _s, readings: _r, writing: _w, ...meta } = src
+    return { ...meta, ...buildMediaTopic(src, content), n: i + 1, moduleId, skill }
+  })
+const listening = mediaTopics(listeningCourse, 'listening', 'listening')
+const speaking = mediaTopics(speakingCourse, 'speaking', 'speaking')
+const readWrite = mediaTopics(readWriteCourse, 'readwrite', 'reading')
+
 // Las preguntas de las pruebas también vuelven como tarjetas de repaso si las fallas.
-for (const t of [...grammar, ...vocabulary, ...dataEnglish])
+for (const t of [...grammar, ...vocabulary, ...dataEnglish, ...listening, ...speaking, ...readWrite])
   for (const e of [...t.exercises, ...t.test]) exerciseById[e.id] ??= { exercise: e, skill: t.skill, topicId: t.id }
 
 export const MODULES: Module[] = [
@@ -116,9 +131,9 @@ export const MODULES: Module[] = [
     es: 'Comprensión auditiva y pronunciación',
     icon: 'listening',
     sk: 'listening',
-    intro: 'Diálogos de la vida diaria y del trabajo con dictado y shadowing (escuchar y repetir), para entender y que te entiendan.',
-    topics: [],
-    soon: { note: 'Este módulo se ordena en temas en una próxima etapa. Mientras tanto:', links: [{ href: '#/practice/listening', label: 'Listening Lab (65 diálogos)' }] },
+    intro: `Ocho temas que agrupan los ${dialogues.length} diálogos por situación: presentaciones, oficina, horarios, vida diaria, llamadas, trabajo en curso, el pasado y los planes. En cada tema escuchas y respondes, completas lo que oyes y haces dictado; luego trabajas cada diálogo completo con shadowing.`,
+    topics: listening,
+    links: [{ href: '#/practice/listening', label: `Listening Lab (${dialogues.length} diálogos)` }],
   },
   {
     id: 'speaking',
@@ -126,9 +141,12 @@ export const MODULES: Module[] = [
     es: 'Conversación',
     icon: 'speaking',
     sk: 'speaking',
-    intro: 'Role-plays guiados para presentarte, hacer small talk, explicar tu trabajo y participar en reuniones.',
-    topics: [],
-    soon: { note: 'Este módulo se ordena en temas en una próxima etapa. Mientras tanto:', links: [{ href: '#/practice/speaking', label: 'Speaking Practice (20 role-plays)' }] },
+    intro: `Seis temas con los ${speakingTasks.length} role-plays ordenados por situación: presentarte, tu día y tu trabajo, pedir ayuda, small talk, tu experiencia y la agenda. En cada tema eliges y armas la respuesta correcta y la escribes de oído; después la dices en voz alta en el role-play con micrófono.`,
+    topics: speaking,
+    links: [
+      { href: '#/practice/speaking', label: `Speaking Practice (${speakingTasks.length} role-plays)` },
+      { href: '#/practice/interview', label: 'Simulador de entrevista' },
+    ],
   },
   {
     id: 'readwrite',
@@ -136,15 +154,12 @@ export const MODULES: Module[] = [
     es: 'Lectura y escritura',
     icon: 'reading',
     sk: 'reading',
-    intro: 'Lecturas graduadas y escritura de mensajes y correos de trabajo, con corrección por reglas.',
-    topics: [],
-    soon: {
-      note: 'Este módulo se ordena en temas en una próxima etapa. Mientras tanto:',
-      links: [
-        { href: '#/practice/reading', label: 'Reading Lab (26 lecturas)' },
-        { href: '#/practice/writing', label: 'Writing Lab (17 escrituras)' },
-      ],
-    },
+    intro: `Siete temas que juntan las ${readings.length} lecturas con las ${writingTasks.length} tareas de escritura del mismo tema: sobre ti, correos de trabajo, trabajo remoto, datos y negocio, vida diaria, tu carrera y tus planes. Lees y respondes con el texto a la vista, ordenas oraciones y escribes oraciones modelo; luego redactas tu propio texto en el Writing Lab, con corrección por reglas.`,
+    topics: readWrite,
+    links: [
+      { href: '#/practice/reading', label: `Reading Lab (${readings.length} lecturas)` },
+      { href: '#/practice/writing', label: `Writing Lab (${writingTasks.length} escrituras)` },
+    ],
   },
   {
     id: 'da',

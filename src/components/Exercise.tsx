@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react'
-import type { Attempt, Exercise, Skill } from '../types'
+import type { Attempt, Exercise, ExerciseMedia, Skill } from '../types'
 import { matches, normalize, shuffle } from '../lib/normalize'
 import { useStore } from '../store'
 import { Progress, Speak } from './ui'
@@ -35,7 +35,8 @@ function fullSentence(e: Exercise): string | null {
 }
 
 /** Una pregunta: muestra el ejercicio, valida y explica en español. */
-export function ExerciseView({ ex, onAnswered, audio, hints }: { ex: Exercise; onAnswered: (correct: boolean, given: string) => void; audio?: string; hints?: string[] }) {
+export function ExerciseView({ ex, onAnswered, audio, hints, media }: { ex: Exercise; onAnswered: (correct: boolean, given: string) => void; audio?: string; hints?: string[]; media?: ExerciseMedia }) {
+  const sound = audio ?? media?.audio
   const [shown, setShown] = useState(0)
   const [given, setGiven] = useState('')
   const [picked, setPicked] = useState<number | null>(null)
@@ -70,11 +71,17 @@ export function ExerciseView({ ex, onAnswered, audio, hints }: { ex: Exercise; o
   return (
     <div className="exercise">
       <p className="kind">{ex.kind === 'transform' ? ex.instruction : KIND_ES[ex.kind]}</p>
-      {audio && (
+      {sound && (
         <div className="audio-row">
-          <Speak text={audio} label="Escuchar" />
-          <Speak text={audio} rate={0.65} label="Lento" />
+          <Speak text={sound} label="Escuchar" />
+          <Speak text={sound} rate={0.65} label="Lento" />
         </div>
+      )}
+      {media?.text && (
+        <details className="ctx" open={media.textOpen}>
+          <summary>{media.textTitle ?? 'Texto'}</summary>
+          <div className="ctx-text">{media.text}</div>
+        </details>
       )}
       {ex.kind !== 'order' && <p className="prompt">{ex.prompt}</p>}
 
@@ -184,6 +191,7 @@ export function ExerciseRunner({
   source,
   topicId,
   audioFor,
+  mediaFor,
   onDone,
   doneLabel = 'Terminar',
   skillFor,
@@ -193,6 +201,7 @@ export function ExerciseRunner({
   source: Attempt['source']
   topicId?: string
   audioFor?: (e: Exercise) => string | undefined
+  mediaFor?: (e: Exercise) => ExerciseMedia | undefined
   onDone?: (correct: number, total: number) => void
   doneLabel?: string
   skillFor?: (e: Exercise) => Skill
@@ -250,6 +259,7 @@ export function ExerciseRunner({
         key={ex.id + i}
         ex={ex}
         audio={audioFor?.(ex)}
+        media={mediaFor?.(ex)}
         onAnswered={(ok, given) => {
           setAnswered(true)
           setResults((r) => [...r, ok])

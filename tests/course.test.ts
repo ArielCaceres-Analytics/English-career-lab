@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { LEVELS, levelOf, MODULES, RULES, confirmationAvailable, topicProgress, topicState } from '../src/lib/course'
 import { matches } from '../src/lib/normalize'
+import { dialogues, readings, speakingTasks, writingTasks } from '../src/content'
 import type { Attempt, Profile } from '../src/types'
 
 const grammar = MODULES.find((m) => m.id === 'grammar')!
@@ -94,6 +95,42 @@ describe('módulos Vocabulary y Data Analyst English', () => {
           expect(e.prompt.split('___').length - 1, e.id).toBe(1)
           expect(e.answers.every(Boolean), e.id).toBe(true)
         }
+      }
+      const ids = [...t.exercises, ...t.test].map((e) => e.id)
+      expect(new Set(ids).size, t.id).toBe(ids.length)
+    }
+  })
+})
+
+describe('módulos Listening, Speaking y Reading & Writing', () => {
+  const mods = MODULES.filter((m) => ['listening', 'speaking', 'readwrite'].includes(m.id))
+  const topics = mods.flatMap((m) => m.topics)
+  it('tienen 8, 6 y 7 temas con fichas, ejemplo y material', () => {
+    expect(mods.map((m) => m.topics.length)).toEqual([8, 6, 7])
+    for (const t of topics) {
+      expect(t.fichas.length, t.id).toBeGreaterThanOrEqual(2)
+      expect(t.antes.length, t.id).toBeGreaterThanOrEqual(2)
+      expect(t.items?.length ?? 0, t.id).toBeGreaterThanOrEqual(3)
+    }
+  })
+
+  it('usan cada diálogo, role-play, lectura y escritura exactamente una vez', () => {
+    const hrefs = topics.flatMap((t) => t.items!.map((i) => i.href))
+    expect(new Set(hrefs).size).toBe(hrefs.length)
+    const count = (k: string) => hrefs.filter((h) => h.includes(`/${k}/`)).length
+    expect([count('listening'), count('speaking'), count('reading'), count('writing')]).toEqual([dialogues.length, speakingTasks.length, readings.length, writingTasks.length])
+  })
+
+  it('cada tema tiene los 3 niveles, prueba de 12+ preguntas válidas y audio donde hay que escuchar', () => {
+    for (const t of topics) {
+      for (const l of LEVELS) expect(t.exercises.filter((e) => levelOf(e) === l.key).length, `${t.id} ${l.key}`).toBeGreaterThanOrEqual(3)
+      expect(t.exercises.length, t.id).toBeGreaterThanOrEqual(RULES.exForTest)
+      expect(t.test.length, t.id).toBeGreaterThanOrEqual(12)
+      for (const e of [...t.exercises, ...t.test]) {
+        if (e.kind === 'choice') expect(new Set(e.options.map((o) => o.toLowerCase())).size, e.id).toBe(e.options.length)
+        if (e.kind === 'fill') expect(e.prompt.split('___').length - 1, e.id).toBe(1)
+        if (e.kind === 'transform' || (e.kind === 'fill' && e.prompt.startsWith('🎧'))) expect(t.media?.[e.id]?.audio, e.id).toBeTruthy()
+        if (e.kind === 'transform') expect(e.prompt, e.id).not.toContain(e.answers[0])
       }
       const ids = [...t.exercises, ...t.test].map((e) => e.id)
       expect(new Set(ids).size, t.id).toBe(ids.length)

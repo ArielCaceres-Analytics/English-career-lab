@@ -420,6 +420,7 @@ function ExerciseRow({ t, e, n, solved, open, onOpen, onSolved }: { t: Topic; e:
           <ExerciseView
             key={round}
             ex={e}
+            media={t.media?.[e.id]}
             hints={[t.pista, e.explain]}
             onAnswered={(ok, given) => {
               setLast(ok)
@@ -537,7 +538,7 @@ function MorePractice({ t }: { t: Topic }) {
         </button>
       </div>
     )
-  return <ExerciseRunner key={round} exercises={set} skill={t.skill} source="practice" topicId={t.id} onDone={() => setRound(round + 1)} doneLabel="Otros 10 ejercicios" />
+  return <ExerciseRunner key={round} exercises={set} skill={t.skill} source="practice" topicId={t.id} mediaFor={(e) => t.media?.[e.id]} onDone={() => setRound(round + 1)} doneLabel="Otros 10 ejercicios" />
 }
 
 function MasteryTest({ t }: { t: Topic }) {
@@ -566,6 +567,7 @@ function MasteryTest({ t }: { t: Topic }) {
           exercises={set}
           skill={t.skill}
           source="test"
+          mediaFor={(e) => t.media?.[e.id]}
           topicId={t.id}
           doneLabel="Guardar resultado"
           onDone={async (ok, total) => {
@@ -701,6 +703,7 @@ export function TopicView({ m, t, sec }: { m: Module; t: Topic; sec?: string }) 
               <button onClick={() => go('s-fichas')}>📒 Conceptos (fichas)</button>
               {(t.words?.length || t.phrases?.length) && <button onClick={() => go('s-palabras')}>🗂️ Palabras y frases</button>}
               <button onClick={() => go('s-ejemplo')}>Ejemplo resuelto</button>
+              {t.items?.length ? <button onClick={() => go('s-material')}>🎧 Material del tema</button> : null}
               <div className="titulo-lat">Practica</div>
               {LEVELS.map((l) => (
                 <button key={l.key} onClick={() => go('s-ejercicios')}>
@@ -786,6 +789,25 @@ export function TopicView({ m, t, sec }: { m: Module; t: Topic; sec?: string }) 
               <b>Por qué funciona:</b> {t.ejemplo.porque}
             </p>
           </Section>
+
+          {t.items?.length ? (
+            <Section id="s-material" icon="🎧" title="Material del tema" open={learnOpen}>
+              <p className="muted small">Trabaja cada pieza completa: escúchala, repítela en voz alta, léela o escribe tu propia versión. Los ejercicios de abajo salen de este material.</p>
+              <div className="list">
+                {t.items.map((it) => (
+                  <a key={it.href} className="list-item" href={it.href}>
+                    <span aria-hidden>{it.icon}</span>
+                    <span className="tag">{it.level}</span>
+                    <span className="grow">
+                      <b>{it.title}</b>
+                      <span className="muted small">{it.titleEs}</span>
+                    </span>
+                    <span className="muted">→</span>
+                  </a>
+                ))}
+              </div>
+            </Section>
+          ) : null}
 
           <Section id="s-ejercicios" icon="✍️" title="Ejercicios" open>
             <Exercises t={t} />

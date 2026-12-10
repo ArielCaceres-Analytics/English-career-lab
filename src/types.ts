@@ -206,3 +206,29 @@ export interface WordTopicSrc {
   ejemplo: { enunciado: string; pasos: string[]; resultado: string; porque: string }
   links?: { href: string; label: string }[]
 }
+
+/** Tema de Listening, Speaking o Reading & Writing: agrupa material existente por situación. */
+export interface MediaTopicSrc {
+  id: string
+  level: Level
+  title: string
+  titleEs: string
+  dialogues?: string[]
+  speaking?: string[]
+  readings?: string[]
+  writing?: string[]
+  porque: string
+  antes: string[]
+  pista: string
+  fichas: Ficha[]
+  ejemplo: { enunciado: string; pasos: string[]; resultado: string; porque: string }
+  links?: { href: string; label: string }[]
+}
+
+/** Lo que acompaña a un ejercicio: audio que se escucha y/o texto que se lee. */
+export interface ExerciseMedia {
+  audio?: string
+  text?: string
+  textTitle?: string
+  textOpen?: boolean
+}
