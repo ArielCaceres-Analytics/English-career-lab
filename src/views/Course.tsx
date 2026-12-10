@@ -263,6 +263,15 @@ export function ModuleView({ m }: { m: Module }) {
           </div>
         </div>
       )}
+      {m.links && (
+        <div className="row wrap">
+          {m.links.map((l) => (
+            <a key={l.href} className="btn" href={l.href}>
+              {l.label} →
+            </a>
+          ))}
+        </div>
+      )}
       {m.topics.length > 0 && (
         <div className="card plain-box small">
           <b>📒 Sílabo del módulo:</b> {m.topics.map((t) => `${t.n}. ${t.titleEs}`).join(' · ')}
@@ -333,6 +342,56 @@ function FichaCard({ f }: { f: Ficha }) {
   )
 }
 
+function WordList({ t }: { t: Topic }) {
+  const { cards, addCards } = useStore()
+  const words = t.words ?? []
+  const pending = words.filter((w) => !cards.has(w.id))
+  return (
+    <div>
+      {words.length > 0 && (
+        <>
+          <div className="row between wrap">
+            <p className="muted small">
+              {words.length} palabras. Toca 🔊 para escucharlas. {pending.length ? `${pending.length} aún no están en tu repaso con tarjetas.` : 'Todas están en tu repaso con tarjetas.'}
+            </p>
+            {pending.length > 0 && (
+              <button className="btn" onClick={() => addCards(pending.map((w) => w.id), 'vocab')}>
+                ➕ Agregar {pending.length} a mi repaso
+              </button>
+            )}
+          </div>
+          <table className="mini words-t">
+            <tbody>
+              {words.map((w) => (
+                <tr key={w.id}>
+                  <td>
+                    <Speak text={w.word.replace(/\s*\(.*\)/, '')} /> <b>{/^(monday|tuesday|wednesday|thursday|friday|saturday|sunday|january|february|march|april|june|july|august|september|october|november|december|may \(month\))$/.test(w.word) ? w.word[0].toUpperCase() + w.word.slice(1) : w.word}</b>
+                  </td>
+                  <td>{w.es}</td>
+                  <td className="muted small">{w.example}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </>
+      )}
+      {(t.phrases ?? []).length > 0 && (
+        <>
+          <h3 className="grupo">Frases de trabajo</h3>
+          <ul className="ejemplos">
+            {t.phrases!.map((p) => (
+              <li key={p.id}>
+                <Speak text={p.phrase} /> <b>{p.phrase}</b> <span className="muted">— {p.es}</span>
+                <div className="muted small">{p.context}</div>
+              </li>
+            ))}
+          </ul>
+        </>
+      )}
+    </div>
+  )
+}
+
 function Section({ id, icon, title, open, children }: { id: string; icon: string; title: string; open?: boolean; children: React.ReactNode }) {
   return (
     <details className="seccion" id={id} open={open}>
@@ -364,7 +423,7 @@ function ExerciseRow({ t, e, n, solved, open, onOpen, onSolved }: { t: Topic; e:
             hints={[t.pista, e.explain]}
             onAnswered={(ok, given) => {
               setLast(ok)
-              record([{ skill: 'grammar', itemId: e.id, topicId: t.id, correct: ok, given, expected: expectedText(e), source: 'practice' }])
+              record([{ skill: t.skill, itemId: e.id, topicId: t.id, correct: ok, given, expected: expectedText(e), source: 'practice' }])
             }}
           />
           {last !== null && (
@@ -478,7 +537,7 @@ function MorePractice({ t }: { t: Topic }) {
         </button>
       </div>
     )
-  return <ExerciseRunner key={round} exercises={set} skill="grammar" source="practice" topicId={t.id} onDone={() => setRound(round + 1)} doneLabel="Otros 10 ejercicios" />
+  return <ExerciseRunner key={round} exercises={set} skill={t.skill} source="practice" topicId={t.id} onDone={() => setRound(round + 1)} doneLabel="Otros 10 ejercicios" />
 }
 
 function MasteryTest({ t }: { t: Topic }) {
@@ -505,7 +564,7 @@ function MasteryTest({ t }: { t: Topic }) {
         <ExerciseRunner
           key={seed}
           exercises={set}
-          skill="grammar"
+          skill={t.skill}
           source="test"
           topicId={t.id}
           doneLabel="Guardar resultado"
@@ -640,6 +699,7 @@ export function TopicView({ m, t, sec }: { m: Module; t: Topic; sec?: string }) 
               <div className="titulo-lat">Aprende</div>
               <button onClick={() => go('s-porque')}>Por qué importa</button>
               <button onClick={() => go('s-fichas')}>📒 Conceptos (fichas)</button>
+              {(t.words?.length || t.phrases?.length) && <button onClick={() => go('s-palabras')}>🗂️ Palabras y frases</button>}
               <button onClick={() => go('s-ejemplo')}>Ejemplo resuelto</button>
               <div className="titulo-lat">Practica</div>
               {LEVELS.map((l) => (
@@ -663,6 +723,11 @@ export function TopicView({ m, t, sec }: { m: Module; t: Topic; sec?: string }) 
             <a className="btn" target="_blank" rel="noopener" href={videoSearchUrl(t)}>
               🎥 Buscar videos de este tema
             </a>
+            {t.links?.map((l) => (
+              <a key={l.href} className="btn" href={l.href}>
+                {l.label}
+              </a>
+            ))}
             {confirmationAvailable(t, profile, attempts) && (
               <button className="btn" onClick={() => go('s-prueba')}>
                 ✅ Confirmar dominio
@@ -696,6 +761,12 @@ export function TopicView({ m, t, sec }: { m: Module; t: Topic; sec?: string }) 
               </div>
             ))}
           </Section>
+
+          {(t.words?.length || t.phrases?.length) && (
+            <Section id="s-palabras" icon="🗂️" title={t.words?.length ? 'Palabras y frases del tema' : 'Frases del tema'} open={learnOpen}>
+              <WordList t={t} />
+            </Section>
+          )}
 
           <Section id="s-ejemplo" icon="🧪" title="Ejemplo resuelto" open={learnOpen}>
             <p>

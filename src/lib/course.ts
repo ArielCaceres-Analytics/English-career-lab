@@ -1,10 +1,13 @@
 // Estructura del curso: módulos → temas → (Aprende · Practica en 3 niveles · Demuestra).
 // Misma lógica que la web «Dominio de Datos»: avanzas por dominio, no por días, y ningún módulo bloquea a otro.
-import { exerciseById, grammarTopics } from '../content'
+import { daPhrases, exerciseById, grammarTopics, vocabOrder } from '../content'
+import { daCourse } from '../content/daCourse'
+import { vocabCourse } from '../content/vocabCourse'
 import { grammarCourse1 } from '../content/grammarCourse1'
 import { grammarCourse2 } from '../content/grammarCourse2'
-import type { Attempt, Exercise, GrammarCourse, GrammarTopic, Profile, TestResult, TopicRecord } from '../types'
+import type { Attempt, DaPhrase, Exercise, Ficha, GrammarCourse, Level, Profile, Skill, TestResult, TopicRecord, VocabWord, WordTopicSrc } from '../types'
 import type { IconName } from '../components/icons'
+import { buildWordTopic } from './generate'
 import { parseExercises } from './parse'
 
 export type LevelKey = 'guiado' | 'practica' | 'reto'
@@ -25,10 +28,25 @@ export const STATE_INFO: Record<TopicState, { label: string; cls: string }> = {
   confirmado: { label: 'Dominio confirmado', cls: 'st-confirmado' },
 }
 
-export interface Topic extends GrammarTopic, GrammarCourse {
+export interface Topic {
+  id: string
   n: number
   moduleId: string
+  skill: Skill
+  level: Level
+  title: string
+  titleEs: string
+  porque: string
+  antes: string[]
+  pista: string
+  fichas: Ficha[]
+  ejemplo: GrammarCourse['ejemplo']
+  exercises: Exercise[]
   test: Exercise[]
+  /** Temas de palabras: la lista para estudiar y agregar al repaso con tarjetas. */
+  words?: VocabWord[]
+  phrases?: DaPhrase[]
+  links?: { href: string; label: string }[]
 }
 
 export interface Module {
@@ -39,6 +57,8 @@ export interface Module {
   sk: string
   intro: string
   topics: Topic[]
+  /** Herramientas complementarias del módulo. */
+  links?: { href: string; label: string }[]
   /** Módulos que aún no se reorganizan en temas: qué se puede practicar mientras tanto. */
   soon?: { note: string; links: { href: string; label: string }[] }
 }
@@ -49,11 +69,22 @@ const grammar: Topic[] = [...grammarTopics]
   .sort((a, b) => a.id.localeCompare(b.id))
   .map((t, i) => {
     const c = courses[t.id]
-    return { ...t, ...c, id: t.id, n: i + 1, moduleId: 'grammar', test: parseExercises(c.prueba, `${t.id}-test`) }
+    return { ...t, ...c, id: t.id, n: i + 1, moduleId: 'grammar', skill: 'grammar' as Skill, test: parseExercises(c.prueba, `${t.id}-test`) }
   })
 
+const wordLookup = new Map(vocabOrder.map((w) => [w.word.toLowerCase(), w]))
+const phraseLookup = new Map(daPhrases.map((p) => [p.phrase, p]))
+const wordTopics = (list: WordTopicSrc[], moduleId: string, skill: Skill): Topic[] =>
+  list.map((src, i) => {
+    const { words: _w, phrases: _p, ...meta } = src
+    return { ...meta, ...buildWordTopic(src, wordLookup, phraseLookup), n: i + 1, moduleId, skill }
+  })
+const vocabulary = wordTopics(vocabCourse, 'vocabulary', 'vocabulary')
+const dataEnglish = wordTopics(daCourse, 'da', 'vocabulary')
+
 // Las preguntas de las pruebas también vuelven como tarjetas de repaso si las fallas.
-for (const t of grammar) for (const e of t.test) exerciseById[e.id] = { exercise: e, skill: 'grammar', topicId: t.id }
+for (const t of [...grammar, ...vocabulary, ...dataEnglish])
+  for (const e of [...t.exercises, ...t.test]) exerciseById[e.id] ??= { exercise: e, skill: t.skill, topicId: t.id }
 
 export const MODULES: Module[] = [
   {
@@ -72,15 +103,12 @@ export const MODULES: Module[] = [
     es: 'Vocabulario',
     icon: 'vocabulary',
     sk: 'vocabulary',
-    intro: 'Las palabras más frecuentes del inglés y las de tu trabajo, agrupadas por tema y repasadas con tarjetas que vuelven justo antes de que las olvides.',
-    topics: [],
-    soon: {
-      note: 'Este módulo se ordena en temas en la siguiente etapa. Mientras tanto puedes aprender y repasar palabras aquí:',
-      links: [
-        { href: '#/practice/vocab', label: 'Vocabulary Trainer (1.160 palabras)' },
-        { href: '#/practice/review', label: 'Repaso de tarjetas de hoy' },
-      ],
-    },
+    intro: `Doce temas con las palabras que más vas a usar, agrupadas por situación: números, fechas, oficina, verbos de trabajo, comunicación, empleo y más. Cada tema tiene fichas, ejercicios en 3 niveles, una prueba de dominio y un botón para pasar sus palabras a tu repaso con tarjetas. El resto de las ${vocabOrder.length.toLocaleString('en-US')} palabras sigue en el Vocabulary Trainer.`,
+    topics: vocabulary,
+    links: [
+      { href: '#/practice/vocab', label: 'Vocabulary Trainer (todas las palabras)' },
+      { href: '#/practice/review', label: 'Repaso de tarjetas de hoy' },
+    ],
   },
   {
     id: 'listening',
@@ -124,15 +152,12 @@ export const MODULES: Module[] = [
     es: 'Inglés para analistas de datos',
     icon: 'data',
     sk: 'data',
-    intro: 'El inglés de tu profesión: términos de datos, frases para explicar un gráfico o un hallazgo, y preguntas de entrevista con respuestas modelo.',
-    topics: [],
-    soon: {
-      note: 'Este módulo se ordena en temas en la siguiente etapa. Mientras tanto:',
-      links: [
-        { href: '#/practice/da', label: 'Frases y términos de Data Analyst' },
-        { href: '#/practice/interview', label: 'Preguntas de entrevista' },
-      ],
-    },
+    intro: 'El inglés de tu profesión en diez temas: presentarte, hablar de datos y limpieza, SQL, Excel y Power BI, métricas, estadística, gráficos, presentar hallazgos, reuniones y la entrevista. Cada tema junta los términos y las frases de trabajo que le corresponden, con fichas, ejercicios en 3 niveles y prueba de dominio.',
+    topics: dataEnglish,
+    links: [
+      { href: '#/practice/da', label: 'Todas las frases y términos' },
+      { href: '#/practice/interview', label: 'Simulador de entrevista' },
+    ],
   },
 ]
 

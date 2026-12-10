@@ -14,7 +14,7 @@ Igual que la web «Dominio de Datos»: **módulos → temas**, avanzas por domin
 - **Estados:** Pendiente → En práctica → Dominado · por confirmar → Dominio confirmado.
 - **Mis errores** agrupados por tema y **Progreso** con la tabla de todos los temas.
 
-Módulos: Grammar (14 temas, completo), Vocabulary, Listening, Speaking, Reading & Writing y Data Analyst English. Los cinco últimos se ordenan en temas en las siguientes etapas; mientras tanto enlazan a sus herramientas de práctica.
+Módulos: Grammar (14 temas), Vocabulary (12 temas por situación) y Data Analyst English (10 temas) ya están organizados por temas. Listening, Speaking y Reading & Writing se ordenan en la siguiente etapa; mientras tanto enlazan a sus herramientas de práctica. En Vocabulary y Data Analyst English los ejercicios y la prueba se generan desde las palabras, ejemplos y frases de cada tema (`src/lib/generate.ts`).
 
 ## Contenido
 

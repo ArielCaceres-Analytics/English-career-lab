@@ -188,3 +188,21 @@ export interface TopicRecord {
   /** Último nivel de ejercicios que abriste en el tema. */
   level?: 'guiado' | 'practica' | 'reto'
 }
+
+/** Tema de un módulo de palabras y frases (Vocabulary, Data Analyst English). */
+export interface WordTopicSrc {
+  id: string
+  level: Level
+  title: string
+  titleEs: string
+  /** Palabras o términos separados por coma, tal como están en el vocabulario. */
+  words: string
+  /** Frases exactas de daPhrases, una por línea. */
+  phrases?: string
+  porque: string
+  antes: string[]
+  pista: string
+  fichas: Ficha[]
+  ejemplo: { enunciado: string; pasos: string[]; resultado: string; porque: string }
+  links?: { href: string; label: string }[]
+}
