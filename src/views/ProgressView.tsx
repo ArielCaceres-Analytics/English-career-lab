@@ -1,6 +1,7 @@
 import { exerciseById, topicById, vocabOrder } from '../content'
 import { Card, Header, pct, Progress } from '../components/ui'
-import { LESSONS, lessonsDone } from '../lib/plan'
+import { allTopics, pendingConfirmations, topicRecord, topicState } from '../lib/course'
+import { TopicsTable } from './Course'
 import { accuracyBySkill, errorsByTopic, frequentErrors, minutesSeries, streak, vocabCounts } from '../lib/stats'
 import { useStore } from '../store'
 import { SKILL_ES, type Skill } from '../types'
@@ -23,12 +24,16 @@ export function ProgressView() {
   const speakPractices = attempts.filter((a) => a.skill === 'speaking' && (a.itemId.includes('-done:') || a.itemId.startsWith('iq:'))).length
   const speakSR = attempts.filter((a) => a.skill === 'speaking' && a.score !== undefined)
   const writing = attempts.filter((a) => a.skill === 'writing' && /^w\d+:try/.test(a.itemId))
-  const tests = Object.entries(profile.weekends).filter(([, w]) => w.testScore !== undefined)
+  const courseTopics = allTopics()
+  const mastered = courseTopics.filter((t) => ['dominado', 'confirmado'].includes(topicState(t, profile, attempts))).length
+  const tests = courseTopics.flatMap((t) => topicRecord(profile, t.id).tests.map((r) => ({ t, r }))).sort((a, b) => b.r.ts - a.r.ts)
+  const conf = pendingConfirmations(profile, attempts).length
 
   const skills: Skill[] = ['grammar', 'vocabulary', 'listening', 'reading']
   return (
     <div>
-      <Header title="Mi progreso" subtitle="Solo datos reales registrados en este dispositivo" />
+      <Header title="My progress" es="Mi progreso" subtitle="Solo datos reales registrados en este dispositivo" />
+      <TopicsTable />
       <div className="stats-grid">
         <Card>
           <p className="muted small">Minutos totales</p>
@@ -37,15 +42,15 @@ export function ProgressView() {
         </Card>
         <Card>
           <p className="muted small">Racha</p>
-          <p className="big">🔥 {streak(days, profile)}</p>
+          <p className="big">{streak(days, profile)}</p>
           <p className="small muted">días seguidos</p>
         </Card>
         <Card>
-          <p className="muted small">Lecciones</p>
+          <p className="muted small">Temas dominados</p>
           <p className="big">
-            {lessonsDone(profile)} <span className="muted">/ {LESSONS}</span>
+            {mastered} <span className="muted">/ {courseTopics.length}</span>
           </p>
-          <p className="small muted">{activities} bloques completados</p>
+          <p className="small muted">{conf ? `${conf} por confirmar` : `${activities} actividades completadas`}</p>
         </Card>
         <Card>
           <p className="muted small">Respuestas correctas</p>
@@ -110,17 +115,17 @@ export function ProgressView() {
           <p className="small muted">Meta del mes 3: 1,000 generales + 150 de trabajo.</p>
         </Card>
         <Card>
-          <h3>Mini-tests semanales</h3>
+          <h3>Pruebas de dominio</h3>
           {tests.length ? (
             <ul className="plain">
-              {tests.map(([w, t]) => (
-                <li key={w}>
-                  Semana {w}: <b>{t.testScore}/15</b> ({pct(t.testScore ?? 0, 15)})
+              {tests.slice(0, 8).map(({ t, r }) => (
+                <li key={r.ts}>
+                  {r.date} · Tema {t.n}: {t.titleEs} — <b>{r.ok}/{r.total}</b> {r.passed ? '✅' : ''}
                 </li>
               ))}
             </ul>
           ) : (
-            <p className="muted">Aún no hiciste ningún mini-test.</p>
+            <p className="muted">Aún no rendiste ninguna prueba de dominio.</p>
           )}
           {profile.diagnostic && (
             <p className="small">
@@ -177,7 +182,7 @@ export function ProgressView() {
               <b>Gramática, escucha y lectura</b>: % de respuestas correctas validadas automáticamente (sin contar el diagnóstico).
             </li>
             <li>
-              <b>Vocabulario</b>: en las tarjetas tú calificas si la recordaste (“Otra vez” cuenta como incorrecta); en los mini-tests la respuesta se valida automáticamente.
+              <b>Vocabulario</b>: en las tarjetas tú calificas si la recordaste (“Otra vez” cuenta como incorrecta); en las pruebas la respuesta se valida automáticamente.
             </li>
             <li>
               <b>Dictado</b>: % de palabras escritas correctamente en tus últimas 20 frases (sin importar mayúsculas ni puntuación).

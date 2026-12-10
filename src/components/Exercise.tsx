@@ -35,7 +35,8 @@ function fullSentence(e: Exercise): string | null {
 }
 
 /** Una pregunta: muestra el ejercicio, valida y explica en español. */
-export function ExerciseView({ ex, onAnswered, audio }: { ex: Exercise; onAnswered: (correct: boolean, given: string) => void; audio?: string }) {
+export function ExerciseView({ ex, onAnswered, audio, hints }: { ex: Exercise; onAnswered: (correct: boolean, given: string) => void; audio?: string; hints?: string[] }) {
+  const [shown, setShown] = useState(0)
   const [given, setGiven] = useState('')
   const [picked, setPicked] = useState<number | null>(null)
   const [built, setBuilt] = useState<number[]>([])
@@ -141,6 +142,21 @@ export function ExerciseView({ ex, onAnswered, audio }: { ex: Exercise; onAnswer
                 Comprobar
               </button>
             </div>
+          )}
+        </div>
+      )}
+
+      {hints && hints.length > 0 && !done && (
+        <div className="hints">
+          {hints.slice(0, shown).map((h, k) => (
+            <p key={k} className="hint">
+              <b>💡 Pista {k + 1}:</b> {h}
+            </p>
+          ))}
+          {shown < hints.length && (
+            <button type="button" className="btn-link" onClick={() => setShown(shown + 1)}>
+              💡 Ver pista {shown + 1}
+            </button>
           )}
         </div>
       )}

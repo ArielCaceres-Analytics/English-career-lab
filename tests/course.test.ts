@@ -1,0 +1,70 @@
+import { describe, expect, it } from 'vitest'
+import { LEVELS, levelOf, MODULES, RULES, confirmationAvailable, topicProgress, topicState } from '../src/lib/course'
+import { matches } from '../src/lib/normalize'
+import type { Attempt, Profile } from '../src/types'
+
+const grammar = MODULES.find((m) => m.id === 'grammar')!
+const profile = (topics: Profile['topics'] = {}): Profile => ({ startDate: '2026-12-01', newWordsPerDay: 15, rate: 0.9, lessons: {}, weekends: {}, introducedWords: 0, topics })
+const att = (itemId: string, correct: boolean): Attempt => ({ ts: 1, date: '2026-12-10', skill: 'grammar', itemId, correct, source: 'practice' })
+
+describe('módulo Grammar', () => {
+  it('tiene 14 temas numerados del 1 al 14, en el orden del sílabo (g01 → g14)', () => {
+    expect(grammar.topics.map((t) => t.n)).toEqual(Array.from({ length: 14 }, (_, i) => i + 1))
+    expect(grammar.topics.map((t) => t.id)).toEqual(Array.from({ length: 14 }, (_, i) => `g${String(i + 1).padStart(2, '0')}`))
+  })
+
+  it('cada tema tiene por qué importa, lista de «podrás», fichas completas, ejemplo y pista', () => {
+    for (const t of grammar.topics) {
+      expect(t.porque, t.id).toBeTruthy()
+      expect(t.antes.length, t.id).toBeGreaterThanOrEqual(3)
+      expect(t.fichas.length, t.id).toBeGreaterThanOrEqual(2)
+      for (const f of t.fichas) for (const k of ['grupo', 'titulo', 'resumen', 'para', 'estructura', 'ojo'] as const) expect(f[k], `${t.id} ${f.titulo} ${k}`).toBeTruthy()
+      for (const f of t.fichas) expect(f.ejemplos.length, `${t.id} ${f.titulo}`).toBeGreaterThanOrEqual(1)
+      expect(t.ejemplo.pasos.length, t.id).toBeGreaterThanOrEqual(2)
+      expect(t.pista, t.id).toBeTruthy()
+    }
+  })
+
+  it('reparte los 40 ejercicios en los 3 niveles', () => {
+    for (const t of grammar.topics) for (const l of LEVELS) expect(t.exercises.filter((e) => levelOf(e) === l.key).length, `${t.id} ${l.key}`).toBeGreaterThanOrEqual(6)
+  })
+
+  it('cada prueba tiene al menos 12 preguntas válidas con explicación', () => {
+    for (const t of grammar.topics) {
+      expect(t.test.length, t.id).toBeGreaterThanOrEqual(12)
+      for (const e of t.test) {
+        expect(e.explain, e.id).not.toBe('')
+        if (e.kind === 'choice') expect(new Set(e.options).size, e.id).toBe(e.options.length)
+        if (e.kind === 'fill') expect(e.prompt.split('___').length - 1, e.id).toBe(1)
+        if (e.kind === 'correct') expect(matches(e.prompt, e.answers), e.id).toBe(false)
+      }
+    }
+  })
+})
+
+describe('estados de dominio', () => {
+  const t = grammar.topics[0]
+  const u = grammar.topics[1]
+  it('pasa de pendiente a en práctica con el primer intento', () => {
+    expect(topicState(t, profile(), [])).toBe('pendiente')
+    expect(topicState(t, profile(), [att(t.exercises[0].id, false)])).toBe('practica')
+  })
+
+  it('habilita la prueba con 8 ejercicios resueltos y al menos 1 reto', () => {
+    const guiados = t.exercises.filter((e) => levelOf(e) === 'guiado').slice(0, RULES.exForTest)
+    expect(topicProgress(t, guiados.map((e) => att(e.id, true))).testReady).toBe(false)
+    const reto = t.exercises.find((e) => levelOf(e) === 'reto')!
+    expect(topicProgress(t, [...guiados.slice(0, 7), reto].map((e) => att(e.id, true))).testReady).toBe(true)
+  })
+
+  it('dominado al aprobar la prueba; confirmación al dominar otro tema después', () => {
+    const pass = (ts: number) => ({ date: '2026-12-10', ts, ok: 9, total: 10, passed: true })
+    const p1 = profile({ [t.id]: { tests: [pass(10)], confirmations: [] } })
+    expect(topicState(t, p1, [])).toBe('dominado')
+    expect(confirmationAvailable(t, p1, [])).toBe(false)
+    const p2 = profile({ [t.id]: { tests: [pass(10)], confirmations: [] }, [u.id]: { tests: [pass(20)], confirmations: [] } })
+    expect(confirmationAvailable(t, p2, [])).toBe(true)
+    const p3 = profile({ [t.id]: { tests: [pass(10)], confirmations: [{ ...pass(30), ok: 3, total: 4 }] }, [u.id]: { tests: [pass(20)], confirmations: [] } })
+    expect(topicState(t, p3, [])).toBe('confirmado')
+  })
+})

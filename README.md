@@ -2,16 +2,26 @@
 
 Aplicación web progresiva (PWA) para aprender inglés desde nivel básico hasta B1, orientada a conseguir trabajo como **Data Analyst en empresas de EE.UU.** desde Perú. Interfaz en español, contenido en inglés, sin cuentas, sin suscripciones y sin APIs de pago. Todo el progreso se guarda en tu dispositivo.
 
-**App publicada:** https://arielcaceres-analytics.github.io/english-career-lab/
+**App publicada:** https://arielcaceres-analytics.github.io/English-career-lab/
 
-## Qué incluye (fase 1: semanas 1–13, meta "conversación básica" al mes 3)
+## Cómo está organizada
 
-| Módulo | Contenido |
+Igual que la web «Dominio de Datos»: **módulos → temas**, avanzas por dominio y no por días, y ningún módulo bloquea a otro.
+
+- **Inicio:** «Continuar donde lo dejaste», sesión de hoy, una tarjeta por módulo con su % y el siguiente tema, confirmaciones pendientes y «Lo que más te cuesta».
+- **Módulo:** su sílabo y la lista de temas numerados con avance, estado y ejercicios por nivel.
+- **Tema:** Aprende (por qué importa, fichas de teoría, ejemplo resuelto) · Practica (Guiados, Práctica, Retos, con pista 1, pista 2 y solución; Practicar más) · Demuestra (prueba de dominio de 10 preguntas sin pistas, 8 para aprobar, y confirmación de 4 preguntas después de dominar otro tema).
+- **Estados:** Pendiente → En práctica → Dominado · por confirmar → Dominio confirmado.
+- **Mis errores** agrupados por tema y **Progreso** con la tabla de todos los temas.
+
+Módulos: Grammar (14 temas, completo), Vocabulary, Listening, Speaking, Reading & Writing y Data Analyst English. Los cinco últimos se ordenan en temas en las siguientes etapas; mientras tanto enlazan a sus herramientas de práctica.
+
+## Contenido
+
+| Parte | Contenido |
 |---|---|
 | Prueba diagnóstica | 60 preguntas (20 gramática, 15 vocabulario, 15 escucha, 10 lectura) de A1 a B2 + 5 tareas de habla sin puntaje |
-| Plan diario | 65 lecciones de 45 min (lunes a viernes) en 5 bloques: repaso espaciado, gramática, escucha, hablar/escribir y frase Data Analyst |
-| Fin de semana | 13 sesiones: sábado (2 lecturas + repaso, 60 min) y domingo (mini-test de 15 preguntas + conversación simulada + pregunta de entrevista, 60 min) |
-| Grammar Lab | 14 temas A1–A2 × 40 ejercicios = 560, con 5 tipos: elegir, completar, ordenar, transformar y corregir. Explicación en español de cada error |
+| Grammar | 14 temas A1–A2 con fichas, ejemplo resuelto y prueba de dominio (12 preguntas por tema) + 40 ejercicios por tema = 560, con 5 tipos: elegir, completar, ordenar, transformar y corregir. Explicación en español de cada error |
 | Vocabulary Trainer | ~1,010 palabras generales por frecuencia + 150 términos de Data Analyst, con audio, ejemplo y repetición espaciada (SM-2) |
 | Listening Lab | 65 diálogos con 2 voces, velocidad ajustable, transcripción ocultable, preguntas, dictado y shadowing |
 | Reading Lab | 26 lecturas graduadas (5 preguntas cada una), la mitad de trabajo |
@@ -20,10 +30,16 @@ Aplicación web progresiva (PWA) para aprender inglés desde nivel básico hasta
 | Entrevista | 20 preguntas con respuesta modelo A2 y B1 y consejo |
 | Data Analyst English | 90 frases del día + términos de SQL, Excel, Power BI y KPIs |
 | Repaso de errores | Cada respuesta incorrecta vuelve al día siguiente y se repite con intervalos crecientes hasta acertarla 3 veces seguidas |
-| Progreso | Minutos reales, racha, lecciones, % por habilidad, dictado, vocabulario dominado, errores frecuentes, mini-tests |
+| Progreso | Minutos reales, racha, temas dominados, % por habilidad, dictado, vocabulario dominado, errores frecuentes, pruebas de dominio |
 | Respaldo | Exportar / importar el progreso en JSON (sirve para pasar el avance de la laptop al iPhone) |
 
 El contenido de las fases 2 y 3 (A2 sólido y B1) se agrega antes de que lo necesites: el formato es texto simple en `src/content/`.
+
+## Diseño y datos personales
+
+- Paleta azul marino + coral, con colores propios por habilidad (listening, speaking, reading, writing, gramática, vocabulario, Data Analyst). Tema **Auto / Claro / Oscuro** desde el botón de la barra superior.
+- Títulos en inglés con subtítulo en español, para acostumbrarte al idioma sin perderte.
+- Tu nombre, foto y LinkedIn se configuran en `src/profile.ts` (la foto va en `public/`). Se muestran en la barra superior y en **Sobre mí**.
 
 ## Instalar en el iPhone o la laptop
 
