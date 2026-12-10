@@ -2,7 +2,6 @@ import { describe, expect, it } from 'vitest'
 import { daPhrases, daWords, diagnosticItems, dialogues, generalWords, grammarTopics, interviewQuestions, readings, speakingTasks, vocabOrder, writingTasks } from '../src/content'
 import { checkWriting } from '../src/lib/writingCheck'
 import { matches } from '../src/lib/normalize'
-import { LESSON_TOPIC, LESSONS, lessonOutput, weekendContent, WEEKS } from '../src/lib/plan'
 
 describe('contenido de la fase 1', () => {
   it('tiene 14 temas de gramática con 40 ejercicios válidos cada uno', () => {
@@ -76,20 +75,6 @@ describe('contenido de la fase 1', () => {
     expect([count('grammar'), count('vocabulary'), count('listening'), count('reading')]).toEqual([20, 15, 15, 10])
     for (const l of ['A1', 'A2', 'B1', 'B2']) expect(diagnosticItems.filter((i) => i.level === l).length).toBeGreaterThanOrEqual(10)
     for (const i of diagnosticItems.filter((i) => i.skill === 'listening')) expect(i.audio).toBeTruthy()
-  })
-
-  it('el plan asigna tema, diálogo y actividad a las 65 lecciones', () => {
-    expect(LESSON_TOPIC).toHaveLength(LESSONS)
-    for (let n = 1; n <= LESSONS; n++) {
-      const o = lessonOutput(n)
-      expect(o.index).toBeGreaterThanOrEqual(0)
-      expect(o.kind === 'speaking' ? speakingTasks[o.index] : writingTasks[o.index]).toBeTruthy()
-    }
-    for (let w = 1; w <= WEEKS; w++) {
-      const c = weekendContent(w)
-      expect(c.readings, `semana ${w}`).toHaveLength(2)
-      expect(c.speaking, `semana ${w}`).toBeTruthy()
-    }
   })
 })
 

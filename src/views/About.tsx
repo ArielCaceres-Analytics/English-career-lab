@@ -1,6 +1,6 @@
 import { Icon } from '../components/icons'
 import { Card, Speak } from '../components/ui'
-import { currentLesson, weekOf } from '../lib/plan'
+import { today } from '../lib/normalize'
 import { PROFILE } from '../profile'
 import { useStore } from '../store'
 
@@ -15,7 +15,8 @@ const MILESTONES = [
 
 export function AboutView() {
   const { profile } = useStore()
-  const week = weekOf(currentLesson(profile))
+  // Semana de estudio contada desde el primer día que abriste la app.
+  const week = Math.max(1, Math.floor((Date.parse(today()) - Date.parse(profile.startDate)) / (7 * 86400000)) + 1)
   return (
     <div className="about">
       <header className="about-hero">

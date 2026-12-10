@@ -1,5 +1,5 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
-import type { Attempt, Card, DayLog, Profile, StepKey, WeekendStepKey } from './types'
+import type { Attempt, Card, DayLog, Profile, StepKey, TopicRecord, WeekendStepKey } from './types'
 import * as db from './lib/db'
 import { addDays, today } from './lib/normalize'
 import { newCard, review, type Grade } from './lib/srs'
@@ -27,6 +27,8 @@ interface Store {
   completeStep: (lesson: number, step: StepKey) => Promise<void>
   completeWeekendStep: (week: number, step: WeekendStepKey, testScore?: number) => Promise<void>
   addTime: (seconds: number, activity?: boolean) => void
+  saveTest: (topicId: string, kind: 'test' | 'confirmation', ok: number, total: number, pass: number) => Promise<boolean>
+  updateTopic: (topicId: string, fn: (r: TopicRecord) => TopicRecord) => Promise<void>
   reload: () => Promise<void>
 }
 
@@ -163,9 +165,31 @@ export function StoreProvider({ children }: { children: ReactNode }) {
     [updateProfile, addTime],
   )
 
+  const updateTopic = useCallback(
+    async (topicId: string, fn: (r: TopicRecord) => TopicRecord) => {
+      await updateProfile((p) => {
+        const cur = p.topics?.[topicId] ?? { tests: [], confirmations: [] }
+        return { ...p, topics: { ...(p.topics ?? {}), [topicId]: fn(cur) } }
+      })
+    },
+    [updateProfile],
+  )
+
+  /** Guarda una prueba de dominio o una confirmación. Devuelve si se aprobó. */
+  const saveTest = useCallback(
+    async (topicId: string, kind: 'test' | 'confirmation', ok: number, total: number, pass: number) => {
+      const passed = total > 0 && ok / total >= pass
+      const res = { date: today(), ts: Date.now(), ok, total, passed }
+      await updateTopic(topicId, (r) => (kind === 'test' ? { ...r, tests: [...r.tests, res] } : { ...r, confirmations: [...r.confirmations, res] }))
+      addTime(0, true)
+      return passed
+    },
+    [updateTopic, addTime],
+  )
+
   const value = useMemo(
-    () => ({ loaded, profile, attempts, cards, days, record, gradeCard, addCards, updateProfile, completeStep, completeWeekendStep, addTime, reload }),
-    [loaded, profile, attempts, cards, days, record, gradeCard, addCards, updateProfile, completeStep, completeWeekendStep, addTime, reload],
+    () => ({ loaded, profile, attempts, cards, days, record, gradeCard, addCards, updateProfile, completeStep, completeWeekendStep, addTime, saveTest, updateTopic, reload }),
+    [loaded, profile, attempts, cards, days, record, gradeCard, addCards, updateProfile, completeStep, completeWeekendStep, addTime, saveTest, updateTopic, reload],
   )
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>
 }

@@ -146,4 +146,45 @@ export interface Profile {
   lessons: Record<number, { steps: Partial<Record<StepKey, boolean>>; completed?: string; introduced?: number }>
   weekends: Record<number, { steps: Partial<Record<WeekendStepKey, boolean>>; testScore?: number }>
   introducedWords: number
+  /** Avance por tema de los módulos (pruebas de dominio, confirmaciones). */
+  topics?: Record<string, TopicRecord>
+  /** Último tema abierto, para «Continuar donde lo dejaste». */
+  lastTopic?: string
+}
+
+/** Contenido de estudio de un tema de gramática (src/content/grammarCourse*.ts). */
+export interface Ficha {
+  grupo: string
+  titulo: string
+  resumen: string
+  para: string
+  estructura: string
+  ojo: string
+  ejemplos: string[]
+}
+
+export interface GrammarCourse {
+  id: string
+  porque: string
+  antes: string[]
+  pista: string
+  fichas: Ficha[]
+  ejemplo: { enunciado: string; pasos: string[]; resultado: string; porque: string }
+  prueba: string
+}
+
+/** Resultado de una prueba de dominio o de una confirmación. */
+export interface TestResult {
+  date: string
+  ts: number
+  ok: number
+  total: number
+  passed: boolean
+}
+
+export interface TopicRecord {
+  tests: TestResult[]
+  confirmations: TestResult[]
+  /** Último nivel de ejercicios que abriste en el tema. */
+  level?: 'guiado' | 'practica' | 'reto'
 }

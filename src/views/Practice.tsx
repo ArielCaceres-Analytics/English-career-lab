@@ -6,13 +6,11 @@ import { ListeningBlock } from '../components/Listening'
 import { InterviewBlock, ReadingBlock, RolePlay, Theory, WritingBlock } from '../components/Output'
 import { dueCards, ReviewSession } from '../components/Review'
 import { Card, Header, Speak } from '../components/ui'
-import { currentLesson, LESSONS, unlockedTopics } from '../lib/plan'
 import { shuffle } from '../lib/normalize'
 import { cardState } from '../lib/srs'
 import { errorsByTopic } from '../lib/stats'
 import { useStore, useStudyTimer } from '../store'
 
-const unlockedCount = (len: number, cur: number) => Math.max(1, Math.ceil((len * cur) / LESSONS))
 
 export function PracticeHub() {
   const { cards } = useStore()
@@ -61,8 +59,8 @@ export function ReviewPage() {
 }
 
 export function GrammarList() {
-  const { profile, attempts } = useStore()
-  const unlocked = new Set(unlockedTopics(profile).map((t) => t.id))
+  const { attempts } = useStore()
+  const unlocked = new Set(grammarTopics.map((t) => t.id))
   const stats = errorsByTopic(attempts)
   return (
     <div>
@@ -197,8 +195,7 @@ function ContentList<T extends { id: string; title: string; titleEs: string; lev
 }
 
 export function ListeningList() {
-  const { profile } = useStore()
-  return <ContentList title="Listening Lab" subtitle="Un diálogo nuevo por lección" items={dialogues} unlocked={currentLesson(profile)} base="#/practice/listening" />
+  return <ContentList title="Listening Lab" subtitle="Un diálogo nuevo por lección" items={dialogues} unlocked={dialogues.length} base="#/practice/listening" />
 }
 export function ListeningPage({ id }: { id: string }) {
   useStudyTimer()
@@ -216,8 +213,7 @@ export function ListeningPage({ id }: { id: string }) {
 }
 
 export function ReadingList() {
-  const { profile } = useStore()
-  return <ContentList title="Reading Lab" subtitle="Dos lecturas por semana" items={readings} unlocked={unlockedCount(readings.length, currentLesson(profile))} base="#/practice/reading" />
+  return <ContentList title="Reading Lab" subtitle="Dos lecturas por semana" items={readings} unlocked={readings.length} base="#/practice/reading" />
 }
 export function ReadingPage({ id }: { id: string }) {
   useStudyTimer()
@@ -235,8 +231,7 @@ export function ReadingPage({ id }: { id: string }) {
 }
 
 export function SpeakingList() {
-  const { profile } = useStore()
-  return <ContentList title="Speaking Practice" subtitle="Role-plays guiados. La transcripción del navegador no es una evaluación fonética." items={speakingTasks} unlocked={unlockedCount(speakingTasks.length, currentLesson(profile))} base="#/practice/speaking" />
+  return <ContentList title="Speaking Practice" subtitle="Role-plays guiados. La transcripción del navegador no es una evaluación fonética." items={speakingTasks} unlocked={speakingTasks.length} base="#/practice/speaking" />
 }
 export function SpeakingPage({ id }: { id: string }) {
   useStudyTimer()
@@ -254,8 +249,7 @@ export function SpeakingPage({ id }: { id: string }) {
 }
 
 export function WritingList() {
-  const { profile } = useStore()
-  const unlocked = unlockedCount(writingTasks.length, currentLesson(profile))
+  const unlocked = writingTasks.length
   return <ContentList title="Writing Lab" subtitle="Corrección verificable por reglas" items={writingTasks.map((w) => ({ ...w, titleEs: w.prompt }))} unlocked={unlocked} base="#/practice/writing" />
 }
 export function WritingPage({ id }: { id: string }) {
@@ -297,7 +291,7 @@ export function InterviewPage() {
 export function DaPage() {
   const { profile } = useStore()
   const [tab, setTab] = useState<'phrases' | 'terms'>('phrases')
-  const cur = currentLesson(profile)
+  const cur = daPhrases.length
   const terms = vocabOrder.slice(0, profile.introducedWords).filter((w) => w.da)
   return (
     <div>

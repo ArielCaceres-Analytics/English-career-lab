@@ -1,36 +1,59 @@
 import { Icon, Logo, type IconName } from './components/icons'
 import { useHash } from './components/ui'
+import { moduleById, MODULES } from './lib/course'
 import { THEME_LABEL, useTheme } from './lib/theme'
 import { PROFILE } from './profile'
 import { AboutView } from './views/About'
 import { useStore } from './store'
+import { ErrorsView, HomeView, ModulesView, ModuleView, TopicView } from './views/Course'
 import { DiagnosticView } from './views/Diagnostic'
-import { Home } from './views/Home'
-import { LessonView } from './views/Lesson'
 import {
-  DaPage, GrammarList, GrammarTopicPage, InterviewPage, ListeningList, ListeningPage, PracticeHub, ReadingList, ReadingPage, ReviewPage, SpeakingList, SpeakingPage, VocabPage, WritingList, WritingPage,
+  DaPage, GrammarTopicPage, InterviewPage, ListeningList, ListeningPage, PracticeHub, ReadingList, ReadingPage, ReviewPage, SpeakingList, SpeakingPage, VocabPage, WritingList, WritingPage,
 } from './views/Practice'
 import { ProgressView } from './views/ProgressView'
 import { Settings } from './views/Settings'
-import { WeekendView } from './views/Weekend'
 
-const NAV: { href: string; icon: IconName; label: string; es: string; match: (h: string) => boolean }[] = [
-  { href: '#/', icon: 'today', label: 'Today', es: 'Hoy', match: (h) => h === '#/' || h.startsWith('#/lesson') || h.startsWith('#/weekend') || h.startsWith('#/diagnostic') },
-  { href: '#/practice', icon: 'practice', label: 'Practice', es: 'Practicar', match: (h) => h.startsWith('#/practice') },
-  { href: '#/progress', icon: 'progress', label: 'Progress', es: 'Progreso', match: (h) => h.startsWith('#/progress') },
-  { href: '#/about', icon: 'about', label: 'About me', es: 'Sobre mí', match: (h) => h.startsWith('#/about') },
-  { href: '#/settings', icon: 'settings', label: 'Settings', es: 'Ajustes', match: (h) => h.startsWith('#/settings') },
+/** Herramientas de práctica que pertenecen a cada módulo (para marcar el menú). */
+const PRACTICE_MODULE: Record<string, string> = { vocab: 'vocabulary', review: 'vocabulary', listening: 'listening', speaking: 'speaking', reading: 'readwrite', writing: 'readwrite', da: 'da', interview: 'da', grammar: 'grammar' }
+const moduleOfHash = (h: string) => {
+  const p = h.replace(/^#\/?/, '').split('/')
+  return p[0] === 'm' ? p[1] : p[0] === 'practice' ? PRACTICE_MODULE[p[1]] : undefined
+}
+
+const SHORT: Record<string, string> = { grammar: 'Grammar', vocabulary: 'Vocabulary', listening: 'Listening', speaking: 'Speaking', readwrite: 'Reading & Writing', da: 'Data English' }
+
+/** Menú de escritorio, como en la web de datos: Inicio, un enlace por módulo, Mis errores y Progreso. */
+const TOPNAV: { href: string; label: string; match: (h: string) => boolean }[] = [
+  { href: '#/', label: 'Inicio', match: (h) => h === '#/' || h === '#' },
+  ...MODULES.map((m) => ({ href: `#/m/${m.id}`, label: SHORT[m.id] ?? m.name, match: (h: string) => moduleOfHash(h) === m.id })),
+  { href: '#/errores', label: 'Mis errores', match: (h) => h.startsWith('#/errores') },
+  { href: '#/progress', label: 'Progreso', match: (h) => h.startsWith('#/progress') },
+]
+
+/** Barra inferior del celular. */
+const TABBAR: { href: string; icon: IconName; label: string; match: (h: string) => boolean }[] = [
+  { href: '#/', icon: 'today', label: 'Inicio', match: (h) => h === '#/' || h === '#' },
+  { href: '#/modulos', icon: 'grammar', label: 'Módulos', match: (h) => h.startsWith('#/modulos') || !!moduleOfHash(h) },
+  { href: '#/errores', icon: 'review', label: 'Errores', match: (h) => h.startsWith('#/errores') },
+  { href: '#/progress', icon: 'progress', label: 'Progreso', match: (h) => h.startsWith('#/progress') },
+  { href: '#/about', icon: 'about', label: 'Sobre mí', match: (h) => h.startsWith('#/about') },
 ]
 
 function route(h: string) {
   const p = h.replace(/^#\/?/, '').split('/').filter(Boolean)
   switch (p[0]) {
     case undefined:
-      return <Home />
-    case 'lesson':
-      return <LessonView key={p[1]} n={Number(p[1]) || 1} />
-    case 'weekend':
-      return <WeekendView key={p[1]} week={Number(p[1]) || 1} />
+      return <HomeView />
+    case 'modulos':
+      return <ModulesView />
+    case 'm': {
+      const m = moduleById(p[1])
+      if (!m) return <ModulesView />
+      const t = p[2] ? m.topics.find((x) => x.id === p[2]) : undefined
+      return t ? <TopicView key={t.id + (p[3] ?? '')} m={m} t={t} sec={p[3]} /> : <ModuleView m={m} />
+    }
+    case 'errores':
+      return <ErrorsView />
     case 'diagnostic':
       return <DiagnosticView />
     case 'progress':
@@ -46,7 +69,7 @@ function route(h: string) {
         case 'review':
           return <ReviewPage />
         case 'grammar':
-          return p[2] ? <GrammarTopicPage key={p[2]} id={p[2]} /> : <GrammarList />
+          return p[2] ? <GrammarTopicPage key={p[2]} id={p[2]} /> : <ModuleView m={moduleById('grammar')!} />
         case 'vocab':
           return <VocabPage />
         case 'listening':
@@ -63,7 +86,7 @@ function route(h: string) {
           return <DaPage />
       }
   }
-  return <Home />
+  return <HomeView />
 }
 
 function ThemeToggle() {
@@ -91,20 +114,27 @@ export default function App() {
               <small>por {PROFILE.fullName}</small>
             </span>
           </a>
+          <a className={`icon-link${hash.startsWith('#/about') ? ' on' : ''}`} href="#/about" title="Sobre mí" aria-label="Sobre mí">
+            <Icon name="about" size={19} />
+          </a>
+          <a className={`icon-link${hash.startsWith('#/settings') ? ' on' : ''}`} href="#/settings" title="Ajustes" aria-label="Ajustes">
+            <Icon name="settings" size={19} />
+          </a>
+          <ThemeToggle />
+        </div>
+        <div className="topnav-wrap">
           <nav className="topnav" aria-label="Secciones">
-            {NAV.map((n) => (
-              <a key={n.href} href={n.href} className={n.match(hash) ? 'on' : ''} title={n.es}>
-                <Icon name={n.icon} size={18} />
-                <span>{n.label}</span>
+            {TOPNAV.map((n) => (
+              <a key={n.href} href={n.href} className={n.match(hash) ? 'on' : ''}>
+                {n.label}
               </a>
             ))}
           </nav>
-          <ThemeToggle />
         </div>
       </header>
       <main className="main">{loaded ? route(hash) : <p className="muted center">Cargando tu progreso…</p>}</main>
       <nav className="tabbar" aria-label="Secciones">
-        {NAV.map((n) => (
+        {TABBAR.map((n) => (
           <a key={n.href} href={n.href} className={n.match(hash) ? 'on' : ''}>
             <Icon name={n.icon} size={22} />
             <span>{n.label}</span>
