@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Card, Header } from '../components/ui'
 import * as db from '../lib/db'
+import { enviarAJarvis } from '../lib/jarvis'
 import { englishVoices, onVoicesReady, recorderSupported, speak, srSupported, ttsSupported } from '../lib/speech'
 import { useStore } from '../store'
 
@@ -8,6 +9,8 @@ export function Settings() {
   const { profile, updateProfile, reload } = useStore()
   const [voices, setVoices] = useState<SpeechSynthesisVoice[]>([])
   const [msg, setMsg] = useState('')
+  const [jarvis, setJarvis] = useState<{ ok: boolean; mensaje: string } | null>(null)
+  const [enviando, setEnviando] = useState(false)
   useEffect(() => onVoicesReady(() => setVoices(englishVoices())), [])
 
   const exportData = async () => {
@@ -19,6 +22,12 @@ export function Settings() {
     a.click()
     URL.revokeObjectURL(a.href)
     setMsg('Respaldo descargado. Guárdalo en Google Drive, iCloud o tu correo.')
+  }
+
+  const enviarJarvis = async () => {
+    setEnviando(true)
+    setJarvis(await enviarAJarvis())
+    setEnviando(false)
   }
 
   const importData = async (file: File) => {
@@ -88,6 +97,18 @@ export function Settings() {
         </div>
         <p className="small muted">Importar reemplaza el progreso actual de este dispositivo.</p>
         {msg && <p className="feedback ok">{msg}</p>}
+      </Card>
+
+      <Card>
+        <h3>Practicar con Jarvis</h3>
+        <p className="small muted">
+          Si Jarvis está abierto en esta PC, envíale tu avance: así sabe tu nivel, qué role-plays ya hiciste y qué frases te costaron, y
+          practica speaking contigo por voz. Después de enviarlo una vez, se actualiza solo cada vez que practicas speaking.
+        </p>
+        <button className="btn primary" onClick={enviarJarvis} disabled={enviando}>
+          {enviando ? 'Enviando…' : '🤖 Enviar avance a Jarvis'}
+        </button>
+        {jarvis && <p className={`feedback ${jarvis.ok ? 'ok' : 'bad'}`}>{jarvis.mensaje}</p>}
       </Card>
 
       <Card>

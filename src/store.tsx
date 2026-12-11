@@ -4,6 +4,7 @@ import * as db from './lib/db'
 import { addDays, today } from './lib/normalize'
 import { newCard, review, type Grade } from './lib/srs'
 import { setSpeechPrefs } from './lib/speech'
+import { enviarAJarvisLuego } from './lib/jarvis'
 
 export const defaultProfile = (): Profile => ({
   startDate: today(),
@@ -100,6 +101,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
       const d = today()
       const saved = await db.addAttempts(list.map((a) => ({ ...a, ts: now, date: d })))
       setAttempts((prev) => [...prev, ...saved])
+      if (list.some((a) => a.skill === 'speaking')) enviarAJarvisLuego()
       const errorCards: Card[] = []
       for (const a of list) {
         if (a.source === 'diagnostic' || a.source === 'review') continue
