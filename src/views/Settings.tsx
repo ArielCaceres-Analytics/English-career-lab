@@ -20,13 +20,7 @@ export function Settings() {
   useEffect(() => onVoicesReady(() => setVoices(rankedVoices())), [])
 
   const exportData = async () => {
-    const json = await db.exportJson()
-    const blob = new Blob([json], { type: 'application/json' })
-    const a = document.createElement('a')
-    a.href = URL.createObjectURL(blob)
-    a.download = `english-career-lab-respaldo-${new Date().toISOString().slice(0, 10)}.json`
-    a.click()
-    URL.revokeObjectURL(a.href)
+    await db.downloadBackup()
     setMsg('Respaldo descargado. Guárdalo en Google Drive, iCloud o tu correo.')
   }
 

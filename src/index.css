@@ -237,6 +237,7 @@ a { color: var(--brand); }
 .translation-label { font-weight: 600; opacity: 0.75; margin-right: 0.25rem; }
 .wrong-list .tr { display: block; font-size: 0.85rem; opacity: 0.75; }
 .warn-box { background: var(--warn-soft); padding: 0.7rem 0.9rem; border-radius: 12px; font-size: 0.9rem; }
+.ok-box { background: var(--ok-soft); padding: 0.7rem 0.9rem; border-radius: 12px; margin: 0.6rem 0 0; }
 .summary { text-align: center; }
 .summary .progress { margin: 0.8rem 0; }
 .wrong-list { text-align: left; font-size: 0.92rem; padding-left: 1.2rem; }
