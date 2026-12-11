@@ -89,6 +89,8 @@ export function HomeView() {
         </div>
       </section>
 
+      <SaveProgress />
+
       <section className="card">
         <div className="cta-row">
           <div>
@@ -112,8 +114,6 @@ export function HomeView() {
           </div>
         </div>
       </section>
-
-      <SaveProgress />
 
       <ModuleGrid />
 

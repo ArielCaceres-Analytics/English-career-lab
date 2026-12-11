@@ -3,6 +3,47 @@ import * as db from '../lib/db'
 import { enviarAJarvis, jarvisActivo } from '../lib/jarvis'
 import { useStore } from '../store'
 
+/** Guarda el progreso: descarga el respaldo y, si Jarvis ya se usó en esta PC, se lo envía. */
+export async function saveProgress(): Promise<string> {
+  await db.persistStorage()
+  await db.downloadBackup()
+  let text = 'Progreso guardado. Se descargó tu respaldo (.json): guárdalo en Google Drive o en tu correo para no perderlo.'
+  if (jarvisActivo()) {
+    const j = await enviarAJarvis()
+    if (j.ok) text += ' También se envió a Jarvis.'
+  }
+  return text
+}
+
+/** Botón compacto para la barra superior (visible en todas las pantallas). */
+export function SaveButton() {
+  const [toast, setToast] = useState('')
+  const [busy, setBusy] = useState(false)
+  return (
+    <>
+      <button
+        type="button"
+        className="btn-save"
+        title="Guardar progreso"
+        disabled={busy}
+        onClick={async () => {
+          setBusy(true)
+          setToast(await saveProgress())
+          setBusy(false)
+          setTimeout(() => setToast(''), 6000)
+        }}
+      >
+        💾 <span>Guardar</span>
+      </button>
+      {toast && (
+        <p className="toast" role="status">
+          {toast}
+        </p>
+      )}
+    </>
+  )
+}
+
 const fmt = (d: Date) => d.toLocaleDateString('es-PE', { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' })
 
 /** Botón visible en Inicio para guardar (descargar) y recuperar el progreso. */
@@ -15,14 +56,8 @@ export function SaveProgress() {
 
   const save = async () => {
     setBusy(true)
-    await db.persistStorage()
-    await db.downloadBackup()
+    const text = await saveProgress()
     setLast(db.lastBackup())
-    let text = 'Progreso guardado. Se descargó tu respaldo (.json): guárdalo en Google Drive o en tu correo para no perderlo.'
-    if (jarvisActivo()) {
-      const j = await enviarAJarvis()
-      text += j.ok ? ' También se envió a Jarvis.' : ''
-    }
     setMsg({ ok: true, text })
     setBusy(false)
   }

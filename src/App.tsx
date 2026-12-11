@@ -1,3 +1,4 @@
+import { SaveButton } from './components/SaveProgress'
 import { Icon, Logo, type IconName } from './components/icons'
 import { useHash } from './components/ui'
 import { moduleById, MODULES } from './lib/course'
@@ -120,6 +121,7 @@ export default function App() {
           <a className={`icon-link${hash.startsWith('#/settings') ? ' on' : ''}`} href="#/settings" title="Ajustes" aria-label="Ajustes">
             <Icon name="settings" size={19} />
           </a>
+          <SaveButton />
           <ThemeToggle />
         </div>
         <div className="topnav-wrap">
