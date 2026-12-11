@@ -152,6 +152,8 @@ export interface Profile {
   topics?: Record<string, TopicRecord>
   /** Último tema abierto, para «Continuar donde lo dejaste». */
   lastTopic?: string
+  /** Palabras que marcaste como «ya la sé» en «Palabras del tema» (forma base en minúscula). */
+  knownWords?: string[]
 }
 
 /** Contenido de estudio de un tema de gramática (src/content/grammarCourse*.ts). */
@@ -230,6 +232,12 @@ export interface MediaTopicSrc {
 /** Lo que acompaña a un ejercicio: audio que se escucha y/o texto que se lee. */
 export interface ExerciseMedia {
   audio?: string
+  /** Palabra o frase para escuchar su pronunciación (temas de palabras). */
+  say?: string
+  /** true: el botón de pronunciación se muestra antes de responder (la palabra ya está a la vista). */
+  sayBefore?: boolean
+  /** Las opciones están en inglés: cada una lleva su botón para escucharla. */
+  optionAudio?: boolean
   text?: string
   textTitle?: string
   textOpen?: boolean

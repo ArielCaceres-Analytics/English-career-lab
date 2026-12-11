@@ -52,6 +52,8 @@ export interface BuiltWordTopic {
   phrases: DaPhrase[]
   exercises: Exercise[]
   test: Exercise[]
+  /** Pronunciación de la palabra o frase de cada ejercicio. */
+  media: Record<string, ExerciseMedia>
 }
 
 export function buildWordTopic(src: WordTopicSrc, lookup: Map<string, VocabWord>, phraseLookup: Map<string, DaPhrase>): BuiltWordTopic {
@@ -83,31 +85,36 @@ export function buildWordTopic(src: WordTopicSrc, lookup: Map<string, VocabWord>
 
   const ex: string[] = []
   const ids: string[] = []
-  const add = (line: string, id: string) => {
+  const media: Record<string, ExerciseMedia> = {}
+  const add = (line: string, id: string, m?: ExerciseMedia) => {
     ex.push(line)
     ids.push(id)
+    if (m) media[id] = m
   }
+  // El audio se muestra antes de responder solo si la palabra en inglés ya está a la vista.
+  const before = (say: string): ExerciseMedia => ({ say, sayBefore: true })
+  const after = (say: string): ExerciseMedia => ({ say })
   words.forEach((w, i) => {
     const en = clean(w.word)
     const why = `"${en}" = ${esOf(w)}. Ejemplo: ${safe(w.example)}`
     // Guiados: qué significa
     const d = distractors(allEs, esOf(w), 2, `${src.id}g${i}`)
-    if (d.length === 2) add(`C: ¿Qué significa "${en}"? | *${esOf(w)} ~ ${d.join(' ~ ')} | ${why}`, `${src.id}-w${i + 1}g`)
+    if (d.length === 2) add(`C: ¿Qué significa "${en}"? | *${esOf(w)} ~ ${d.join(' ~ ')} | ${why}`, `${src.id}-w${i + 1}g`, before(en))
     // Práctica: completar el ejemplo
     const f = findIn(w.example, en)
-    if (f) add(`F: ${safe(w.example.slice(0, f.at) + '___' + w.example.slice(f.at + f.text.length))} (${esOf(w)}) | ${safe(f.text)} | ${why}`, `${src.id}-w${i + 1}p`)
+    if (f) add(`F: ${safe(w.example.slice(0, f.at) + '___' + w.example.slice(f.at + f.text.length))} (${esOf(w)}) | ${safe(f.text)} | ${why}`, `${src.id}-w${i + 1}p`, after(en))
     // Retos: escribir la palabra en inglés sin opciones
-    add(`T: Escribe en inglés | ${esOf(w)} | ${sameEs(w).join(' ~ ')} | ${why}`, `${src.id}-w${i + 1}r`)
+    add(`T: Escribe en inglés | ${esOf(w)} | ${sameEs(w).join(' ~ ')} | ${why}`, `${src.id}-w${i + 1}r`, after(en))
   })
   phrases.forEach((p, i) => {
     const why = `${safe(p.phrase)} = ${safe(p.es)} (${safe(p.context)})`
     const d = distractors(allPh, safe(p.phrase), 2, `${src.id}pg${i}`)
-    if (d.length === 2) add(`C: ¿Cómo dirías: "${safe(p.es)}"? | *${safe(p.phrase)} ~ ${d.join(' ~ ')} | ${why}`, `${src.id}-p${i + 1}g`)
-    if (p.phrase.split(' ').length <= 12) add(`O: ${safe(p.phrase)} | ${why}`, `${src.id}-p${i + 1}p`)
+    if (d.length === 2) add(`C: ¿Cómo dirías: "${safe(p.es)}"? | *${safe(p.phrase)} ~ ${d.join(' ~ ')} | ${why}`, `${src.id}-p${i + 1}g`, { say: p.phrase, optionAudio: true })
+    if (p.phrase.split(' ').length <= 12) add(`O: ${safe(p.phrase)} | ${why}`, `${src.id}-p${i + 1}p`, after(p.phrase))
     const k = keyWord(p.phrase)
-    if (k) add(`F: ${safe(blank(p.phrase, k))} (${safe(p.es)}) | ${k} | ${why}`, `${src.id}-p${i + 1}f`)
+    if (k) add(`F: ${safe(blank(p.phrase, k))} (${safe(p.es)}) | ${k} | ${why}`, `${src.id}-p${i + 1}f`, after(p.phrase))
     // Retos: escribir la frase completa a partir del español (se aceptan contracciones y sin puntuación)
-    add(`T: Escribe la frase completa en inglés | ${safe(p.es)} | ${safe(p.phrase)} | ${why}`, `${src.id}-p${i + 1}r`)
+    add(`T: Escribe la frase completa en inglés | ${safe(p.es)} | ${safe(p.phrase)} | ${why}`, `${src.id}-p${i + 1}r`, after(p.phrase))
   })
   const exercises = ex.map((l, k) => parseExercise(l, ids[k]))
 
@@ -116,15 +123,18 @@ export function buildWordTopic(src: WordTopicSrc, lookup: Map<string, VocabWord>
   words.forEach((w, i) => {
     const d = distractors(allEn, clean(w.word), 2, `${src.id}t${i}`).filter((x) => !sameEs(w).includes(x))
     if (d.length === 2) pool.push([`C: ¿Cómo se dice "${esOf(w)}" en inglés? | *${clean(w.word)} ~ ${d.join(' ~ ')} | "${clean(w.word)}" = ${esOf(w)}.`, `${src.id}-tw${i + 1}`])
+    media[`${src.id}-tw${i + 1}`] = { say: clean(w.word), optionAudio: true }
   })
   phrases.forEach((p, i) => {
     const k = keyWord(p.phrase, 1)
     if (k) pool.push([`F: ${safe(blank(p.phrase, k))} (${safe(p.es)}) | ${k} | ${safe(p.phrase)}`, `${src.id}-tp${i + 1}`])
+    media[`${src.id}-tp${i + 1}`] = after(p.phrase)
     const d = distractors(allPhEs, safe(p.es), 2, `${src.id}tm${i}`)
     if (d.length === 2) pool.push([`C: ¿Qué significa "${safe(p.phrase)}"? | *${safe(p.es)} ~ ${d.join(' ~ ')} | ${safe(p.context)}`, `${src.id}-tm${i + 1}`])
+    media[`${src.id}-tm${i + 1}`] = before(p.phrase)
   })
   const test = shuffle(pool, seed(src.id)).map(([l, id]) => parseExercise(l, id))
-  return { words, phrases, exercises, test }
+  return { words, phrases, exercises, test, media }
 }
 
 // ───────────── Temas de Listening, Speaking y Reading & Writing ─────────────

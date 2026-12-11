@@ -3,7 +3,7 @@ import { useEffect, useMemo, useState } from 'react'
 import { ExerciseRunner, ExerciseView, expectedText } from '../components/Exercise'
 import { Icon } from '../components/icons'
 import { dueCards } from '../components/Review'
-import { RichText, Speak } from '../components/ui'
+import { Progress, RichText, Speak } from '../components/ui'
 import {
   confirmationAvailable,
   errorsByCourseTopic,
@@ -28,6 +28,7 @@ import {
 import { shuffle } from '../lib/normalize'
 import { useStore, useStudyTimer } from '../store'
 import type { Exercise, Ficha } from '../types'
+import { displayWord, grammarWords, groupOf, posEs, spoken, WORD_GROUPS } from '../lib/words'
 
 // ------------------------------------------------------------ piezas comunes
 
@@ -395,6 +396,113 @@ function WordList({ t }: { t: Topic }) {
   )
 }
 
+/** Grammar: las palabras que usan las oraciones del tema, para aprenderlas antes de los ejercicios. */
+function GrammarWords({ t }: { t: Topic }) {
+  const { profile, updateProfile, cards, addCards } = useStore()
+  const tw = grammarWords()[t.id]
+  const known = useMemo(() => new Set(profile.knownWords ?? []), [profile.knownWords])
+  if (!tw) return null
+  const fresh = tw.fresh
+  const toggle = (base: string) =>
+    updateProfile((p) => {
+      const s = new Set(p.knownWords ?? [])
+      if (s.has(base)) s.delete(base)
+      else s.add(base)
+      return { ...p, knownWords: [...s] }
+    })
+  const knownCount = fresh.filter((w) => known.has(w.base)).length
+  const toReview = fresh.filter((w) => !known.has(w.base) && !cards.has(w.entry.id))
+  const vocab = MODULES.find((m) => m.id === 'vocabulary')
+  const related = (vocab?.topics ?? [])
+    .map((v) => ({ v, n: fresh.filter((w) => v.words?.some((x) => x.id === w.entry.id)).length }))
+    .filter((x) => x.n >= 3)
+    .sort((a, b) => b.n - a.n)
+    .slice(0, 2)
+  return (
+    <div>
+      <div className="callout idea">
+        <b>Antes de empezar:</b> estas son las {fresh.length} palabras nuevas que usan las oraciones de este tema. Léelas, escúchalas y marca ✓ las que ya sabes. Las que no, pásalas a tu repaso con tarjetas.
+        {' '}
+        <span className="muted small">En los ejercicios también puedes tocar cualquier palabra subrayada para ver qué significa.</span>
+      </div>
+      <div className="row between wrap">
+        <div className="grow">
+          <div className="muted small">
+            Ya sabes {knownCount} de {fresh.length}
+          </div>
+          <Progress value={knownCount} max={fresh.length} />
+        </div>
+        {toReview.length > 0 && (
+          <button className="btn" onClick={() => addCards(toReview.map((w) => w.entry.id), 'vocab')}>
+            ➕ Pasar {toReview.length} que no sé a mi repaso
+          </button>
+        )}
+      </div>
+      {WORD_GROUPS.map((g) => {
+        const list = fresh.filter((w) => groupOf(w.entry) === g.key)
+        if (!list.length) return null
+        return (
+          <div key={g.key}>
+            <h3 className="grupo">
+              {g.title} <span className="muted small">· {g.hint}</span>
+            </h3>
+            <ul className="tw-list">
+              {list.map((w) => {
+                const k = known.has(w.base)
+                const forms = w.forms.filter((f) => f.toLowerCase() !== w.entry.word.toLowerCase())
+                return (
+                  <li key={w.base} className={k ? 'sabida' : ''}>
+                    <label className="tw-check" title="Ya la sé">
+                      <input type="checkbox" checked={k} onChange={() => toggle(w.base)} />
+                    </label>
+                    <div className="grow">
+                      <div>
+                        <Speak text={spoken(w.entry)} /> <b>{displayWord(w.entry)}</b> {forms.length > 0 && <span className="muted small">({forms.join(', ')})</span>} <span className="muted small">· {posEs(w.entry.pos)}</span>
+                      </div>
+                      <div className="tw-es">{w.entry.es}</div>
+                      {w.example && (
+                        <div className="small tw-ej">
+                          <Speak text={w.example.en} /> {w.example.en} <span className="muted">— {w.example.es}</span>
+                        </div>
+                      )}
+                    </div>
+                  </li>
+                )
+              })}
+            </ul>
+          </div>
+        )
+      })}
+      {tw.seen.length > 0 && (
+        <details className="tw-seen">
+          <summary className="small">Repaso: {tw.seen.length} palabras que ya salieron en temas anteriores</summary>
+          <p className="small">
+            {tw.seen.map((w, i) => (
+              <span key={w.base}>
+                {i > 0 && ' · '}
+                <b>{displayWord(w.entry)}</b> <span className="muted">{w.entry.es}</span>
+              </span>
+            ))}
+          </p>
+        </details>
+      )}
+      {related.length > 0 && (
+        <p className="small muted">
+          Si quieres practicar más estas palabras:{' '}
+          {related.map((r, i) => (
+            <span key={r.v.id}>
+              {i > 0 && ' · '}
+              <a href={topicHref(r.v)}>
+                Vocabulary {r.v.n}: {r.v.titleEs}
+              </a>
+            </span>
+          ))}
+        </p>
+      )}
+    </div>
+  )
+}
+
 function Section({ id, icon, title, open, children }: { id: string; icon: string; title: string; open?: boolean; children: React.ReactNode }) {
   return (
     <details className="seccion" id={id} open={open}>
@@ -702,6 +810,7 @@ export function TopicView({ m, t, sec }: { m: Module; t: Topic; sec?: string }) 
             </div>
             <div className="lista-lat">
               <div className="titulo-lat">Aprende</div>
+              {t.moduleId === 'grammar' && <button onClick={() => go('s-vocab')}>🔤 Palabras del tema</button>}
               <button onClick={() => go('s-porque')}>Por qué importa</button>
               <button onClick={() => go('s-fichas')}>📒 Conceptos (fichas)</button>
               {(t.words?.length || t.phrases?.length) && <button onClick={() => go('s-palabras')}>🗂️ Palabras y frases</button>}
@@ -740,6 +849,12 @@ export function TopicView({ m, t, sec }: { m: Module; t: Topic; sec?: string }) 
               </button>
             )}
           </div>
+
+          {t.moduleId === 'grammar' && grammarWords()[t.id] && (
+            <Section id="s-vocab" icon="🔤" title={`Palabras del tema (${grammarWords()[t.id].fresh.length} nuevas)`} open={learnOpen}>
+              <GrammarWords t={t} />
+            </Section>
+          )}
 
           <Section id="s-porque" icon="🎯" title="¿Por qué importa?" open={learnOpen}>
             <RichText text={t.porque} />
