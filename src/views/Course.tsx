@@ -1,3 +1,4 @@
+import { SaveProgress } from '../components/SaveProgress'
 import { useEffect, useMemo, useState } from 'react'
 import { ExerciseRunner, ExerciseView, expectedText } from '../components/Exercise'
 import { Icon } from '../components/icons'
@@ -111,6 +112,8 @@ export function HomeView() {
           </div>
         </div>
       </section>
+
+      <SaveProgress />
 
       <ModuleGrid />
 

@@ -92,3 +92,39 @@ export async function resetAll() {
   await Promise.all(['kv', 'attempts', 'cards', 'days'].map((s) => tx.objectStore(s).clear()))
   await tx.done
 }
+
+const LAST_BACKUP = 'ecl-ultimo-respaldo'
+
+/** Descarga el respaldo como archivo .json y recuerda la fecha. */
+export async function downloadBackup(): Promise<void> {
+  const json = await exportJson()
+  const blob = new Blob([json], { type: 'application/json' })
+  const a = document.createElement('a')
+  a.href = URL.createObjectURL(blob)
+  a.download = `english-career-lab-respaldo-${new Date().toISOString().slice(0, 10)}.json`
+  a.click()
+  setTimeout(() => URL.revokeObjectURL(a.href), 1000)
+  try {
+    localStorage.setItem(LAST_BACKUP, new Date().toISOString())
+  } catch {
+    /* sin almacenamiento */
+  }
+}
+
+export function lastBackup(): Date | undefined {
+  try {
+    const v = localStorage.getItem(LAST_BACKUP)
+    return v ? new Date(v) : undefined
+  } catch {
+    return undefined
+  }
+}
+
+/** Pide al navegador que no borre los datos de la app aunque falte espacio. */
+export async function persistStorage(): Promise<boolean> {
+  try {
+    return (await navigator.storage?.persist?.()) ?? false
+  } catch {
+    return false
+  }
+}
