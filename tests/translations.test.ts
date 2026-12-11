@@ -15,14 +15,14 @@ describe('traducciones', () => {
     expect(missing).toEqual([])
   })
 
-  test('cada ejercicio de Vocabulary y Data English muestra una traducción', () => {
+  test('cada ejercicio de los demás módulos muestra una traducción', () => {
     const missing: string[] = []
-    for (const id of ['vocabulary', 'da']) {
+    for (const id of ['vocabulary', 'da', 'listening', 'speaking', 'readwrite']) {
       const m = MODULES.find((x) => x.id === id)!
       for (const t of m.topics)
         for (const e of [...t.exercises, ...t.test]) {
           // «¿Qué significa…?» y «¿Cómo se dice…?» ya muestran el español en las opciones.
-          if (e.kind === 'choice' && /^¿(Qué significa|Cómo se dice)/.test(e.prompt)) continue
+          if (e.kind === 'choice' && /^(¿Qué significa|¿Cómo se dice|🎧 Escucha\. ¿Qué te dijeron)/.test(e.prompt)) continue
           if (!translationFor(e)) missing.push(`${e.id}: ${fullSentence(e) ?? e.explain}`)
         }
     }

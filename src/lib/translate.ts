@@ -4,7 +4,21 @@ import { normalize } from './normalize'
 import { esGrammar } from '../content/es/grammar'
 import { esVocab } from '../content/es/vocab'
 import { esDa } from '../content/es/da'
+import { esSkills } from '../content/es/skills'
 import { daPhrases } from '../content'
+
+/** Quita las instrucciones en español que van antes de la oración. */
+function stripLabel(p: string): string {
+  return p
+    .replace(/^.*\bResponde:\s*/, '')
+    .replace(/^🎧\s*Escucha y completa:\s*/, '')
+    .replace(/^Completa la oración del modelo[^:]*:\s*/, '')
+}
+
+/** Clave para preguntas de comprensión sin oración: «pregunta => respuesta». */
+export function questionKey(e: Exercise): string | null {
+  return e.kind === 'choice' && !fullSentence(e) && /^[A-Z"]/.test(e.prompt) ? `${e.prompt} => ${e.options[e.answer]}` : null
+}
 
 /** Oración completa en inglés de un ejercicio, ya resuelta. null si el ejercicio no tiene una oración. */
 export function fullSentence(e: Exercise): string | null {
@@ -12,7 +26,7 @@ export function fullSentence(e: Exercise): string | null {
   if (e.kind === 'correct' || e.kind === 'transform') return e.answers[0]
   const ans = e.kind === 'choice' ? e.options[e.answer] : e.answers[0]
   if (e.prompt.includes('___')) {
-    const s = e.prompt.replace(/\s*\([^)]*\)\s*/g, ' ').replace('___', ans).replace(/\s+/g, ' ').replace(/\s+([.,!?])/g, '$1').replace(/\s+'(ll|m|re|s|ve|d)\b/g, "'$1").trim()
+    const s = stripLabel(e.prompt).replace(/\s*\([^)]*\)\s*/g, ' ').replace('___', ans).replace(/\s+/g, ' ').replace(/\s+([.,!?])/g, '$1').replace(/\s+'(ll|m|re|s|ve|d)\b/g, "'$1").trim()
     // Si el espacio estaba al inicio de una oración, va con mayúscula.
     return s.replace(/(^|[.!?]\s+)([a-z])/g, (_, a: string, b: string) => a + b.toUpperCase())
   }
@@ -35,7 +49,7 @@ export function parseTranslations(src: string): Map<string, string> {
 let dict: Map<string, string> | undefined
 function all(): Map<string, string> {
   if (dict) return dict
-  dict = parseTranslations([esGrammar, esVocab, esDa].join('\n'))
+  dict = parseTranslations([esGrammar, esVocab, esDa, esSkills].join('\n'))
   // Las frases de Data Analyst ya traen su traducción en el contenido.
   for (const p of daPhrases) if (!dict.has(normalize(p.phrase))) dict.set(normalize(p.phrase), p.es)
   return dict
@@ -53,6 +67,9 @@ export function translationFor(e: Exercise): { en: string; es: string; example?:
   const en = fullSentence(e)
   const es = en ? translationOf(en) : undefined
   if (en && es) return { en, es }
+  const q = questionKey(e)
+  const qEs = q ? translationOf(q) : undefined
+  if (q && qEs) return { en: q, es: qEs }
   const m = e.explain.match(/Ejemplo: (.+)$/)
   const exEs = m ? translationOf(m[1]) : undefined
   return m && exEs ? { en: m[1].trim(), es: exEs, example: true } : undefined
