@@ -7,6 +7,7 @@ import { vocab1 } from './vocab1'
 import { vocab2 } from './vocab2'
 import { vocab3 } from './vocab3'
 import { vocab4 } from './vocab4'
+import { vocab5 } from './vocab5'
 import { daPhrases as daPhrasesSrc, daTerms as daTermsSrc } from './da'
 import { dialogues1 } from './dialogues1'
 import { dialogues2 } from './dialogues2'
@@ -26,7 +27,7 @@ export const grammarTopics: GrammarTopic[] = [...grammar1, ...grammar2, ...gramm
 }))
 export const topicById = Object.fromEntries(grammarTopics.map((t) => [t.id, t]))
 
-const general = parseLines<VocabWord>([vocab1, vocab2, vocab3, vocab4].join('\n'), ['word', 'pos', 'es', 'example'], 'v')
+const general = parseLines<VocabWord>([vocab1, vocab2, vocab3, vocab4, vocab5].join('\n'), ['word', 'pos', 'es', 'example'], 'v')
 const da = parseLines<VocabWord>(daTermsSrc, ['word', 'pos', 'es', 'example'], 'da').map((w) => ({ ...w, da: true }))
 export const generalWords: VocabWord[] = general
 export const daWords: VocabWord[] = da

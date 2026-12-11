@@ -4,6 +4,11 @@ import { matches, normalize, shuffle } from '../lib/normalize'
 import { useStore } from '../store'
 import { Progress, Speak } from './ui'
 import { fullSentence, translationFor } from '../lib/translate'
+import type { VocabWord } from '../types'
+import { Glossed, splitPrompt, WordInfo, WordsOfExercise } from './WordHelp'
+
+// Ejercicios que preguntan justo el significado: la ayuda de palabras aparece recién al responder.
+const ASKS_MEANING = /significa|¿Cómo se dice|¿Cómo dirías|Escribe en inglés|Escribe la frase/
 
 const KIND_ES: Record<Exercise['kind'], string> = {
   choice: 'Elige la opción correcta',
@@ -29,16 +34,17 @@ export function ExerciseView({ ex, onAnswered, audio, hints, media }: { ex: Exer
   const sound = audio ?? media?.audio
   const [shown, setShown] = useState(0)
   const [given, setGiven] = useState('')
-  const [picked, setPicked] = useState<number | null>(null)
+  const [pickedOpt, setPicked] = useState<number | null>(null)
   const [built, setBuilt] = useState<number[]>([])
   const [result, setResult] = useState<null | boolean>(null)
   const tokens = useMemo(() => (ex.kind === 'order' ? shuffle(ex.sentence.split(' ')) : []), [ex])
+  const [picked, setWord] = useState<VocabWord | null>(null)
 
   const check = (choice?: number) => {
     let ok = false
     let g = ''
     if (ex.kind === 'choice') {
-      const i = choice ?? picked
+      const i = choice ?? pickedOpt
       if (i === null || i === undefined) return
       ok = i === ex.answer
       g = ex.options[i]
@@ -58,6 +64,18 @@ export function ExerciseView({ ex, onAnswered, audio, hints, media }: { ex: Exer
   const done = result !== null
   const sentence = fullSentence(ex)
   const tr = done ? translationFor(ex) : undefined
+  const instruction = ex.kind === 'transform' ? ex.instruction : ''
+  const asksMeaning = ASKS_MEANING.test(ex.kind === 'order' ? '' : ex.prompt) || ASKS_MEANING.test(instruction)
+  const help = done || !asksMeaning
+  const promptParts = ex.kind === 'order' ? [] : splitPrompt(ex.prompt, /Escribe (en inglés|la frase)/.test(instruction))
+  const optionsEn = ex.kind === 'choice' && !/significa/.test(ex.prompt)
+  const visibleEn = [
+    ...promptParts.filter((p) => p.en).map((p) => p.text),
+    ...(optionsEn ? ex.options : []),
+    ...(ex.kind === 'order' ? [ex.sentence] : []),
+    ...(done && sentence ? [sentence] : []),
+  ].join(' . ')
+  const say = media?.say
 
   return (
     <div className="exercise">
@@ -74,21 +92,44 @@ export function ExerciseView({ ex, onAnswered, audio, hints, media }: { ex: Exer
           <div className="ctx-text">{media.text}</div>
         </details>
       )}
-      {ex.kind !== 'order' && <p className="prompt">{ex.prompt}</p>}
+      {ex.kind !== 'order' && (
+        <p className="prompt">
+          {help
+            ? promptParts.map((p, k) => (p.en ? <Glossed key={k} text={p.text} picked={picked} onPick={(w) => setWord(picked?.id === w.id ? null : w)} /> : <span key={k}>{p.text}</span>))
+            : ex.prompt}
+        </p>
+      )}
+      {picked && help && <WordInfo w={picked} onClose={() => setWord(null)} />}
+      {say && (media?.sayBefore || done) && (
+        <div className="audio-row">
+          <Speak text={say} label={`Escuchar «${say.length > 40 ? 'la frase' : say}»`} />
+          <Speak text={say} rate={0.6} label="Lento" />
+        </div>
+      )}
 
       {ex.kind === 'choice' && (
         <div className="options">
-          {ex.options.map((o, i) => (
-            <button
-              key={i}
-              type="button"
-              disabled={done}
-              className={`option${done && i === ex.answer ? ' right' : ''}${done && i === picked && i !== ex.answer ? ' wrong' : ''}`}
-              onClick={() => check(i)}
-            >
-              {o}
-            </button>
-          ))}
+          {ex.options.map((o, i) => {
+            const b = (
+              <button
+                key={i}
+                type="button"
+                disabled={done}
+                className={`option${done && i === ex.answer ? ' right' : ''}${done && i === pickedOpt && i !== ex.answer ? ' wrong' : ''}`}
+                onClick={() => check(i)}
+              >
+                {o}
+              </button>
+            )
+            return media?.optionAudio ? (
+              <div key={i} className="option-row">
+                {b}
+                <Speak text={o} />
+              </div>
+            ) : (
+              b
+            )
+          })}
         </div>
       )}
 
@@ -143,6 +184,8 @@ export function ExerciseView({ ex, onAnswered, audio, hints, media }: { ex: Exer
           )}
         </div>
       )}
+
+      {help && <WordsOfExercise key={done ? 'done' : 'open'} text={visibleEn} />}
 
       {hints && hints.length > 0 && !done && (
         <div className="hints">
