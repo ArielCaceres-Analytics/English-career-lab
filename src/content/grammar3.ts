@@ -31,7 +31,7 @@ F: I ___ (poder) speak a little English. | can | can + verbo base.
 F: She ___ (no poder) come to the meeting. | can't ~ cannot ~ can not | Negativo de can.
 F: ___ you send me the file? | can ~ could | Pedido: Can/Could you…?
 F: ___ (No) forget to save the file. | don't ~ do not | Imperativo negativo: Don't…
-F: ___ (Hagamos) a short break. | let's ~ let us | Sugerencia: Let's.
+F: ___ (Hagamos) take a short break. | let's ~ let us | Sugerencia: Let's.
 F: Can she ___ (drive)? | drive | Después de can: verbo base.
 F: ___ (Revisa) the numbers again. | check ~ review | Imperativo: verbo base.
 F: Could you speak more ___, please? | slowly | Speak more slowly = hable más despacio.

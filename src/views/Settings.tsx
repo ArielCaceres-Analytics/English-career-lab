@@ -2,8 +2,14 @@ import { useEffect, useState } from 'react'
 import { Card, Header } from '../components/ui'
 import * as db from '../lib/db'
 import { enviarAJarvis } from '../lib/jarvis'
-import { englishVoices, onVoicesReady, recorderSupported, speak, srSupported, ttsSupported } from '../lib/speech'
+import { onVoicesReady, rankedVoices, voiceScore, recorderSupported, speak, stopSpeaking, srSupported, ttsSupported } from '../lib/speech'
 import { useStore } from '../store'
+
+const SPEEDS = [
+  { label: '🐢 Lenta', rate: 0.65 },
+  { label: 'Normal', rate: 0.8 },
+  { label: 'Natural', rate: 0.95 },
+]
 
 export function Settings() {
   const { profile, updateProfile, reload } = useStore()
@@ -11,7 +17,7 @@ export function Settings() {
   const [msg, setMsg] = useState('')
   const [jarvis, setJarvis] = useState<{ ok: boolean; mensaje: string } | null>(null)
   const [enviando, setEnviando] = useState(false)
-  useEffect(() => onVoicesReady(() => setVoices(englishVoices())), [])
+  useEffect(() => onVoicesReady(() => setVoices(rankedVoices())), [])
 
   const exportData = async () => {
     const json = await db.exportJson()
@@ -48,18 +54,30 @@ export function Settings() {
         {ttsSupported ? (
           <>
             <select value={profile.voiceURI ?? ''} onChange={(e) => updateProfile((p) => ({ ...p, voiceURI: e.target.value || undefined }))}>
-              <option value="">Automática (inglés de EE.UU.)</option>
+              <option value="">Automática (la voz más clara disponible{voices[0] ? `: ${voices[0].name}` : ''})</option>
               {voices.map((v) => (
                 <option key={v.voiceURI} value={v.voiceURI}>
+                  {voiceScore(v) >= 60 ? '★ ' : ''}
                   {v.name} ({v.lang})
                 </option>
               ))}
             </select>
+            <p className="small muted">
+              ★ = voz de alta calidad. En Windows, las voces más claras son las «Natural» de Microsoft (Aria, Jenny), que aparecen en <b>Microsoft Edge</b>; en Chrome, «Google US English».
+            </p>
+            <div className="row">
+              {SPEEDS.map((s) => (
+                <button key={s.rate} type="button" className={`btn${Math.abs(profile.rate - s.rate) < 0.01 ? ' primary' : ''}`} onClick={() => updateProfile((p) => ({ ...p, rate: s.rate }))}>
+                  {s.label}
+                </button>
+              ))}
+            </div>
             <label className="field">
               Velocidad: {profile.rate.toFixed(2)}
               <input type="range" min={0.5} max={1.2} step={0.05} value={profile.rate} onChange={(e) => updateProfile((p) => ({ ...p, rate: Number(e.target.value) }))} />
             </label>
-            <button className="btn" onClick={() => speak('Hi! I am a data analyst. I work with Excel, SQL and Power BI.')}>
+            <p className="small muted">Esta es tu velocidad «normal». Los botones «Lento» de cada ejercicio van siempre más despacio que ella.</p>
+            <button className="btn" onClick={() => { stopSpeaking(); void speak('Hi! I am a data analyst. I work with Excel, SQL and Power BI.') }}>
               🔊 Probar voz
             </button>
           </>

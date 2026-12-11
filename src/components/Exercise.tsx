@@ -3,6 +3,7 @@ import type { Attempt, Exercise, ExerciseMedia, Skill } from '../types'
 import { matches, normalize, shuffle } from '../lib/normalize'
 import { useStore } from '../store'
 import { Progress, Speak } from './ui'
+import { fullSentence, translationFor } from '../lib/translate'
 
 const KIND_ES: Record<Exercise['kind'], string> = {
   choice: 'Elige la opción correcta',
@@ -21,17 +22,6 @@ export function expectedText(e: Exercise): string {
     default:
       return e.answers[0]
   }
-}
-
-/** Oración completa para escuchar después de responder. */
-function fullSentence(e: Exercise): string | null {
-  if (e.kind === 'order') return e.sentence
-  if (e.kind === 'correct' || e.kind === 'transform') return e.answers[0]
-  if ((e.kind === 'fill' || e.kind === 'choice') && e.prompt.includes('___')) {
-    const ans = expectedText(e)
-    return e.prompt.replace(/\s*\([^)]*\)\s*/g, ' ').replace('___', ans).replace(/\s+/g, ' ').trim()
-  }
-  return null
 }
 
 /** Una pregunta: muestra el ejercicio, valida y explica en español. */
@@ -67,6 +57,7 @@ export function ExerciseView({ ex, onAnswered, audio, hints, media }: { ex: Exer
 
   const done = result !== null
   const sentence = fullSentence(ex)
+  const tr = done ? translationFor(ex) : undefined
 
   return (
     <div className="exercise">
@@ -177,6 +168,11 @@ export function ExerciseView({ ex, onAnswered, audio, hints, media }: { ex: Exer
             </p>
           )}
           {ex.explain && <p>{ex.explain}</p>}
+          {tr && (
+            <p className="translation">
+              <span className="translation-label">En español:</span> {tr.es}
+            </p>
+          )}
           {sentence && <Speak text={sentence} label="Escuchar la oración" />}
         </div>
       )}
@@ -230,6 +226,7 @@ export function ExerciseRunner({
               {wrong.map((e) => (
                 <li key={e.id}>
                   {e.kind === 'order' ? e.sentence : e.prompt} → <b>{expectedText(e)}</b>
+                  {translationFor(e) && <span className="tr">{translationFor(e)!.es}</span>}
                 </li>
               ))}
             </ul>

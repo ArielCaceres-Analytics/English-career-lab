@@ -15,36 +15,88 @@ export function onVoicesReady(cb: () => void) {
   return () => speechSynthesis.removeEventListener('voiceschanged', cb)
 }
 
-let prefs: { voiceURI?: string; rate: number } = { rate: 0.9 }
+/** Velocidad «normal» por defecto. Las velocidades fijas de cada botón se escalan respecto a ella. */
+export const DEFAULT_RATE = 0.8
+const BASE_RATE = 0.9
+
+let prefs: { voiceURI?: string; rate: number } = { rate: DEFAULT_RATE }
 export function setSpeechPrefs(p: { voiceURI?: string; rate: number }) {
   prefs = p
 }
 
-function pickVoice(alt = false): SpeechSynthesisVoice | undefined {
-  const voices = englishVoices()
-  if (!voices.length) return undefined
-  const us = voices.filter((v) => v.lang.replace('_', '-').toLowerCase() === 'en-us')
-  const pool = us.length ? us : voices
-  const chosen = voices.find((v) => v.voiceURI === prefs.voiceURI) ?? pool[0]
-  if (!alt) return chosen
-  return pool.find((v) => v !== chosen) ?? voices.find((v) => v !== chosen) ?? chosen
+/** Puntaje de calidad: las voces neuronales («Natural», «Online», Google) suenan mucho más claras que las de escritorio. */
+export function voiceScore(v: Pick<SpeechSynthesisVoice, 'name' | 'lang'>): number {
+  const name = v.name.toLowerCase()
+  const lang = v.lang.replace('_', '-').toLowerCase()
+  let s = 0
+  if (/natural|neural|online|premium|enhanced/.test(name)) s += 100
+  if (/aria|jenny|ava|andrew|emma|brian|guy|michelle|samantha|sonia|libby|ryan/.test(name)) s += 30
+  if (name.includes('google')) s += 60
+  if (lang === 'en-us') s += 20
+  else if (lang === 'en-gb') s += 10
+  if (/david|zira|mark|hazel|george|espeak/.test(name) && !/natural|online/.test(name)) s -= 20
+  return s
 }
 
-export function speak(text: string, opts: { rate?: number; alt?: boolean } = {}): Promise<void> {
+/** Voces en inglés de mejor a peor. */
+export function rankedVoices(): SpeechSynthesisVoice[] {
+  return englishVoices()
+    .map((v, i) => ({ v, i, s: voiceScore(v) }))
+    .sort((a, b) => b.s - a.s || a.i - b.i)
+    .map((x) => x.v)
+}
+
+function pickVoice(alt = false): SpeechSynthesisVoice | undefined {
+  const pool = rankedVoices()
+  if (!pool.length) return undefined
+  const chosen = pool.find((v) => v.voiceURI === prefs.voiceURI) ?? pool[0]
+  if (!alt) return chosen
+  // Segunda voz para diálogos: la mejor que no sea la elegida (de preferencia del mismo acento).
+  return pool.find((v) => v !== chosen && v.lang === chosen.lang) ?? pool.find((v) => v !== chosen) ?? chosen
+}
+
+/** Divide en oraciones para leer con pausas cortas (y evitar que Chrome corte audios largos). */
+export function splitSentences(text: string): string[] {
+  const parts = text.match(/[^.!?…]+(?:[.!?…]+["')\]]*|$)/g) ?? [text]
+  return parts.map((p) => p.trim()).filter(Boolean)
+}
+
+const pause = (ms: number) => new Promise((r) => setTimeout(r, ms))
+let session = 0
+
+function sayOne(text: string, rate: number, v?: SpeechSynthesisVoice): Promise<void> {
   return new Promise((resolve) => {
-    if (!ttsSupported) return resolve()
     const u = new SpeechSynthesisUtterance(text)
-    const v = pickVoice(opts.alt)
     if (v) u.voice = v
     u.lang = v?.lang ?? 'en-US'
-    u.rate = opts.rate ?? prefs.rate
+    u.rate = rate
     u.onend = () => resolve()
     u.onerror = () => resolve()
     speechSynthesis.speak(u)
   })
 }
 
+/**
+ * Lee el texto. `rate` es una velocidad fija pensada para la velocidad base 0.9;
+ * se ajusta a la velocidad elegida en Ajustes (así «Lento» siempre es más lento que «Normal»).
+ */
+export async function speak(text: string, opts: { rate?: number; alt?: boolean } = {}): Promise<void> {
+  if (!ttsSupported) return
+  const id = ++session
+  const scale = prefs.rate / BASE_RATE
+  const rate = Math.max(0.5, Math.min(1.3, opts.rate !== undefined ? opts.rate * scale : prefs.rate))
+  const v = pickVoice(opts.alt)
+  const parts = splitSentences(text)
+  const gap = rate < 0.75 ? 450 : 250
+  for (let i = 0; i < parts.length; i++) {
+    if (id !== session) return
+    await sayOne(parts[i], rate, v)
+    if (i < parts.length - 1 && id === session) await pause(gap)
+  }
+}
+
 export function stopSpeaking() {
+  session++
   if (ttsSupported) speechSynthesis.cancel()
 }
 
