@@ -170,7 +170,15 @@ export function ExerciseView({ ex, onAnswered, audio, hints, media }: { ex: Exer
           {ex.explain && <p>{ex.explain}</p>}
           {tr && (
             <p className="translation">
-              <span className="translation-label">En español:</span> {tr.es}
+              {tr.example ? (
+                <>
+                  <span className="translation-label">Ejemplo:</span> {tr.en} → {tr.es}
+                </>
+              ) : (
+                <>
+                  <span className="translation-label">En español:</span> {tr.es}
+                </>
+              )}
             </p>
           )}
           {sentence && <Speak text={sentence} label="Escuchar la oración" />}

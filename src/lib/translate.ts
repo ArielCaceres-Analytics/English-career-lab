@@ -2,6 +2,9 @@
 import type { Exercise } from '../types'
 import { normalize } from './normalize'
 import { esGrammar } from '../content/es/grammar'
+import { esVocab } from '../content/es/vocab'
+import { esDa } from '../content/es/da'
+import { daPhrases } from '../content'
 
 /** Oración completa en inglés de un ejercicio, ya resuelta. null si el ejercicio no tiene una oración. */
 export function fullSentence(e: Exercise): string | null {
@@ -30,15 +33,27 @@ export function parseTranslations(src: string): Map<string, string> {
 }
 
 let dict: Map<string, string> | undefined
-const all = () => (dict ??= parseTranslations([esGrammar].join('\n')))
+function all(): Map<string, string> {
+  if (dict) return dict
+  dict = parseTranslations([esGrammar, esVocab, esDa].join('\n'))
+  // Las frases de Data Analyst ya traen su traducción en el contenido.
+  for (const p of daPhrases) if (!dict.has(normalize(p.phrase))) dict.set(normalize(p.phrase), p.es)
+  return dict
+}
 
 export function translationOf(sentence: string): string | undefined {
   return all().get(normalize(sentence))
 }
 
-export function translationFor(e: Exercise): { en: string; es: string } | undefined {
+/**
+ * Traducción para mostrar después de responder.
+ * example = true cuando la respuesta es una palabra suelta y se traduce su oración de ejemplo.
+ */
+export function translationFor(e: Exercise): { en: string; es: string; example?: boolean } | undefined {
   const en = fullSentence(e)
-  if (!en) return undefined
-  const es = translationOf(en)
-  return es ? { en, es } : undefined
+  const es = en ? translationOf(en) : undefined
+  if (en && es) return { en, es }
+  const m = e.explain.match(/Ejemplo: (.+)$/)
+  const exEs = m ? translationOf(m[1]) : undefined
+  return m && exEs ? { en: m[1].trim(), es: exEs, example: true } : undefined
 }

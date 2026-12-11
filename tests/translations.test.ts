@@ -15,6 +15,20 @@ describe('traducciones', () => {
     expect(missing).toEqual([])
   })
 
+  test('cada ejercicio de Vocabulary y Data English muestra una traducción', () => {
+    const missing: string[] = []
+    for (const id of ['vocabulary', 'da']) {
+      const m = MODULES.find((x) => x.id === id)!
+      for (const t of m.topics)
+        for (const e of [...t.exercises, ...t.test]) {
+          // «¿Qué significa…?» y «¿Cómo se dice…?» ya muestran el español en las opciones.
+          if (e.kind === 'choice' && /^¿(Qué significa|Cómo se dice)/.test(e.prompt)) continue
+          if (!translationFor(e)) missing.push(`${e.id}: ${fullSentence(e) ?? e.explain}`)
+        }
+    }
+    expect(missing).toEqual([])
+  })
+
   test('arma la oración completa con mayúscula y contracciones pegadas', () => {
     expect(fullSentence({ id: 'x', kind: 'fill', prompt: '___ (be) she a data analyst?', answers: ['is'], explain: '' })).toBe('Is she a data analyst?')
     expect(fullSentence({ id: 'x', kind: 'fill', prompt: "I ___ (will) answer it.", answers: ["'ll"], explain: '' })).toBe("I'll answer it.")
