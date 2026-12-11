@@ -143,6 +143,8 @@ export interface Profile {
   newWordsPerDay: number
   voiceURI?: string
   rate: number
+  /** Versión de los ajustes de audio (para migrar la velocidad por defecto). */
+  audioV?: number
   lessons: Record<number, { steps: Partial<Record<StepKey, boolean>>; completed?: string; introduced?: number }>
   weekends: Record<number, { steps: Partial<Record<WeekendStepKey, boolean>>; testScore?: number }>
   introducedWords: number

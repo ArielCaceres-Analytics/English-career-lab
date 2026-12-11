@@ -3,13 +3,14 @@ import type { Attempt, Card, DayLog, Profile, StepKey, TopicRecord, WeekendStepK
 import * as db from './lib/db'
 import { addDays, today } from './lib/normalize'
 import { newCard, review, type Grade } from './lib/srs'
-import { setSpeechPrefs } from './lib/speech'
+import { DEFAULT_RATE, setSpeechPrefs } from './lib/speech'
 import { enviarAJarvisLuego } from './lib/jarvis'
 
 export const defaultProfile = (): Profile => ({
   startDate: today(),
   newWordsPerDay: 15,
-  rate: 0.9,
+  rate: DEFAULT_RATE,
+  audioV: 1,
   lessons: {},
   weekends: {},
   introducedWords: 0,
@@ -51,8 +52,10 @@ export function StoreProvider({ children }: { children: ReactNode }) {
 
   const reload = useCallback(async () => {
     const snap = await db.loadAll()
-    const p = { ...defaultProfile(), ...(snap.profile ?? {}) }
-    if (!snap.profile) await db.saveProfile(p)
+    let p = { ...defaultProfile(), ...(snap.profile ?? {}) }
+    // Audio v1: la velocidad por defecto bajó de 0.9 a 0.8 (solo si no la habías cambiado).
+    if (snap.profile && !snap.profile.audioV) p = { ...p, rate: p.rate === 0.9 ? DEFAULT_RATE : p.rate, audioV: 1 }
+    if (!snap.profile || p.audioV !== snap.profile.audioV) await db.saveProfile(p)
     setProfile(p)
     setAttempts(snap.attempts)
     setCards(new Map(snap.cards.map((c) => [c.id, c])))

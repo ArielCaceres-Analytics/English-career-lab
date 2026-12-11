@@ -233,6 +233,9 @@ a { color: var(--brand); }
 .feedback.ok { background: var(--ok-soft); }
 .feedback.bad { background: var(--bad-soft); }
 .feedback strong { display: block; margin-bottom: 0.2rem; }
+.feedback .translation { margin: 0.5rem 0 0.3rem; padding-top: 0.5rem; border-top: 1px dashed color-mix(in srgb, currentColor 25%, transparent); }
+.translation-label { font-weight: 600; opacity: 0.75; margin-right: 0.25rem; }
+.wrong-list .tr { display: block; font-size: 0.85rem; opacity: 0.75; }
 .warn-box { background: var(--warn-soft); padding: 0.7rem 0.9rem; border-radius: 12px; font-size: 0.9rem; }
 .summary { text-align: center; }
 .summary .progress { margin: 0.8rem 0; }
