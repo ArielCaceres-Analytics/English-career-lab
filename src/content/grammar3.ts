@@ -73,45 +73,45 @@ E: Can I to sit here? | Can I sit here? | Después de can no se usa "to".`,
 
 Palabras clave: **yesterday, last week, last year, two days ago, in 2023**.`,
     items: `
-C: I ___ at the office yesterday. | were ~ *was ~ am | I → was.
-C: They ___ in the meeting last Monday. | was ~ *were ~ are | They → were.
-C: ___ you at work yesterday? | Was ~ *Were ~ Did | You → Were.
-C: The report ___ ready on time. | weren't ~ *wasn't ~ didn't | The report (it) → wasn't.
-C: I ___ the data yesterday. | clean ~ *cleaned ~ cleaning | Pasado regular: + ed.
+C: I ___ at home yesterday. | were ~ *was ~ am | I → was.
+C: They ___ at the beach last Monday. | was ~ *were ~ are | They → were.
+C: ___ you at school yesterday? | Was ~ *Were ~ Did | You → Were.
+C: The movie ___ very good. | weren't ~ *wasn't ~ didn't | The movie (it) → wasn't.
+C: I ___ my room yesterday. | clean ~ *cleaned ~ cleaning | Pasado regular: + ed.
 C: She ___ English last year. | studyed ~ *studied ~ studies | Consonante + y → ied.
-C: We ___ the project two weeks ago. | start ~ *started ~ starting | Ago → pasado.
-C: The server ___ at 3 p.m. | stoped ~ *stopped ~ stops | Una sílaba corta: stop → stopped.
+C: We ___ English classes two weeks ago. | start ~ *started ~ starting | Ago → pasado.
+C: The bus ___ at the corner. | stoped ~ *stopped ~ stops | Una sílaba corta: stop → stopped.
 C: In "updated", -ed sounds like… | /t/ ~ /d/ ~ */ɪd/ | Después de t o d suena /ɪd/.
 C: In "worked", -ed sounds like… | */t/ ~ /d/ ~ /ɪd/ | Después de k (sonido sordo) suena /t/.
 C: In "cleaned", -ed sounds like… | /t/ ~ */d/ ~ /ɪd/ | Después de n (sonido sonoro) suena /d/.
 C: It ___ very cold last night. | were ~ *was ~ is | It → was.
 F: I ___ (be) in Lima last week. | was | I → was.
-F: The meetings ___ (be) very long yesterday. | were | Plural → were.
-F: She ___ (call) the client yesterday. | called | call → called.
+F: The streets ___ (be) very busy yesterday. | were | Plural → were.
+F: She ___ (call) her mother yesterday. | called | call → called.
 F: We ___ (analyze) the survey last month. | analyzed ~ analysed | analyze → analyzed.
-F: He ___ (update) the dashboard on Friday. | updated | update → updated.
+F: He ___ (paint) his house on Saturday. | painted | paint → painted.
 F: I ___ (not / be) at home. | wasn't ~ was not | Negativo: wasn't.
-F: They ___ (not / be) happy with the results. | weren't ~ were not | Negativo plural: weren't.
-F: ___ the file correct? | was | Pregunta singular → Was.
-F: I ___ (plan) the project in January. | planned | plan → planned (doble n).
-F: The client ___ (ask) for a new report. | asked | ask → asked.
-O: I was at the office yesterday. | was + lugar + tiempo.
-O: We worked on the report last week. | Verbo en pasado + last week.
-O: Were you in the meeting? | Were + you…
-O: She cleaned the data two days ago. | pasado + ago.
-O: The results were very good. | were (plural).
-O: He started his job in 2023. | started + in + año.
+F: They ___ (not / be) happy with the hotel. | weren't ~ were not | Negativo plural: weren't.
+F: ___ the food good? | was | Pregunta singular → Was.
+F: I ___ (plan) the trip in January. | planned | plan → planned (doble n).
+F: The waiter ___ (ask) for our order. | asked | ask → asked.
+O: I was at home yesterday. | was + lugar + tiempo.
+O: We watched a movie last night. | Verbo en pasado + last night.
+O: Were you at the party? | Were + you…
+O: She visited her aunt two days ago. | pasado + ago.
+O: The tickets were very expensive. | were (plural).
+O: He started school in 2010. | started + in + año.
 T: Escribe en pasado | I am tired. | I was tired. | am → was.
 T: Escribe en pasado | They are in New York. | They were in New York. | are → were.
-T: Escribe en pasado (yesterday) | I work from home. | I worked from home yesterday. ~ Yesterday I worked from home. ~ Yesterday, I worked from home. | work → worked, agrega yesterday.
+T: Escribe en pasado (yesterday) | I cook dinner. | I cooked dinner yesterday. ~ Yesterday I cooked dinner. ~ Yesterday, I cooked dinner. | cook → cooked, agrega yesterday.
 T: Escribe en pasado | She studies statistics. | She studied statistics. | studies → studied.
-T: Escribe la pregunta | You were at work. | Were you at work? | Invierte: Were you…
-T: Escribe en negativo | The data was correct. | The data wasn't correct. ~ The data was not correct. | was → wasn't.
+T: Escribe la pregunta | You were at the cinema. | Were you at the cinema? | Invierte: Were you…
+T: Escribe en negativo | The room was clean. | The room wasn't clean. ~ The room was not clean. | was → wasn't.
 E: I were at home yesterday. | I was at home yesterday. | I → was.
-E: They was in the office. | They were in the office. | They → were.
+E: They was at the park. | They were at the park. | They → were.
 E: She studyed a lot. | She studied a lot. | study → studied.
-E: We work on this project last year. | We worked on this project last year. | Last year → pasado: worked.
-E: The meeting were long. | The meeting was long. | The meeting (it) → was.
+E: We visit Cusco last year. | We visited Cusco last year. | Last year → pasado: visited.
+E: The party were great. | The party was great. | The party (it) → was.
 E: He stoped the process. | He stopped the process. | stop → stopped (doble p).`,
   },
   {
@@ -126,46 +126,46 @@ go → **went** · have → **had** · do → **did** · make → **made** · ge
 **Pregunta**: **Did** + sujeto + verbo base: *Did you send the file? What did you do yesterday?*
 Respuesta corta: *Yes, I did. / No, I didn't.*`,
     items: `
-C: Yesterday I ___ to the office by bus. | goed ~ *went ~ go | go → went (irregular).
+C: Yesterday I ___ to the market by bus. | goed ~ *went ~ go | go → went (irregular).
 C: She ___ an error in the code. | finded ~ *found ~ find | find → found.
-C: I ___ the report to my manager. | sended ~ *sent ~ send | send → sent.
-C: We ___ a meeting with the client. | haved ~ *had ~ has | have → had.
-C: I didn't ___ the email. | saw ~ *see ~ seen | Después de didn't: verbo base.
-C: ___ you finish the dashboard? | Were ~ *Did ~ Do | Pregunta en pasado: Did.
+C: I ___ a postcard to my grandmother. | sended ~ *sent ~ send | send → sent.
+C: We ___ a great time at the party. | haved ~ *had ~ has | have → had.
+C: I didn't ___ the movie. | saw ~ *see ~ seen | Después de didn't: verbo base.
+C: ___ you finish your homework? | Were ~ *Did ~ Do | Pregunta en pasado: Did.
 C: What did you ___ last weekend? | did ~ *do ~ done | Después de did: verbo base.
-C: He ___ a new dashboard last week. | builded ~ *built ~ build | build → built.
+C: He ___ a sandcastle on the beach. | builded ~ *built ~ build | build → built.
 C: Did she call you? — No, she ___. | wasn't ~ *didn't ~ doesn't | Respuesta corta: No, she didn't.
-C: I ___ that the numbers were wrong. | thinked ~ *thought ~ think | think → thought.
-C: They ___ the client in New York. | meeted ~ *met ~ meet | meet → met.
-C: She ___ a great presentation. | maked ~ *made ~ make | make → made.
-F: I ___ (write) three emails yesterday. | wrote | write → wrote.
-F: We ___ (get) good results last month. | got | get → got.
-F: She ___ (not / come) to the meeting. | didn't come ~ did not come | didn't + verbo base.
-F: ___ you see the new chart? | did | Pregunta en pasado: Did.
-F: He ___ (take) the bus to work. | took | take → took.
-F: I ___ (not / find) the file. | didn't find ~ did not find | didn't + find.
+C: I ___ that the shop was open. | thinked ~ *thought ~ think | think → thought.
+C: They ___ their friends in the square. | meeted ~ *met ~ meet | meet → met.
+C: She ___ a delicious cake. | maked ~ *made ~ make | make → made.
+F: I ___ (write) three postcards yesterday. | wrote | write → wrote.
+F: We ___ (get) home very late. | got | get → got.
+F: She ___ (not / come) to the party. | didn't come ~ did not come | didn't + verbo base.
+F: ___ you see the game? | did | Pregunta en pasado: Did.
+F: He ___ (take) the bus to school. | took | take → took.
+F: I ___ (not / find) my keys. | didn't find ~ did not find | didn't + find.
 F: What ___ she say? | did | Pregunta: What did…?
-F: They ___ (buy) a new server. | bought | buy → bought.
+F: They ___ (buy) a new car. | bought | buy → bought.
 F: I ___ (know) the answer. | knew | know → knew.
-F: My manager ___ (give) me good feedback. | gave | give → gave.
-O: I went to the office yesterday. | went = pasado de go.
-O: Did you send the report? | Did + sujeto + verbo base.
+F: My grandmother ___ (give) me a present. | gave | give → gave.
+O: I went to the beach yesterday. | went = pasado de go.
+O: Did you send the photos? | Did + sujeto + verbo base.
 O: She didn't find the error. | didn't + verbo base.
 O: What did you do last weekend? | What + did + you + do.
-O: We had a meeting with the client. | had = pasado de have.
-O: He wrote a SQL query. | wrote = pasado de write.
+O: We had lunch with our friends. | had = pasado de have.
+O: He wrote a long letter. | wrote = pasado de write.
 T: Escribe en pasado | I go to the gym. | I went to the gym. | go → went.
-T: Escribe en negativo | She sent the email. | She didn't send the email. ~ She did not send the email. | didn't + send (base).
-T: Escribe la pregunta | You saw the results. | Did you see the results? | Did + you + see.
+T: Escribe en negativo | She sent the message. | She didn't send the message. ~ She did not send the message. | didn't + send (base).
+T: Escribe la pregunta | You saw the museum. | Did you see the museum? | Did + you + see.
 T: Escribe en pasado | We have a problem. | We had a problem. | have → had.
 T: Escribe la pregunta | He made a mistake. | Did he make a mistake? | Did + he + make.
-T: Escribe en negativo | They found the bug. | They didn't find the bug. ~ They did not find the bug. | didn't + find.
-E: I goed to work. | I went to work. | go → went.
-E: She didn't sent the file. | She didn't send the file. ~ She did not send the file. | Después de didn't: verbo base.
-E: Did you saw the email? | Did you see the email? | Después de did: verbo base.
+T: Escribe en negativo | They found the hotel. | They didn't find the hotel. ~ They did not find the hotel. | didn't + find.
+E: I goed to school. | I went to school. | go → went.
+E: She didn't sent the letter. | She didn't send the letter. ~ She did not send the letter. | Después de didn't: verbo base.
+E: Did you saw the game? | Did you see the game? | Después de did: verbo base.
 E: What you did yesterday? | What did you do yesterday? | Pregunta: What + did + you + do.
-E: He maked a dashboard. | He made a dashboard. | make → made.
-E: We buyed a new laptop. | We bought a new laptop. | buy → bought.`,
+E: He maked a cake. | He made a cake. | make → made.
+E: We buyed a new sofa. | We bought a new sofa. | buy → bought.`,
   },
   {
     id: 'g14',

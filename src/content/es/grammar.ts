@@ -737,100 +737,101 @@ Don't close the door. | No cierres la puerta.
 Let's eat pizza. | Comamos pizza.
 Don't be late, please. The class starts at 8. | No llegues tarde, por favor. La clase empieza a las 8.
 # g12
-I was at the office yesterday. | Ayer estuve en la oficina.
-They were in the meeting last Monday. | El lunes pasado estuvieron en la reunión.
-Were you at work yesterday? | ¿Estuviste en el trabajo ayer?
-The report wasn't ready on time. | El reporte no estuvo listo a tiempo.
-I cleaned the data yesterday. | Ayer limpié los datos.
+I was at home yesterday. | Ayer estuve en casa.
+They were at the beach last Monday. | El lunes pasado estuvieron en la playa.
+Were you at school yesterday? | ¿Estuviste ayer en el colegio?
+The movie wasn't very good. | La película no fue muy buena.
+I cleaned my room yesterday. | Ayer limpié mi cuarto.
 She studied English last year. | Ella estudió inglés el año pasado.
-We started the project two weeks ago. | Empezamos el proyecto hace dos semanas.
-The server stopped at 3 p.m. | El servidor se detuvo a las 3 p. m.
+We started English classes two weeks ago. | Empezamos clases de inglés hace dos semanas.
+The bus stopped at the corner. | El bus se detuvo en la esquina.
 It was very cold last night. | Anoche hizo mucho frío.
 I was in Lima last week. | La semana pasada estuve en Lima.
-The meetings were very long yesterday. | Ayer las reuniones fueron muy largas.
-She called the client yesterday. | Ella llamó al cliente ayer.
+The streets were very busy yesterday. | Ayer las calles estaban muy llenas.
+She called her mother yesterday. | Ayer ella llamó a su mamá.
 We analyzed the survey last month. | Analizamos la encuesta el mes pasado.
-He updated the dashboard on Friday. | Él actualizó el dashboard el viernes.
+He painted his house on Saturday. | Él pintó su casa el sábado.
 I wasn't at home. | No estaba en casa.
-They weren't happy with the results. | No estaban contentos con los resultados.
-Was the file correct? | ¿El archivo estaba correcto?
-I planned the project in January. | Planifiqué el proyecto en enero.
-The client asked for a new report. | El cliente pidió un reporte nuevo.
-We worked on the report last week. | Trabajamos en el reporte la semana pasada.
-Were you in the meeting? | ¿Estuviste en la reunión?
-She cleaned the data two days ago. | Ella limpió los datos hace dos días.
-The results were very good. | Los resultados fueron muy buenos.
-He started his job in 2023. | Él empezó su trabajo en 2023.
+They weren't happy with the hotel. | No estaban contentos con el hotel.
+Was the food good? | ¿La comida estuvo buena?
+I planned the trip in January. | Planeé el viaje en enero.
+The waiter asked for our order. | El mozo nos pidió la orden.
+We watched a movie last night. | Anoche vimos una película.
+Were you at the party? | ¿Estuviste en la fiesta?
+She visited her aunt two days ago. | Ella visitó a su tía hace dos días.
+The tickets were very expensive. | Los boletos fueron muy caros.
+He started school in 2010. | Él empezó el colegio en 2010.
 I was tired. | Estaba cansado.
 They were in New York. | Estuvieron en Nueva York.
-I worked from home yesterday. | Ayer trabajé desde casa.
+I cooked dinner yesterday. | Ayer cociné la cena.
 She studied statistics. | Ella estudió estadística.
-Were you at work? | ¿Estuviste en el trabajo?
-The data wasn't correct. | Los datos no estaban correctos.
-I was at home yesterday. | Ayer estuve en casa.
-They were in the office. | Estuvieron en la oficina.
+Were you at the cinema? | ¿Estuviste en el cine?
+The room wasn't clean. | El cuarto no estaba limpio.
+They were at the park. | Estuvieron en el parque.
 She studied a lot. | Ella estudió mucho.
-We worked on this project last year. | Trabajamos en este proyecto el año pasado.
-The meeting was long. | La reunión fue larga.
+We visited Cusco last year. | Visitamos Cusco el año pasado.
+The party was great. | La fiesta estuvo genial.
 He stopped the process. | Él detuvo el proceso.
-We were in the office yesterday. | Ayer estuvimos en la oficina.
-Was the meeting long? | ¿La reunión fue larga?
-I studied Excel last year. | Estudié Excel el año pasado.
+We were at the park yesterday. | Ayer estuvimos en el parque.
+Was the trip long? | ¿El viaje fue largo?
+I studied French last year. | El año pasado estudié francés.
 The process stopped at 3 a.m. | El proceso se detuvo a las 3 a. m.
-You weren't at the meeting. Use the short form. | No estuviste en la reunión. (Usa la forma corta.)
+You weren't at the party. Use the short form. | No estuviste en la fiesta. (Usa la forma corta.)
 They were very helpful | Fueron de mucha ayuda.
-The file was ready | El archivo estaba listo.
+I worked at a restaurant last summer | El verano pasado trabajé en un restaurante.
+The bus was late | El bus llegó tarde.
 Were they late? | ¿Llegaron tarde?
-I called the client two days ago. | Llamé al cliente hace dos días.
+I called my grandmother two days ago. | Llamé a mi abuela hace dos días.
 # g13
-Yesterday I went to the office by bus. | Ayer fui a la oficina en bus.
+Yesterday I went to the market by bus. | Ayer fui al mercado en bus.
 She found an error in the code. | Ella encontró un error en el código.
-I sent the report to my manager. | Le envié el reporte a mi jefe.
-We had a meeting with the client. | Tuvimos una reunión con el cliente.
-I didn't see the email. | No vi el correo.
-Did you finish the dashboard? | ¿Terminaste el dashboard?
+I sent a postcard to my grandmother. | Le envié una postal a mi abuela.
+We had a great time at the party. | La pasamos genial en la fiesta.
+I didn't see the movie. | No vi la película.
+Did you finish your homework? | ¿Terminaste tu tarea?
 What did you do last weekend? | ¿Qué hiciste el fin de semana pasado?
-He built a new dashboard last week. | Él construyó un dashboard nuevo la semana pasada.
+He built a sandcastle on the beach. | Él hizo un castillo de arena en la playa.
 Did she call you? — No, she didn't. | ¿Ella te llamó? — No.
-I thought that the numbers were wrong. | Pensé que los números estaban mal.
-They met the client in New York. | Se reunieron con el cliente en Nueva York.
-She made a great presentation. | Ella hizo una presentación excelente.
-I wrote three emails yesterday. | Ayer escribí tres correos.
-We got good results last month. | Obtuvimos buenos resultados el mes pasado.
-She didn't come to the meeting. | Ella no vino a la reunión.
-Did you see the new chart? | ¿Viste el gráfico nuevo?
-He took the bus to work. | Él tomó el bus al trabajo.
-I didn't find the file. | No encontré el archivo.
+I thought that the shop was open. | Pensé que la tienda estaba abierta.
+They met their friends in the square. | Se encontraron con sus amigos en la plaza.
+She made a delicious cake. | Ella hizo una torta deliciosa.
+I wrote three postcards yesterday. | Ayer escribí tres postales.
+We got home very late. | Llegamos a casa muy tarde.
+She didn't come to the party. | Ella no vino a la fiesta.
+Did you see the game? | ¿Viste el partido?
+He took the bus to school. | Él tomó el bus al colegio.
+I didn't find my keys. | No encontré mis llaves.
 What did she say? | ¿Qué dijo ella?
-They bought a new server. | Compraron un servidor nuevo.
+They bought a new car. | Compraron un carro nuevo.
 I knew the answer. | Sabía la respuesta.
-My manager gave me good feedback. | Mi jefe me dio buenos comentarios.
-I went to the office yesterday. | Ayer fui a la oficina.
-Did you send the report? | ¿Enviaste el reporte?
+My grandmother gave me a present. | Mi abuela me dio un regalo.
+I went to the beach yesterday. | Ayer fui a la playa.
+Did you send the photos? | ¿Enviaste las fotos?
 She didn't find the error. | Ella no encontró el error.
-He wrote a SQL query. | Él escribió una consulta SQL.
+We had lunch with our friends. | Almorzamos con nuestros amigos.
+He wrote a long letter. | Él escribió una carta larga.
 I went to the gym. | Fui al gimnasio.
-She didn't send the email. | Ella no envió el correo.
-Did you see the results? | ¿Viste los resultados?
+She didn't send the message. | Ella no envió el mensaje.
+Did you see the museum? | ¿Viste el museo?
 We had a problem. | Tuvimos un problema.
 Did he make a mistake? | ¿Él cometió un error?
-They didn't find the bug. | No encontraron el bug.
-I went to work. | Fui al trabajo.
-She didn't send the file. | Ella no envió el archivo.
-Did you see the email? | ¿Viste el correo?
+They didn't find the hotel. | No encontraron el hotel.
+I went to school. | Fui al colegio.
+She didn't send the letter. | Ella no envió la carta.
 What did you do yesterday? | ¿Qué hiciste ayer?
-He made a dashboard. | Él hizo un dashboard.
-We bought a new laptop. | Compramos una laptop nueva.
-Yesterday I went to the office early. | Ayer fui temprano a la oficina.
-Did you see my email? | ¿Viste mi correo?
-She built a new dashboard last week. | Ella construyó un dashboard nuevo la semana pasada.
-We found a bug in the code. | Encontramos un bug en el código.
+He made a cake. | Él hizo una torta.
+We bought a new sofa. | Compramos un sofá nuevo.
+Yesterday I went to the park early. | Ayer fui temprano al parque.
+Did you see my message? | ¿Viste mi mensaje?
+She built a small house last year. | Ella construyó una casa pequeña el año pasado.
+We found a nice restaurant near the hotel. | Encontramos un buen restaurante cerca del hotel.
 I wrote the summary this morning. | Escribí el resumen esta mañana.
 "Did they call you?" — "No, they didn't." | "¿Te llamaron?" — "No."
-Did she send the data? | ¿Ella envió los datos?
-He bought a new laptop | Él compró una laptop nueva.
+I didn't find my wallet | No encontré mi billetera.
+Did she send the photos? | ¿Ella envió las fotos?
+He bought a new phone | Él compró un teléfono nuevo.
 They didn't make a mistake | No cometieron ningún error.
-Did you meet the client? | ¿Conociste al cliente?
+Did you meet her parents? | ¿Conociste a sus padres?
 # g14
 Tomorrow I am going to visit my grandmother. | Mañana voy a visitar a mi abuela.
 She is going to cook pasta tonight. | Ella va a cocinar pasta esta noche.

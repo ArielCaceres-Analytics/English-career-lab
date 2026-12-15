@@ -246,4 +246,7 @@ kilometer | n. | kilómetro | My house is two kilometers from here.
 centimeter | n. | centímetro | I am 170 centimeters tall.
 tail | n. | cola | The dog is happy. Its tail is long.
 garage | n. | garaje; taller | My dad fixes cars in his garage.
+postcard | n. | postal | I sent a postcard to my grandmother.
+sandcastle | n. | castillo de arena | The kids made a big sandcastle.
+delicious | adj. | delicioso | This soup is delicious.
 `

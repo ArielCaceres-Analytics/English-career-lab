@@ -248,7 +248,7 @@ C: Can she ___ English? | *speak ~ speaks ~ to speak | Después de can, verbo ba
   {
     id: 'g12',
     porque:
-      'En un standup o una entrevista hablas de lo que hiciste: *Yesterday I updated the dashboard. The data was wrong.* Was/were y los verbos regulares en -ed son el primer paso para contar experiencias.',
+      'Para contar tu fin de semana o un viaje necesitas el pasado: *Yesterday I was at home. I cleaned my room and watched a movie.* Was/were y los verbos regulares en -ed son el primer paso para contar lo que hiciste.',
     antes: [
       'Usar was con I/he/she/it y were con you/we/they.',
       'Hacer negativo y pregunta con was/were.',
@@ -264,16 +264,16 @@ C: Can she ___ English? | *speak ~ speaks ~ to speak | Después de can, verbo ba
         para: 'Decir cómo estaba algo o dónde estabas.',
         estructura: 'I / he / she / it **was**\nyou / we / they **were**\nNegativo: wasn\'t, weren\'t · Pregunta: **Was** it hard? **Were** you there?',
         ojo: '*You* siempre va con were, aunque sea una persona.',
-        ejemplos: ['The meeting was long.', 'The numbers weren\'t correct.'],
+        ejemplos: ['The party was great.', 'The tickets weren\'t cheap.'],
       },
       {
         grupo: 'Verbos regulares',
         titulo: 'Verbo + -ed',
         resumen: 'Igual para todas las personas.',
-        para: 'Contar lo que hiciste ayer o en un trabajo anterior.',
+        para: 'Contar lo que hiciste ayer o el fin de semana.',
         estructura: 'work → work**ed**\ntermina en e → + d: update → update**d**\nconsonante + y → **ied**: study → stud**ied**\nuna sílaba corta → dobla: stop → stop**ped**, plan → plan**ned**',
         ojo: 'Palabras clave: yesterday, last week, two days ago, in 2023.',
-        ejemplos: ['I cleaned the data yesterday.', 'We started the project last month.'],
+        ejemplos: ['I cleaned my room yesterday.', 'We visited Cusco last year.'],
       },
       {
         grupo: 'Pronunciación',
@@ -282,34 +282,34 @@ C: Can she ___ English? | *speak ~ speaks ~ to speak | Después de can, verbo ba
         para: 'Que te entiendan al hablar del pasado.',
         estructura: '/t/ después de sonidos sordos: worked, checked, fixed\n/d/ después de sonidos sonoros: cleaned, called, analyzed\n/ɪd/ solo después de t o d: updated, added, started',
         ojo: '*worked* se dice "workt", en una sílaba, no "work-ed".',
-        ejemplos: ['I checked the file.', 'She added two columns.'],
+        ejemplos: ['I watched a movie.', 'She painted her room.'],
       },
     ],
     ejemplo: {
-      enunciado: 'Tu standup: "Ayer estuve en una capacitación y actualicé el dashboard; los datos no estaban listos."',
-      pasos: ['"Estuve" con I → **was**.', 'update es regular y termina en e → **updated**.', '"Los datos no estaban" → plural negativo: **weren\'t**.'],
-      resultado: 'Yesterday I **was** in a training and I **updated** the dashboard; the data **weren\'t** ready.',
-      porque: 'Was/were según el sujeto; los regulares agregan -ed. (En inglés de negocios *data* se usa también en singular: *the data wasn\'t ready*.)',
+      enunciado: 'Cuenta tu sábado: "Ayer estuve en casa de mis abuelos y cociné con mi abuela; las calles no estaban llenas."',
+      pasos: ['"Estuve" con I → **was**.', 'cook es regular → **cooked**.', '"Las calles no estaban" → plural negativo: **weren\'t**.'],
+      resultado: 'Yesterday I **was** at my grandparents\' house and I **cooked** with my grandmother; the streets **weren\'t** busy.',
+      porque: 'Was/were según el sujeto; los regulares agregan -ed.',
     },
     prueba: `
-C: We ___ in the office yesterday. | was ~ *were ~ are | We → were.
-C: ___ the meeting long? | *Was ~ Were ~ Did | "The meeting" = it → Was.
+C: We ___ at the park yesterday. | was ~ *were ~ are | We → were.
+C: ___ the trip long? | *Was ~ Were ~ Did | "The trip" = it → Was.
 C: In "updated", the -ed sounds like… | *ɪd (extra syllable) ~ t ~ d | Después de t o d suena /ɪd/.
-F: I ___ (study) Excel last year. | studied | Consonante + y → ied.
+F: I ___ (study) French last year. | studied | Consonante + y → ied.
 F: The process ___ (stop) at 3 a.m. | stopped | Una sílaba corta → dobla la p.
-F: You ___ (no estabas) at the meeting. Use the short form. | weren't | You → were; negativo weren't.
+F: You ___ (no estabas) at the party. Use the short form. | weren't | You → were; negativo weren't.
 E: They was very helpful. | They were very helpful | They → were.
-E: I workd from home yesterday. | I worked from home yesterday | work + ed.
+E: I workd at a restaurant last summer. | I worked at a restaurant last summer | work + ed.
 E: She studyed statistics. | She studied statistics | study → studied.
-T: Pasa a pasado | The file is ready. | The file was ready | is → was.
+T: Pasa a pasado | The bus is late. | The bus was late | is → was.
 T: Haz la pregunta | They were late. | Were they late? ~ Were they late | Were va antes del sujeto.
-C: I ___ the client two days ago. | *called ~ call ~ calling | Two days ago → pasado.
+C: I ___ my grandmother two days ago. | *called ~ call ~ calling | Two days ago → pasado.
 `,
   },
   {
     id: 'g13',
     porque:
-      'Los verbos más usados (go, have, do, make, send, find) son irregulares. Para decir *I found an error, I sent the report, Did you see the email?* necesitas sus formas y el auxiliar did.',
+      'Los verbos más usados (go, have, do, make, send, find) son irregulares. Para decir *I went to the beach, I found my keys, Did you see the movie?* necesitas sus formas y el auxiliar did.',
     antes: [
       'Usar las 20 formas irregulares más frecuentes (went, had, did, made, sent, found…).',
       'Negar con didn\'t + verbo base.',
@@ -322,10 +322,10 @@ C: I ___ the client two days ago. | *called ~ call ~ calling | Two days ago → 
         grupo: 'Las formas',
         titulo: 'Los 20 irregulares que más usarás',
         resumen: 'No siguen la regla del -ed: hay que memorizarlos.',
-        para: 'Contar lo que hiciste en el trabajo.',
+        para: 'Contar lo que hiciste el fin de semana o en un viaje.',
         estructura: 'go → **went** · have → **had** · do → **did** · make → **made** · get → **got**\nsee → **saw** · say → **said** · find → **found** · send → **sent** · take → **took**\nwrite → **wrote** · come → **came** · give → **gave** · know → **knew** · think → **thought**\nbuy → **bought** · run → **ran** · meet → **met** · build → **built** · lose → **lost**',
         ojo: 'Aprende 5 por día y repítelos en voz alta en una oración.',
-        ejemplos: ['I found two errors.', 'She sent the file at noon.'],
+        ejemplos: ['I found my keys.', 'She sent me a photo at noon.'],
       },
       {
         grupo: 'El auxiliar did',
@@ -334,27 +334,27 @@ C: I ___ the client two days ago. | *called ~ call ~ calling | Two days ago → 
         para: 'Preguntar si algo se hizo y negar.',
         estructura: 'I **didn\'t find** the error. (no "didn\'t found")\n**Did** you **send** the file? — Yes, I **did**. / No, I **didn\'t**.\nWhat **did** you **do** yesterday?',
         ojo: 'El pasado ya está en *did*: el verbo principal vuelve a la base.',
-        ejemplos: ['Did they meet the client?', 'We didn\'t have time.'],
+        ejemplos: ['Did they meet your parents?', 'We didn\'t have time.'],
       },
     ],
     ejemplo: {
-      enunciado: 'Pregunta a tu colega si envió el reporte; él responde que no, que no tuvo tiempo.',
+      enunciado: 'Pregunta a tu amigo si envió las fotos del viaje; él responde que no, que no tuvo tiempo.',
       pasos: ['Pregunta en pasado → **Did** you + **send** (base).', 'Respuesta corta → No, I **didn\'t**.', '"No tuve tiempo" → didn\'t + **have** (base).'],
-      resultado: '**Did** you **send** the report? — No, I **didn\'t**. I **didn\'t have** time.',
+      resultado: '**Did** you **send** the photos? — No, I **didn\'t**. I **didn\'t have** time.',
       porque: 'Con did o didn\'t el verbo queda en forma base.',
     },
     prueba: `
-C: Yesterday I ___ to the office early. | *went ~ go ~ goed | go → went.
-C: Did you ___ my email? | *see ~ saw ~ seen | Después de did, verbo base.
-C: She ___ a new dashboard last week. | *built ~ builded ~ build | build → built.
-F: We ___ (find) a bug in the code. | found | find → found.
+C: Yesterday I ___ to the park early. | *went ~ go ~ goed | go → went.
+C: Did you ___ my message? | *see ~ saw ~ seen | Después de did, verbo base.
+C: She ___ a small house last year. | *built ~ builded ~ build | build → built.
+F: We ___ (find) a nice restaurant near the hotel. | found | find → found.
 F: I ___ (write) the summary this morning. | wrote | write → wrote.
 F: "Did they call you?" — "No, they ___." | didn't | Respuesta corta negativa.
-E: I didn't found the file. | I didn't find the file ~ I did not find the file | didn't + verbo base.
-E: Did she sent the data? | Did she send the data? ~ Did she send the data | Did + verbo base.
-E: He buyed a new laptop. | He bought a new laptop | buy → bought.
+E: I didn't found my wallet. | I didn't find my wallet ~ I did not find my wallet | didn't + verbo base.
+E: Did she sent the photos? | Did she send the photos? ~ Did she send the photos | Did + verbo base.
+E: He buyed a new phone. | He bought a new phone | buy → bought.
 T: Pasa a negativo | They made a mistake. | They didn't make a mistake ~ They did not make a mistake | didn't + make.
-T: Haz la pregunta | You met the client. | Did you meet the client? ~ Did you meet the client | Did + you + meet.
+T: Haz la pregunta | You met her parents. | Did you meet her parents? ~ Did you meet her parents | Did + you + meet.
 C: What ___ you do last weekend? | *did ~ do ~ were | Pasado → did.
 `,
   },
