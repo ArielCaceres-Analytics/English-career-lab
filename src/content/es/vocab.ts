@@ -513,4 +513,136 @@ A liter of milk. | Un litro de leche.
 The pool is 25 meters long. | La piscina mide 25 metros de largo.
 My house is two kilometers from here. | Mi casa está a dos kilómetros de aquí.
 I am 170 centimeters tall. | Mido 170 centímetros.
+I have a reservation for two nights. | Tengo una reserva para dos noches.
+Leave your key at reception. | Deja tu llave en recepción.
+We can check in at two o'clock. | Podemos registrarnos a las dos.
+We have to check out before noon. | Tenemos que dejar el hotel antes del mediodía.
+The hotel has a hundred guests. | El hotel tiene cien huéspedes.
+Take the elevator to the fifth floor. | Toma el ascensor al quinto piso.
+Can I have a clean towel, please? | ¿Me da una toalla limpia, por favor?
+Cusco is full of tourists in July. | Cusco está lleno de turistas en julio.
+I bought a souvenir for my mom. | Compré un recuerdo para mi mamá.
+My luggage is in the car. | Mi equipaje está en el carro.
+I travel with a small backpack. | Viajo con una mochila pequeña.
+We went sightseeing in the city center. | Fuimos a recorrer el centro de la ciudad.
+We took a tour of the old town. | Hicimos un recorrido por el centro histórico.
+Our guide speaks English and Spanish. | Nuestro guía habla inglés y español.
+We left a tip for the waiter. | Dejamos una propina para el mozo.
+What do you want for dessert? | ¿Qué quieres de postre?
+This plate is very hot. | Este plato está muy caliente.
+Can I have a fork, please? | ¿Me da un tenedor, por favor?
+Cut the meat with a knife. | Corta la carne con un cuchillo.
+You need a spoon for the soup. | Necesitas una cuchara para la sopa.
+There are no napkins on the table. | No hay servilletas en la mesa.
+This sauce is very spicy. | Esta salsa es muy picante.
+Do you have a vegetarian dish? | ¿Tienen un plato vegetariano?
+Lunch is my biggest meal of the day. | El almuerzo es mi comida más grande del día.
+For the main course, I'll have fish. | De plato de fondo, voy a pedir pescado.
+We ordered two appetizers. | Pedimos dos entradas.
+The waitress brought the menu. | La moza trajo la carta.
+I broke my arm when I was ten. | Me rompí el brazo cuando tenía diez años.
+My legs hurt after the race. | Me duelen las piernas después de la carrera.
+My ear hurts. | Me duele el oído.
+I have a pain in my stomach. | Tengo un dolor en el estómago.
+I have a sore throat. | Me duele la garganta.
+I have a toothache. I need a dentist. | Tengo dolor de muelas. Necesito un dentista.
+You have a bad cough. | Tienes una tos fuerte.
+I have a pain in my back. | Tengo un dolor en la espalda.
+My feet hurt. | Me duelen los pies.
+My grandfather is very ill. | Mi abuelo está muy enfermo.
+Fruit is healthy food. | La fruta es comida saludable.
+It's a rainy day. Take an umbrella. | Es un día lluvioso. Lleva un paraguas.
+The evenings are cool in spring. | Las noches son frescas en primavera.
+Autumn in Peru starts in March. | El otoño en el Perú empieza en marzo.
+The temperature is 25 degrees. | La temperatura es de 25 grados.
+It's 30 degrees in Piura today. | Hoy hace 30 grados en Piura.
+The wind is very strong today. | Hoy el viento está muy fuerte.
+There was a big storm last night. | Anoche hubo una gran tormenta.
+The weather forecast says it will rain tomorrow. | El pronóstico del tiempo dice que mañana va a llover.
+I got a good grade in English. | Saqué una buena nota en inglés.
+I failed the math test. | Desaprobé el examen de matemática.
+Our classroom is on the second floor. | Nuestro salón está en el segundo piso.
+Math is my favorite subject. | La matemática es mi curso favorito.
+The semester starts in March. | El semestre empieza en marzo.
+Can I see your notes from class? | ¿Puedo ver tus apuntes de la clase?
+What's the wifi password? | ¿Cuál es la contraseña del wifi?
+I buy my clothes online. | Compro mi ropa por internet.
+Click on the photo to see it bigger. | Haz clic en la foto para verla más grande.
+I searched for the hotel on the internet. | Busqué el hotel en internet.
+She posts photos on social media every day. | Ella publica fotos en redes sociales todos los días.
+I posted a photo of the beach. | Publiqué una foto de la playa.
+I forgot my phone charger. | Olvidé el cargador de mi celular.
+My phone battery is low. | La batería de mi celular está baja.
+This keyboard is in Spanish. | Este teclado está en español.
+Her boyfriend is from Arequipa. | Su enamorado es de Arequipa.
+My brother has a new girlfriend. | Mi hermano tiene una nueva enamorada.
+My sister is married. She has two kids. | Mi hermana está casada. Tiene dos hijos.
+My parents are divorced. | Mis padres están divorciados.
+They are a happy couple. | Son una pareja feliz.
+They are engaged. The wedding is in May. | Están comprometidos. La boda es en mayo.
+We are going to a wedding on Saturday. | Vamos a una boda el sábado.
+Today is my parents' anniversary. | Hoy es el aniversario de mis padres.
+We celebrated her birthday at home. | Celebramos su cumpleaños en casa.
+I bought a gift for my best friend. | Compré un regalo para mi mejor amigo.
+Lucía is my best friend. | Lucía es mi mejor amiga.
+Our room has a view of the sea. | Nuestro cuarto tiene vista al mar.
+We always have lunch together. | Siempre almorzamos juntos.
+Are you ready to order? | ¿Están listos para pedir?
+My head hurts. | Me duele la cabeza.
+Wash your hands before lunch. | Lávate las manos antes del almuerzo.
+Tell me about your weekend. | Cuéntame de tu fin de semana.
+I'll call you tonight. | Te llamo esta noche.
+I'll email you the photos. | Te envío las fotos por correo.
+The museum website has the prices. | La página web del museo tiene los precios.
+We stayed at a small hotel in Cusco. | Nos alojamos en un hotel pequeño en Cusco.
+We have a math test on Friday. | Tenemos examen de matemática el viernes.
+I have an account on this app. | Tengo una cuenta en esta aplicación.
+I suggest a different restaurant. | Sugiero otro restaurante.
+Did you pass your driving test? | ¿Aprobaste tu examen de manejo?
+Please reply to my message. | Por favor, responde a mi mensaje.
+I accept your invitation. Thank you! | Acepto tu invitación. ¡Gracias!
+Let's discuss it at dinner. | Conversémoslo en la cena.
+You mentioned a party on Saturday. | Mencionaste una fiesta el sábado.
+I recommend the fish. It is very good. | Recomiendo el pescado. Es muy bueno.
+Log in with your email and password. | Inicia sesión con tu correo y tu contraseña.
+She has big brown eyes. | Ella tiene ojos grandes y marrones.
+I like history and art. | Me gustan la historia y el arte.
+They have a good relationship. | Tienen una buena relación.
+We have science on Mondays. | Tenemos ciencias los lunes.
+Summer is my favorite season. | El verano es mi estación favorita.
+What is your favorite subject at school? | ¿Cuál es tu curso favorito en el colegio?
+He's single. He doesn't have a girlfriend. | Él es soltero. No tiene enamorada.
+It's warm today. You don't need a jacket. | Hoy hace calorcito. No necesitas casaca.
+My cousin lives abroad, in Spain. | Mi primo vive en el extranjero, en España.
+I want to invite you to my party. | Quiero invitarte a mi fiesta.
+I apologize for being late. | Pido disculpas por llegar tarde.
+Can I see the menu? | ¿Puedo ver la carta?
+Can I have the bill, please? | ¿Me trae la cuenta, por favor?
+I have a headache. | Tengo dolor de cabeza.
+You have a fever. | Tienes fiebre.
+Take your medicine. | Toma tu medicina.
+I have a doctor's appointment. | Tengo cita con el médico.
+You should rest today. | Hoy deberías descansar.
+How is the weather? | ¿Cómo está el clima?
+A sunny day. | Un día soleado.
+It's cloudy in Lima. | Está nublado en Lima.
+It's windy. | Hace viento.
+It never rains in Lima. | En Lima nunca llueve.
+The sun is out. | Salió el sol.
+Summer in Peru is in January. | El verano en el Perú es en enero.
+Winter is gray in Lima. | El invierno es gris en Lima.
+Spring starts in September. | La primavera empieza en septiembre.
+I study at the university. | Estudio en la universidad.
+My class starts at seven. | Mi clase empieza a las siete.
+I am taking an online course. | Estoy llevando un curso en línea.
+I passed the exam. | Aprobé el examen.
+I do my homework after school. | Hago mi tarea después del colegio.
+I learn something new every day. | Aprendo algo nuevo todos los días.
+She has to wear a uniform. | Ella tiene que usar uniforme.
+The internet is slow today. | Hoy el internet está lento.
+I forgot my password. | Olvidé mi contraseña.
+This app is useful. | Esta aplicación es útil.
+Watch the video. | Mira el video.
+Thanks for the invitation. | Gracias por la invitación.
+This soup is delicious. | Esta sopa está deliciosa.
 `

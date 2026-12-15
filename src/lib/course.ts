@@ -90,7 +90,7 @@ export const TOPIC_ORDER: Record<string, string[]> = {
   // A1 primero (can sube al 6.º lugar; temas nuevos g17–g20 intercalados), luego A2 (pasado y futuro).
   grammar: ['g01', 'g02', 'g03', 'g04', 'g05', 'g11', 'g06', 'g19', 'g17', 'g07', 'g08', 'g09', 'g18', 'g10', 'g20', 'g12', 'g13', 'g22', 'g21', 'g14', 'g15', 'g16', 'g24', 'g23'],
   // A1 por situación (17 temas, en el orden de la auditoría), luego A2.
-  vocabulary: ['v13', 'v14', 'v01', 'v15', 'v04', 'v03', 'v02', 'v16', 'v11', 'v17', 'v18', 'v19', 'v10', 'v20', 'v21', 'v08', 'v09', 'v22', 'v23', 'v07'],
+  vocabulary: ['v13', 'v14', 'v01', 'v15', 'v04', 'v03', 'v02', 'v16', 'v11', 'v17', 'v18', 'v19', 'v10', 'v20', 'v21', 'v08', 'v09', 'v07', 'v22', 'v24', 'v25', 'v26', 'v27', 'v28', 'v29', 'v30', 'v23'],
   listening: ['l01', 'l02', 'l03', 'l04', 'l05', 'l06', 'l07', 'l08'],
   speaking: ['sp01', 'sp02', 'sp03', 'sp04', 'sp05', 'sp06'],
   readwrite: ['rw01', 'rw03', 'rw05', 'rw02', 'rw04', 'rw06', 'rw07'],

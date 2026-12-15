@@ -117,11 +117,11 @@ beach | n. | playa | The beach is near.
 mountain | n. | montaña | The Andes mountains.
 river | n. | río | The Amazon River.
 sea | n. | mar | The sea is cold.
-weather forecast | n. | pronóstico del tiempo | Check the weather forecast.
+weather forecast | n. | pronóstico del tiempo | The weather forecast says it will rain tomorrow.
 cloudy | adj. | nublado | It's cloudy in Lima.
 sunny | adj. | soleado | A sunny day.
 windy | adj. | ventoso | It's windy.
-warm | adj. | cálido | A warm welcome.
+warm | adj. | templado, abrigado | It's warm today. You don't need a jacket.
 summer | n. | verano | Summer in Peru is in January.
 winter | n. | invierno | Winter is gray in Lima.
 spring | n. | primavera | Spring starts in September.
@@ -140,7 +140,7 @@ corner | n. | esquina | On the corner.
 traffic | n. | tráfico | Traffic is terrible in Lima.
 passport | n. | pasaporte | I need my passport.
 visa | n. | visa | A work visa.
-abroad | adv. | en el extranjero | I want to work abroad.
+abroad | adv. | en el extranjero | My cousin lives abroad, in Spain.
 weekday | n. | día laborable | On weekdays I get up at six.
 daily | adj./adv. | diario | A daily walk.
 weekly | adj./adv. | semanal | A weekly class.
@@ -151,7 +151,7 @@ noon | n. | mediodía | At noon.
 midnight | n. | medianoche | At midnight.
 o'clock | adv. | en punto | At three o'clock.
 calendar | n. | calendario | Write it on the calendar.
-invite | v. | invitar | I'll invite you to the meeting.
+invite | v. | invitar | I want to invite you to my party.
 invitation | n. | invitación | Thanks for the invitation.
 reschedule | v. | reprogramar | Can we reschedule?
 cancel | v. | cancelar | The meeting was canceled.
@@ -169,7 +169,7 @@ regards | n. | saludos (en correos) | Best regards, Ariel.
 dear | adj. | estimado | Dear Mr. Smith.
 sincerely | adv. | atentamente | Sincerely, Ariel.
 appreciate | v. | agradecer, valorar | I appreciate your help.
-apologize | v. | disculparse | I apologize for the delay.
+apologize | v. | disculparse | I apologize for being late.
 delay | n. | retraso | Sorry for the delay.
 asap | abbr. | lo antes posible | Please reply ASAP.
 fyi | abbr. | para tu información | FYI, the meeting moved.

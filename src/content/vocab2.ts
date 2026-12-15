@@ -114,13 +114,13 @@ repeat | v. | repetir | Could you repeat that?
 answer | v./n. | responder; respuesta | That is the right answer.
 send | v. | enviar | Please send me the file.
 receive | v. | recibir | Did you receive my email?
-email | n./v. | correo; enviar un correo | I'll email you the link.
+email | n./v. | correo; enviar un correo | I'll email you the photos.
 phone | n. | teléfono | My phone is dead.
 computer | n. | computadora | My computer is slow.
 laptop | n. | laptop | I work on my laptop.
 screen | n. | pantalla | Share your screen, please.
 internet | n. | internet | The internet is slow today.
-website | n. | sitio web | Check our website.
+website | n. | sitio web | The museum website has the prices.
 app | n. | aplicación | This app is useful.
 file | n. | archivo | Save the file.
 folder | n. | carpeta | It is in the Sales folder.
@@ -204,7 +204,7 @@ delete | v. | borrar | Don't delete the file.
 save | v. | guardar; ahorrar | Save your work.
 share | v. | compartir | Can you share the file?
 wait | v. | esperar | Please wait a moment.
-stay | v. | quedarse | Stay safe.
+stay | v. | quedarse, alojarse | We stayed at a small hotel in Cusco.
 return | v. | regresar, devolver | I return on Monday.
 arrive | v. | llegar | The package arrived today.
 visit | v. | visitar | Visit our website.
@@ -215,7 +215,7 @@ lose | v. | perder | We lost a client.
 win | v. | ganar | We won the project.
 break | n./v. | descanso; romper | Let's take a break.
 fix | v. | arreglar | I fixed the error.
-test | n./v. | prueba; probar | Test the query first.
+test | n./v. | prueba, examen; probar | We have a math test on Friday.
 practice | n./v. | práctica; practicar | Practice makes perfect.
 prepare | v. | preparar | I prepare for the interview.
 apply | v. | postular, aplicar | I applied for the job.
@@ -253,7 +253,7 @@ finance | n. | finanzas | She works in finance.
 sales | n. | ventas | Sales went up in Q2.
 marketing | n. | marketing | The marketing team needs data.
 bank | n. | banco | The bank opens at nine.
-account | n. | cuenta | Log in to your account.
+account | n. | cuenta | I have an account on this app.
 card | n. | tarjeta | Pay with a card.
 cash | n. | efectivo | Do you accept cash?
 bill | n. | cuenta, factura | Can I have the bill, please?

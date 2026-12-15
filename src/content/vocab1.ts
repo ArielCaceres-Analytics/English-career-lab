@@ -103,9 +103,9 @@ many | det. | muchos | Many people work remotely.
 such | det. | tal, tan | It is such a good idea.
 last | adj. | último, pasado | Last week was busy.
 child | n. | niño, niña | She has one child.
-tell | v. | decir, contar | Tell me about yourself.
+tell | v. | decir, contar | Tell me about your weekend.
 really | adv. | realmente, de verdad | I really like it.
-call | v./n. | llamar; llamada | I have a call at ten.
+call | v./n. | llamar; llamada | I'll call you tonight.
 before | prep. | antes de | Check it before sending.
 company | n. | empresa | I want to work for a US company.
 through | prep. | a través de | We talk through Zoom.
@@ -198,7 +198,7 @@ turn | v./n. | girar; turno | It's your turn.
 few | det. | pocos | Only a few people came.
 bring | v. | traer | Bring your laptop.
 early | adj./adv. | temprano | I go to bed early.
-hand | n. | mano | Raise your hand.
+hand | n. | mano | Wash your hands before lunch.
 state | n. | estado | He lives in the state of Texas.
 move | v. | mover, mudarse | Move the column to the left.
 money | n. | dinero | Time is money.
@@ -215,7 +215,7 @@ business | n. | negocio | Business is good.
 without | prep. | sin | I can't work without coffee.
 information | n. | información | I need more information.
 open | v./adj. | abrir; abierto | Open the file.
-order | n./v. | pedido, orden; pedir | Sort in ascending order.
+order | n./v. | pedido, orden; pedir | Are you ready to order?
 government | n. | gobierno | The government data is public.
 word | n. | palabra | What does this word mean?
 issue | n. | problema, tema | We have an issue with the server.
@@ -259,7 +259,7 @@ until | prep. | hasta | I work until six.
 reason | n. | razón | What is the reason?
 form | n. | formulario, forma | Fill out the form.
 spend | v. | gastar, pasar (tiempo) | I spend two hours on reports.
-head | n./v. | cabeza; jefe; dirigirse | She is the head of the team.
+head | n. | cabeza; jefe | My head hurts.
 car | n. | auto, carro | I don't have a car.
 learn | v. | aprender | I learn something new every day.
 level | n. | nivel | My English level is basic.
@@ -293,8 +293,8 @@ train | v./n. | tren; entrenar | The train to Cusco is slow.
 possible | adj. | posible | Is it possible?
 actually | adv. | en realidad | Actually, it is correct.
 rather | adv. | más bien, bastante | I would rather work from home.
-view | n./v. | vista; ver | Change to table view.
-together | adv. | juntos | Let's work together.
+view | n./v. | vista; ver | Our room has a view of the sea.
+together | adv. | juntos | We always have lunch together.
 consider | v. | considerar | Consider all the options.
 price | n. | precio | The price is ten soles.
 parent | n. | padre o madre | My parents live in Arequipa.

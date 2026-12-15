@@ -66,7 +66,7 @@ photo | n. | foto | This is a photo of my family.
 apple | n. | manzana | I eat an apple every day.
 fresh | adj. | fresco | The bread is fresh.
 grandmother | n. | abuela | My grandmother lives in Arequipa.
-homework | n. | tarea (del colegio) | I do my homework after school.
+homework | n. | tarea, deberes | I do my homework after school.
 supermarket | n. | supermercado | The supermarket is near my house.
 cat | n. | gato | My cat is black.
 pizza | n. | pizza | We eat pizza on Fridays.
@@ -270,4 +270,75 @@ whale | n. | ballena | We saw a whale from the boat.
 helicopter | n. | helicóptero | The helicopter is flying over the city.
 concert | n. | concierto | We went to a rock concert.
 octopus | n. | pulpo | I've never tried octopus.
+reservation | n. | reserva | I have a reservation for two nights.
+reception | n. | recepción | Leave your key at reception.
+check in | v. | registrarse en el hotel | We can check in at two o'clock.
+check out | v. | dejar el hotel | We have to check out before noon.
+guest | n. | huésped, invitado | The hotel has a hundred guests.
+elevator | n. | ascensor | Take the elevator to the fifth floor.
+towel | n. | toalla | Can I have a clean towel, please?
+tourist | n. | turista | Cusco is full of tourists in July.
+souvenir | n. | recuerdo de viaje | I bought a souvenir for my mom.
+luggage | n. | equipaje | My luggage is in the car.
+backpack | n. | mochila | I travel with a small backpack.
+sightseeing | n. | turismo, recorrer lugares | We went sightseeing in the city center.
+tour | n. | recorrido, tour | We took a tour of the old town.
+guide | n. | guía | Our guide speaks English and Spanish.
+tip | n. | propina; consejo | We left a tip for the waiter.
+dessert | n. | postre | What do you want for dessert?
+plate | n. | plato | This plate is very hot.
+fork | n. | tenedor | Can I have a fork, please?
+knife | n. | cuchillo | Cut the meat with a knife.
+spoon | n. | cuchara | You need a spoon for the soup.
+napkin | n. | servilleta | There are no napkins on the table.
+spicy | adj. | picante | This sauce is very spicy.
+vegetarian | adj./n. | vegetariano | Do you have a vegetarian dish?
+meal | n. | comida del día | Lunch is my biggest meal of the day.
+main course | n. | plato de fondo | For the main course, I'll have fish.
+appetizer | n. | entrada | We ordered two appetizers.
+waitress | n. | mesera, moza | The waitress brought the menu.
+arm | n. | brazo | I broke my arm when I was ten.
+leg | n. | pierna | My legs hurt after the race.
+ear | n. | oreja, oído | My ear hurts.
+stomach | n. | estómago | I have a pain in my stomach.
+throat | n. | garganta | I have a sore throat.
+toothache | n. | dolor de muelas | I have a toothache. I need a dentist.
+cough | n./v. | tos; toser | You have a bad cough.
+pain | n. | dolor | I have a pain in my back.
+hurt | v. | doler; lastimar | My feet hurt.
+ill | adj. | enfermo | My grandfather is very ill.
+healthy | adj. | sano, saludable | Fruit is healthy food.
+rainy | adj. | lluvioso | It's a rainy day. Take an umbrella.
+cool | adj. | fresco | The evenings are cool in spring.
+autumn | n. | otoño | Autumn in Peru starts in March.
+temperature | n. | temperatura | The temperature is 25 degrees.
+degree | n. | grado | It's 30 degrees in Piura today.
+wind | n. | viento | The wind is very strong today.
+storm | n. | tormenta | There was a big storm last night.
+grade | n. | nota, calificación | I got a good grade in English.
+fail | v. | desaprobar, fallar | I failed the math test.
+classroom | n. | salón de clases | Our classroom is on the second floor.
+math | n. | matemática | Math is my favorite subject.
+semester | n. | semestre | The semester starts in March.
+notes | n. | apuntes, notas | Can I see your notes from class?
+wifi | n. | wifi | What's the wifi password?
+online | adj./adv. | en línea, por internet | I buy my clothes online.
+click | v. | hacer clic | Click on the photo to see it bigger.
+search | v./n. | buscar; búsqueda | I searched for the hotel on the internet.
+social media | n. | redes sociales | She posts photos on social media every day.
+post | v./n. | publicar; publicación | I posted a photo of the beach.
+charger | n. | cargador | I forgot my phone charger.
+battery | n. | batería | My phone battery is low.
+keyboard | n. | teclado | This keyboard is in Spanish.
+boyfriend | n. | enamorado, novio | Her boyfriend is from Arequipa.
+girlfriend | n. | enamorada, novia | My brother has a new girlfriend.
+married | adj. | casado | My sister is married. She has two kids.
+divorced | adj. | divorciado | My parents are divorced.
+couple | n. | pareja | They are a happy couple.
+engaged | adj. | comprometido | They are engaged. The wedding is in May.
+wedding | n. | boda, matrimonio | We are going to a wedding on Saturday.
+anniversary | n. | aniversario | Today is my parents' anniversary.
+celebrate | v. | celebrar | We celebrated her birthday at home.
+gift | n. | regalo | I bought a gift for my best friend.
+best friend | n. | mejor amigo | Lucía is my best friend.
 `
