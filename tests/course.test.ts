@@ -78,7 +78,7 @@ describe('estados de dominio', () => {
 describe('módulos Vocabulary y Professional English', () => {
   const mods = MODULES.filter((m) => m.id === 'vocabulary' || m.id === 'da')
   it('Vocabulary tiene 35 temas generales (17 A1, 10 A2 y 8 B1) y Professional English 13 (3 Workplace + 10 Data Analyst)', () => {
-    expect(mods.map((m) => m.topics.length)).toEqual([35, 13])
+    expect(mods.map((m) => m.topics.length)).toEqual([35, 18])
     const levels = mods[0].topics.map((t) => t.level)
     expect(levels.filter((l) => l === 'A1').length).toBe(17)
     expect(levels.lastIndexOf('A1')).toBeLessThan(levels.indexOf('A2'))
@@ -161,7 +161,7 @@ describe('General English y Professional English', () => {
       expect(vocab.topics.some((t) => t.id === id), id).toBe(false)
       expect(da.topics.find((t) => t.id === id)?.block, id).toBe('Workplace English')
     }
-    expect(da.topics.filter((t) => t.block === 'Data Analyst English').map((t) => t.id)).toEqual(['d01', 'd02', 'd03', 'd04', 'd05', 'd06', 'd07', 'd08', 'd09', 'd10'])
+    expect(da.topics.filter((t) => t.block === 'Data Analyst English').map((t) => t.id)).toEqual(['d01', 'd02', 'd03', 'd04', 'd05', 'd09', 'd10', 'd11', 'd12', 'd06', 'd07', 'd08', 'd13', 'd14', 'd15'])
   })
 
   it('el orden de cada módulo sale de TOPIC_ORDER, numerado desde 1, y conserva todos los ids', () => {
@@ -172,7 +172,7 @@ describe('General English y Professional English', () => {
     }
     const ids = MODULES.flatMap((m) => m.topics.map((t) => t.id))
     expect(new Set(ids).size).toBe(ids.length)
-    expect(ids.length).toBe(114)
+    expect(ids.length).toBe(119)
   })
 
   it('ningún tema tiene material de un nivel más alto que el del tema', () => {
@@ -185,6 +185,6 @@ describe('General English y Professional English', () => {
     const p = profile({ d03: { tests: [{ ts: 5, date: '2026-12-10', ok: 9, total: 10, passed: true }], confirmations: [] } })
     expect(trackSummary('general', p, []).mastered).toBe(0)
     expect(trackSummary('professional', p, []).mastered).toBe(1)
-    expect(trackSummary('general', p, []).topics + trackSummary('professional', p, []).topics).toBe(114)
+    expect(trackSummary('general', p, []).topics + trackSummary('professional', p, []).topics).toBe(119)
   })
 })

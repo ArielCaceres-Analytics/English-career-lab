@@ -1,6 +1,6 @@
 // Ruta de aprendizaje: unidades que enlazan temas que ya existen en los módulos.
 // Es una recomendación encima de los módulos: no bloquea nada y no tiene progreso propio
-// (el avance de una unidad es el de sus temas). Ver la auditoría de diciembre de 2026, etapas 4 (A1) y 5 (A2).
+// (el avance de una unidad es el de sus temas). Ver la auditoría de diciembre de 2026, etapas 4 (A1), 5 (A2) y 6 (B1).
 import type { Level } from '../types'
 
 export interface RouteUnit {
@@ -123,6 +123,56 @@ export const ROUTE: RouteUnit[] = [
     topics: ['v28', 'g23', 'v23', 'sp08'],
     extra: ['rw02', 'rw04', 'rw06'],
     requires: ['g12', 'g13'],
+  },
+  {
+    id: 'b1-1',
+    level: 'B1',
+    title: 'Life experiences',
+    titleEs: 'Experiencias de vida',
+    goal: 'Contar cómo cambió tu vida: lo que hacías antes (used to), lo que ya has hecho y desde cuándo.',
+    topics: ['v32', 'g25', 'g26', 'sp10'],
+    extra: ['d15'],
+    requires: ['g13', 'g23'],
+  },
+  {
+    id: 'b1-2',
+    level: 'B1',
+    title: 'Problems and solutions',
+    titleEs: 'Problemas y soluciones',
+    goal: 'Explicar un problema, reclamar con cortesía y proponer soluciones (If…, I will / I would…).',
+    topics: ['v33', 'g27', 'l11', 'sp09'],
+    extra: ['d13', 'd14'],
+    requires: ['g25'],
+  },
+  {
+    id: 'b1-3',
+    level: 'B1',
+    title: 'Opinions',
+    titleEs: 'Dar tu opinión',
+    goal: 'Dar y justificar tu opinión, comparar ventajas y desventajas, y escribir un texto bien conectado.',
+    topics: ['v31', 'g33', 'g30', 'rw10'],
+    extra: ['d08'],
+    requires: ['g27'],
+  },
+  {
+    id: 'b1-4',
+    level: 'B1',
+    title: 'News and the world',
+    titleEs: 'Noticias y el mundo',
+    goal: 'Entender y comentar noticias sencillas sobre la sociedad y el medio ambiente (pasiva y relativas).',
+    topics: ['v34', 'g29', 'v35', 'g28', 'l12', 'rw11'],
+    extra: ['d06'],
+    requires: ['g25', 'g33'],
+  },
+  {
+    id: 'b1-5',
+    level: 'B1',
+    title: 'Conversations',
+    titleEs: 'Conversaciones del día a día',
+    goal: 'Contar lo que otros dijeron, hacer suposiciones (might, must) y hablar de dinero y cifras.',
+    topics: ['v37', 'g32', 'v36', 'g31', 'v38'],
+    extra: ['d07'],
+    requires: ['g29', 'g28'],
   },
 ]
 

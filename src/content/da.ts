@@ -146,6 +146,25 @@ row-level security | n. | seguridad a nivel de fila | Row-level security hides o
 key takeaway | n. | conclusión principal | The key takeaway is that churn is falling.
 sales pipeline | n. | embudo de ventas comercial | The sales pipeline looks strong.
 headcount | n. | número de empleados | Headcount grew by 10%.
+permission | n. | permiso | I don't have permission to edit it.
+request access | v. | solicitar acceso | I need to request access to the folder.
+read-only access | n. | acceso de solo lectura | I have read-only access.
+login | n. | usuario, inicio de sesión | I forgot my login.
+approve | v. | aprobar | My manager must approve it.
+credentials | n. | credenciales | Never share your credentials.
+workflow | n. | flujo de trabajo | This is my daily workflow.
+walk through | v. | explicar paso a paso | Let me walk you through it.
+root cause | n. | causa raíz | We found the root cause.
+workaround | n. | solución temporal | This is only a workaround.
+priority | n. | prioridad | This task is a priority.
+scope | n. | alcance | The scope of the project is too big.
+trade-off | n. | equilibrio entre dos cosas, concesión | It's a trade-off between speed and quality.
+negotiate | v. | negociar | We need to negotiate the deadline.
+extension | n. | prórroga, extensión | I asked for a one-week extension.
+case study | n. | caso de estudio | My portfolio has three case studies.
+impact | n. | impacto | The project had a big impact.
+lesson learned | n. | lección aprendida | The main lesson learned was to check the data first.
+GitHub | n. | GitHub, sitio para guardar y compartir código | My code is on GitHub.
 `
 // Frase del día: frase | español | contexto de uso
 export const daPhrases = `
@@ -239,4 +258,45 @@ Great question. Let me check and get back to you. | Buena pregunta. Déjame revi
 That makes sense. | Tiene sentido. | Mostrar que entendiste.
 I'm not sure I understand. Do you mean the total or the average? | No estoy seguro de entender. ¿Te refieres al total o al promedio? | Aclarar.
 Thank you for the opportunity. | Gracias por la oportunidad. | Cierre de entrevista.
+I need read-only access to the customer table. | Necesito acceso de solo lectura a la tabla de clientes. | Pedir acceso.
+I don't have permission to open this file. | No tengo permiso para abrir este archivo. | Explicar un problema de acceso.
+Who can approve my access request? | ¿Quién puede aprobar mi solicitud de acceso? | Pedir acceso.
+I sent the request yesterday. | Envié la solicitud ayer. | Hacer seguimiento.
+My login doesn't work. Can you help me? | Mi usuario no funciona. ¿Me puedes ayudar? | Pedir ayuda.
+I only need the sales data for this year. | Solo necesito los datos de ventas de este año. | Limitar lo que pides.
+Thanks, I can see the files now. | Gracias, ya puedo ver los archivos. | Confirmar el acceso.
+Let me walk you through my process. | Déjame explicarte mi proceso paso a paso. | Empezar a explicar tu proceso.
+First, I download the data from the system. | Primero, descargo los datos del sistema. | Proceso: paso 1.
+Then, I clean the data in Excel. | Luego, limpio los datos en Excel. | Proceso: paso 2.
+Next, I run a SQL query to join the tables. | Después, ejecuto una consulta SQL para unir las tablas. | Proceso: paso 3.
+After that, I create the charts in Power BI. | Después de eso, creo los gráficos en Power BI. | Proceso: paso 4.
+Finally, I share the report with the team. | Finalmente, comparto el reporte con el equipo. | Proceso: último paso.
+The whole process takes about two hours. | Todo el proceso toma unas dos horas. | Decir cuánto demora.
+This script removes the duplicates automatically. | Este script elimina los duplicados automáticamente. | Explicar una automatización.
+I check the totals at every step. | Reviso los totales en cada paso. | Explicar cómo controlas la calidad.
+Do you want me to explain any step again? | ¿Quieres que te explique algún paso otra vez? | Cerrar la explicación.
+I found an error in last week's report. | Encontré un error en el reporte de la semana pasada. | Avisar de un error.
+The numbers were wrong because of a duplicate row. | Los números estaban mal por una fila duplicada. | Explicar la causa.
+The root cause was a change in the data source. | La causa raíz fue un cambio en la fuente de datos. | Explicar la causa.
+We're waiting for the updated data from the finance team. | Estamos esperando los datos actualizados del equipo de finanzas. | Explicar un retraso.
+As a workaround, I used last month's file. | Como solución temporal, usé el archivo del mes pasado. | Proponer una solución.
+To prevent this, I added an automatic check. | Para evitar esto, agregué una validación automática. | Explicar la prevención.
+I'll keep you updated. | Te mantendré informado. | Cerrar un aviso.
+Is Friday a hard deadline? | ¿El viernes es una fecha límite fija? | Negociar plazos.
+Would it be possible to have until Monday? | ¿Sería posible tener hasta el lunes? | Pedir más tiempo.
+I can send a first version on Friday and the final version next week. | Puedo enviar una primera versión el viernes y la versión final la próxima semana. | Proponer una alternativa.
+If we reduce the scope, I can finish it by Wednesday. | Si reducimos el alcance, puedo terminarlo para el miércoles. | Negociar el alcance.
+Which task is the top priority? | ¿Qué tarea es la prioridad principal? | Ordenar prioridades.
+I'd rather deliver it a day late than deliver it with errors. | Prefiero entregarlo un día tarde que entregarlo con errores. | Justificar más tiempo.
+That works for me. | Me parece bien. | Aceptar un acuerdo.
+Let me show you one of my projects. | Déjame mostrarte uno de mis proyectos. | Empezar a presentar tu portafolio.
+This project analyzes sales data from an online store. | Este proyecto analiza datos de ventas de una tienda en línea. | Describir el proyecto.
+The goal was to find why customers stopped buying. | El objetivo era descubrir por qué los clientes dejaron de comprar. | Explicar el objetivo.
+I used SQL to clean the data and Power BI for the dashboard. | Usé SQL para limpiar los datos y Power BI para el dashboard. | Explicar las herramientas.
+The biggest challenge was the missing data. | El mayor reto fueron los datos faltantes. | Contar un reto.
+I found that most customers left after the second month. | Descubrí que la mayoría de clientes se iba después del segundo mes. | Contar el hallazgo.
+My recommendation was to send a discount in the first month. | Mi recomendación fue enviar un descuento en el primer mes. | Contar la recomendación.
+If I did it again, I would add more data sources. | Si lo hiciera otra vez, agregaría más fuentes de datos. | Contar lo que mejorarías.
+You can find the code on my GitHub. | Puedes encontrar el código en mi GitHub. | Compartir tu trabajo.
+I'm happy to answer any questions. | Con gusto respondo cualquier pregunta. | Cerrar la presentación.
 `

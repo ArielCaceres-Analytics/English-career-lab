@@ -148,4 +148,30 @@ In this time frame. | En este plazo.
 Real-time data. | Datos en tiempo real.
 A scalable solution. | Una solución escalable.
 Data in the cloud. | Datos en la nube.
+I don't have permission to edit it. | No tengo permiso para editarlo.
+I need to request access to the folder. | Necesito solicitar acceso a la carpeta.
+I have read-only access. | Tengo acceso de solo lectura.
+I forgot my login. | Olvidé mi usuario.
+My manager must approve it. | Mi jefe tiene que aprobarlo.
+Never share your credentials. | Nunca compartas tus credenciales.
+This is my daily workflow. | Este es mi flujo de trabajo diario.
+Let me walk you through it. | Déjame explicártelo paso a paso.
+We found the root cause. | Encontramos la causa raíz.
+This is only a workaround. | Esto es solo una solución temporal.
+This task is a priority. | Esta tarea es una prioridad.
+The scope of the project is too big. | El alcance del proyecto es demasiado grande.
+It's a trade-off between speed and quality. | Es un equilibrio entre velocidad y calidad.
+We need to negotiate the deadline. | Necesitamos negociar la fecha límite.
+I asked for a one-week extension. | Pedí una prórroga de una semana.
+My portfolio has three case studies. | Mi portafolio tiene tres casos de estudio.
+The project had a big impact. | El proyecto tuvo un gran impacto.
+The main lesson learned was to check the data first. | La principal lección aprendida fue revisar los datos primero.
+My code is on GitHub. | Mi código está en GitHub.
+I don't have access. | No tengo acceso.
+Step by step. | Paso a paso.
+The script cleans the data. | El script limpia los datos.
+Run the query. | Ejecuta la consulta.
+There is a bug in the code. | Hay un error en el código.
+We have an issue with the server. | Tenemos un problema con el servidor.
+We estimate 20% growth. | Estimamos un crecimiento del 20%.
 `

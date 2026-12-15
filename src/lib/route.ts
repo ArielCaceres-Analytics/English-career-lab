@@ -1,6 +1,6 @@
-// Lógica de la Ruta de aprendizaje, la evaluación de unidad y los simulacros por nivel (A1, A2).
+// Lógica de la Ruta de aprendizaje, la evaluación de unidad y los simulacros por nivel (A1, A2, B1).
 // Nada aquí bloquea: la Ruta solo recomienda y los resultados se guardan como pruebas
-// (profile.topics['unit:a1-1'], profile.topics['mock:A1'], profile.topics['mock:A2']) para que entren en los respaldos.
+// (profile.topics['unit:a1-1'], profile.topics['mock:A1'], profile.topics['mock:A2'], profile.topics['mock:B1']) para que entren en los respaldos.
 import { ROUTE, unitOfTopic, type RouteUnit } from '../content/route'
 import type { Attempt, Exercise, ExerciseMedia, Level, Profile, Skill } from '../types'
 import { moduleById, topicByIdCourse, topicRecord, topicState, type Topic } from './course'
@@ -9,7 +9,7 @@ import { shuffle } from './normalize'
 export { ROUTE }
 export const UNIT_EVAL = { size: 20, pass: 0.7 }
 /** Niveles de la Ruta que tienen simulacro, en orden. */
-export const MOCK_LEVELS: Level[] = ['A1', 'A2']
+export const MOCK_LEVELS: Level[] = ['A1', 'A2', 'B1']
 /** Simulacro de nivel: preguntas por habilidad (gramática, vocabulario, audio y lectura). Igual para cada nivel. */
 export const MOCK = {
   quota: { grammar: 16, vocabulary: 10, listening: 8, reading: 6 } as Partial<Record<Skill, number>>,

@@ -8,10 +8,11 @@ import type { Profile } from '../src/types'
 const profile = (topics: Profile['topics'] = {}): Profile => ({ startDate: '2026-12-01', newWordsPerDay: 15, rate: 0.9, lessons: {}, weekends: {}, introducedWords: 0, topics })
 const pass = { tests: [{ date: '2026-12-10', ts: 1, ok: 9, total: 10, passed: true }], confirmations: [] }
 
-describe('Ruta de aprendizaje A1 y A2', () => {
-  it('tiene 6 unidades A1 y 5 A2 que solo enlazan temas existentes de General English de su nivel', () => {
+describe('Ruta de aprendizaje A1, A2 y B1', () => {
+  it('tiene 6 unidades A1, 5 A2 y 5 B1 que solo enlazan temas existentes de General English de su nivel', () => {
     expect(ROUTE.filter((u) => u.level === 'A1')).toHaveLength(6)
     expect(ROUTE.filter((u) => u.level === 'A2')).toHaveLength(5)
+    expect(ROUTE.filter((u) => u.level === 'B1')).toHaveLength(5)
     expect(ROUTE.map((u) => u.level)).toEqual([...ROUTE.map((u) => u.level)].sort())
     for (const u of ROUTE)
       for (const id of u.topics) {
@@ -22,10 +23,10 @@ describe('Ruta de aprendizaje A1 y A2', () => {
       }
   })
 
-  it('cada tema A1 y A2 de General English está en una sola unidad (como tema o como extra)', () => {
+  it('cada tema A1, A2 y B1 de General English está en una sola unidad (como tema o como extra)', () => {
     const where = new Map<string, string[]>()
     for (const u of ROUTE) for (const id of [...u.topics, ...(u.extra ?? [])]) where.set(id, [...(where.get(id) ?? []), u.id])
-    for (const t of modulesOf('general').flatMap((m) => m.topics).filter((t) => t.level === 'A1' || t.level === 'A2')) expect(where.get(t.id), t.id).toHaveLength(1)
+    for (const t of modulesOf('general').flatMap((m) => m.topics).filter((t) => t.level === 'A1' || t.level === 'A2' || t.level === 'B1')) expect(where.get(t.id), t.id).toHaveLength(1)
   })
 
   it('los requisitos son temas de Grammar de unidades anteriores', () => {
@@ -59,8 +60,8 @@ describe('Ruta de aprendizaje A1 y A2', () => {
     }
   })
 
-  it('los simulacros A1 y A2 respetan las cuotas por habilidad, usan solo temas de su nivel, y el veredicto exige total y cada habilidad', () => {
-    for (const level of ['A1', 'A2'] as const) {
+  it('los simulacros A1, A2 y B1 respetan las cuotas por habilidad, usan solo temas de su nivel, y el veredicto exige total y cada habilidad', () => {
+    for (const level of ['A1', 'A2', 'B1'] as const) {
       const m = buildMock(level)
       for (const [s, n] of Object.entries(MOCK.quota)) expect(m.filter((x) => x.skill === s).length, `${level} ${s}`).toBe(n)
       expect(new Set(m.map((x) => x.exercise.id)).size, level).toBe(m.length)

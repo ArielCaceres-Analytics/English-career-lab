@@ -95,7 +95,7 @@ export const TOPIC_ORDER: Record<string, string[]> = {
   listening: ['l01', 'l02', 'l03', 'l04', 'l05', 'l06', 'l09', 'l10', 'l07', 'l08', 'l11', 'l12'],
   speaking: ['sp01', 'sp02', 'sp03', 'sp04', 'sp07', 'sp08', 'sp05', 'sp06', 'sp09', 'sp10'],
   readwrite: ['rw01', 'rw03', 'rw05', 'rw08', 'rw09', 'rw02', 'rw04', 'rw06', 'rw07', 'rw10', 'rw11'],
-  da: ['v05', 'v06', 'v12', 'd01', 'd02', 'd03', 'd04', 'd05', 'd06', 'd07', 'd08', 'd09', 'd10'],
+  da: ['v05', 'v06', 'v12', 'd01', 'd02', 'd03', 'd04', 'd05', 'd09', 'd10', 'd11', 'd12', 'd06', 'd07', 'd08', 'd13', 'd14', 'd15'],
 }
 /** Temas de vocabulario de trabajo: viven en Professional English (bloque Workplace English). */
 const WORKPLACE_VOCAB = new Set(['v05', 'v06', 'v12'])
@@ -217,7 +217,7 @@ export const MODULES: Module[] = [
     es: 'Inglés profesional: trabajo y análisis de datos',
     icon: 'data',
     sk: 'data',
-    intro: 'La especialización, en dos bloques. Workplace English: las palabras de la oficina, del trabajo diario y del empleo. Data Analyst English: presentarte como analista, datos y limpieza, SQL, Excel y Power BI, métricas, estadística, gráficos, presentar hallazgos, reuniones y la entrevista. Complementa al inglés general y no cuenta para tu nivel general.',
+    intro: 'La especialización, en dos bloques. Workplace English: las palabras de la oficina, del trabajo diario y del empleo. Data Analyst English: presentarte como analista, datos y limpieza, SQL, Excel y Power BI, métricas, estadística, gráficos, presentar hallazgos, reuniones, la entrevista, pedir acceso a datos, explicar tu proceso, explicar errores o retrasos, negociar plazos y presentar tu portafolio. Complementa al inglés general y no cuenta para tu nivel general.',
     topics: professional,
     links: [
       { href: '#/practice/da', label: 'Todas las frases y términos' },

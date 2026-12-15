@@ -16,31 +16,31 @@ Igual que la web «Dominio de Datos»: **módulos → temas**, avanzas por domin
 
 Hay dos recorridos:
 
-- **General English** (el principal, el que mide tu nivel): Grammar (24 temas: 15 A1 y 9 A2), Vocabulary (27: 17 A1 y 10 A2), Listening (10), Speaking (8) y Reading & Writing (9).
-- **Professional English** (la especialización, con barra de avance propia): Workplace English (3 temas de vocabulario de oficina, trabajo y empleo) y Data Analyst English (10).
+- **General English** (el principal, el que mide tu nivel): Grammar (33 temas: 15 A1, 9 A2 y 9 B1), Vocabulary (35: 17 A1, 10 A2 y 8 B1), Listening (12), Speaking (10) y Reading & Writing (11).
+- **Professional English** (la especialización, con barra de avance propia): Workplace English (3 temas de vocabulario de oficina, trabajo y empleo) y Data Analyst English (15, de A1 a B1: incluye pedir acceso a datos, explicar tu proceso, explicar un error o retraso, negociar plazos y presentar tu portafolio).
 
-**Ruta de aprendizaje** (`#/ruta`, `src/content/route.ts`): 6 unidades A1 y 5 A2 que enlazan temas que ya existen (gramática, palabras y habilidades de una misma situación). Es una recomendación encima de los módulos: no bloquea nada y el avance de una unidad es el de sus temas. «Sesión de hoy» sugiere el siguiente tema de la unidad en la que vas; cada tema muestra un aviso suave si conviene dominar antes algún tema de Grammar (`requires`). Cada unidad tiene una evaluación de 20 preguntas y hay un simulacro por nivel (A1 en `#/ruta/simulacro`, A2 en `#/ruta/simulacro/a2`) de 40 preguntas (gramática 16, vocabulario 10, audio 8, lectura 6) que dice si estás preparado para el nivel siguiente *en esta plataforma* (70 % en total y 60 % en cada habilidad), nunca un nivel oficial.
+**Ruta de aprendizaje** (`#/ruta`, `src/content/route.ts`): 6 unidades A1, 5 A2 y 5 B1 que enlazan temas que ya existen (gramática, palabras y habilidades de una misma situación). Es una recomendación encima de los módulos: no bloquea nada y el avance de una unidad es el de sus temas. «Sesión de hoy» sugiere el siguiente tema de la unidad en la que vas; cada tema muestra un aviso suave si conviene dominar antes algún tema de Grammar (`requires`). Cada unidad tiene una evaluación de 20 preguntas y hay un simulacro por nivel (A1 en `#/ruta/simulacro`, A2 en `#/ruta/simulacro/a2`, B1 en `#/ruta/simulacro/b1`) de 40 preguntas (gramática 16, vocabulario 10, audio 8, lectura 6) que dice si estás preparado para el nivel siguiente *en esta plataforma* (70 % en total y 60 % en cada habilidad), nunca un nivel oficial.
 
-El orden de los temas de cada módulo está en `TOPIC_ORDER` (`src/lib/course.ts`); el número de tema sale de ese orden y los ids nunca cambian, porque el progreso guardado depende de ellos. Ningún tema contiene material de un nivel más alto que el suyo (lo verifica `tests/course.test.ts`). Listening, Speaking y Reading & Writing agrupan por situación los 65 diálogos, 20 role-plays, 26 lecturas y 17 escrituras (`src/content/skillsCourse.ts`); cada tema enlaza a ese material completo en los Labs. Fuera de Grammar, los ejercicios y la prueba se generan desde el contenido de cada tema (`src/lib/generate.ts`): comprensión con audio o con el texto a la vista, escuchar y completar, dictado, ordenar oraciones y elegir o escribir la respuesta modelo.
+El orden de los temas de cada módulo está en `TOPIC_ORDER` (`src/lib/course.ts`); el número de tema sale de ese orden y los ids nunca cambian, porque el progreso guardado depende de ellos. Ningún tema contiene material de un nivel más alto que el suyo (lo verifica `tests/course.test.ts`). Listening, Speaking y Reading & Writing agrupan por situación los 81 diálogos, 33 role-plays, 34 lecturas y 25 escrituras (`src/content/skillsCourse.ts`); cada tema enlaza a ese material completo en los Labs. Fuera de Grammar, los ejercicios y la prueba se generan desde el contenido de cada tema (`src/lib/generate.ts`): comprensión con audio o con el texto a la vista, escuchar y completar, dictado, ordenar oraciones y elegir o escribir la respuesta modelo.
 
 ## Contenido
 
 | Parte | Contenido |
 |---|---|
 | Prueba diagnóstica | 60 preguntas de inglés general (20 gramática, 15 vocabulario, 15 escucha, 10 lectura) de A1 a B2 + 5 tareas de habla sin puntaje. Recomienda en qué unidad de la Ruta empezar |
-| Grammar | 24 temas (15 A1 y 9 A2) con ejemplos de la vida diaria, fichas, ejemplo resuelto y prueba de dominio (12 preguntas por tema) + 40 ejercicios por tema = 960, con 5 tipos: elegir, completar, ordenar, transformar y corregir. Explicación en español de cada error |
-| Vocabulary Trainer | ~1,140 palabras generales + 150 términos de Data Analyst, con audio, ejemplo y repetición espaciada (SM-2) |
-| Listening Lab | 65 diálogos con 2 voces, velocidad ajustable, transcripción ocultable, preguntas, dictado y shadowing |
-| Reading Lab | 26 lecturas graduadas (5 preguntas cada una), la mitad de trabajo |
-| Speaking Practice | 21 role-plays guiados con grabación y transcripción del navegador |
-| Writing Lab | 17 tareas (mensajes, correos, standup, describir gráficos) con corrección verificable por reglas |
+| Grammar | 33 temas (15 A1, 9 A2 y 9 B1) con ejemplos de la vida diaria, fichas, ejemplo resuelto y prueba de dominio (12 preguntas por tema) + 40 ejercicios por tema = 1,320, con 5 tipos: elegir, completar, ordenar, transformar y corregir. Explicación en español de cada error |
+| Vocabulary Trainer | ~1,470 palabras generales + 165 términos de Data Analyst, con audio, ejemplo y repetición espaciada (SM-2) |
+| Listening Lab | 81 diálogos con 2 voces, velocidad ajustable, transcripción ocultable, preguntas, dictado y shadowing |
+| Reading Lab | 34 lecturas graduadas (5 preguntas cada una), la mayoría de la vida diaria |
+| Speaking Practice | 33 role-plays guiados con grabación y transcripción del navegador |
+| Writing Lab | 25 tareas (mensajes, correos, standup, describir gráficos) con corrección verificable por reglas |
 | Entrevista | 20 preguntas con respuesta modelo A2 y B1 y consejo |
-| Data Analyst English | 90 frases del día + términos de SQL, Excel, Power BI y KPIs |
+| Data Analyst English | 131 frases del día + términos de SQL, Excel, Power BI y KPIs |
 | Repaso de errores | Cada respuesta incorrecta en los ejercicios de cualquier tema (también Vocabulary, Speaking y Professional English) vuelve al día siguiente y se repite con intervalos crecientes hasta acertarla 3 veces seguidas |
 | Progreso | Minutos reales, racha, temas dominados, % por habilidad, dictado, vocabulario dominado, errores frecuentes, pruebas de dominio |
 | Respaldo | Exportar / importar el progreso en JSON (sirve para pasar el avance de la laptop al iPhone) |
 
-El contenido de las fases 2 y 3 (A2 sólido y B1) se agrega antes de que lo necesites: el formato es texto simple en `src/content/`.
+El contenido cubre de A1 a B1; el formato es texto simple en `src/content/`.
 
 ## Diseño y datos personales
 

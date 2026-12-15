@@ -1,4 +1,4 @@
-// Ruta de aprendizaje A1 y A2: unidades que enlazan temas de los módulos, evaluación de unidad y simulacro por nivel.
+// Ruta de aprendizaje A1, A2 y B1: unidades que enlazan temas de los módulos, evaluación de unidad y simulacro por nivel.
 import { useMemo, useState } from 'react'
 import { ExerciseRunner } from '../components/Exercise'
 import { Progress } from '../components/ui'
@@ -34,7 +34,7 @@ export function RouteView() {
   return (
     <div className="narrow">
       <h1>
-        Ruta de aprendizaje <span className="es-inline">· A1 y A2</span>
+        Ruta de aprendizaje <span className="es-inline">· A1, A2 y B1</span>
       </h1>
       <p className="muted">
         Unidades que combinan temas de Grammar, Vocabulary, Listening, Speaking y Reading &amp; Writing alrededor de una situación real. Es una <b>recomendación</b>: cada enlace abre el tema de siempre, con tu mismo progreso, y puedes abrir cualquier tema cuando quieras. Una unidad está terminada cuando dominas todos sus temas.
@@ -48,7 +48,6 @@ export function RouteView() {
           <MockCard level={level} />
         </div>
       ))}
-      <p className="muted small">Las unidades B1 se agregan en la etapa siguiente.</p>
     </div>
   )
 }
