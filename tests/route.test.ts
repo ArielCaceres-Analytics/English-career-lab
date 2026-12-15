@@ -8,9 +8,11 @@ import type { Profile } from '../src/types'
 const profile = (topics: Profile['topics'] = {}): Profile => ({ startDate: '2026-12-01', newWordsPerDay: 15, rate: 0.9, lessons: {}, weekends: {}, introducedWords: 0, topics })
 const pass = { tests: [{ date: '2026-12-10', ts: 1, ok: 9, total: 10, passed: true }], confirmations: [] }
 
-describe('Ruta de aprendizaje A1', () => {
-  it('tiene 6 unidades A1 que solo enlazan temas existentes de General English A1', () => {
+describe('Ruta de aprendizaje A1 y A2', () => {
+  it('tiene 6 unidades A1 y 5 A2 que solo enlazan temas existentes de General English de su nivel', () => {
     expect(ROUTE.filter((u) => u.level === 'A1')).toHaveLength(6)
+    expect(ROUTE.filter((u) => u.level === 'A2')).toHaveLength(5)
+    expect(ROUTE.map((u) => u.level)).toEqual([...ROUTE.map((u) => u.level)].sort())
     for (const u of ROUTE)
       for (const id of u.topics) {
         const t = topicByIdCourse(id)
@@ -20,10 +22,10 @@ describe('Ruta de aprendizaje A1', () => {
       }
   })
 
-  it('cada tema A1 de General English está en una sola unidad (como tema o como extra)', () => {
+  it('cada tema A1 y A2 de General English está en una sola unidad (como tema o como extra)', () => {
     const where = new Map<string, string[]>()
     for (const u of ROUTE) for (const id of [...u.topics, ...(u.extra ?? [])]) where.set(id, [...(where.get(id) ?? []), u.id])
-    for (const t of modulesOf('general').flatMap((m) => m.topics).filter((t) => t.level === 'A1')) expect(where.get(t.id), t.id).toHaveLength(1)
+    for (const t of modulesOf('general').flatMap((m) => m.topics).filter((t) => t.level === 'A1' || t.level === 'A2')) expect(where.get(t.id), t.id).toHaveLength(1)
   })
 
   it('los requisitos son temas de Grammar de unidades anteriores', () => {
@@ -57,10 +59,14 @@ describe('Ruta de aprendizaje A1', () => {
     }
   })
 
-  it('el simulacro A1 respeta las cuotas por habilidad y el veredicto exige total y cada habilidad', () => {
+  it('los simulacros A1 y A2 respetan las cuotas por habilidad, usan solo temas de su nivel, y el veredicto exige total y cada habilidad', () => {
+    for (const level of ['A1', 'A2'] as const) {
+      const m = buildMock(level)
+      for (const [s, n] of Object.entries(MOCK.quota)) expect(m.filter((x) => x.skill === s).length, `${level} ${s}`).toBe(n)
+      expect(new Set(m.map((x) => x.exercise.id)).size, level).toBe(m.length)
+      for (const x of m) expect(x.topic.level, x.exercise.id).toBe(level)
+    }
     const q = buildMock()
-    for (const [s, n] of Object.entries(MOCK.quota)) expect(q.filter((x) => x.skill === s).length, s).toBe(n)
-    expect(new Set(q.map((x) => x.exercise.id)).size).toBe(q.length)
     const all = mockVerdict(q, q.map(() => true))
     expect(all.ready).toBe(true)
     // 100 % en todo menos audio (0 %): el total pasa el 70 %, pero una habilidad no llega al 60 %.

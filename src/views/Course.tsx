@@ -104,7 +104,7 @@ export function HomeView() {
               {due.length ? `Empieza con tus ${due.length} tarjetas de repaso (vocabulario y errores, unos 10 minutos). ` : 'No tienes tarjetas pendientes de repaso. '}
               {today.s.next
                 ? `Luego sigue la Ruta: ${today.label} (${today.s.mastered}/${today.s.total} temas dominados), tema de ${today.moduleName}.`
-                : `Terminaste los temas de la ${today.label}: haz su evaluación o el simulacro A1.`}
+                : `Terminaste los temas de la ${today.label}: haz su evaluación o el simulacro ${today.u.level}.`}
             </p>
           </div>
           <div className="row wrap">

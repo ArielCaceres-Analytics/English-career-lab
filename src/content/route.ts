@@ -1,6 +1,6 @@
 // Ruta de aprendizaje: unidades que enlazan temas que ya existen en los módulos.
 // Es una recomendación encima de los módulos: no bloquea nada y no tiene progreso propio
-// (el avance de una unidad es el de sus temas). Ver la auditoría de diciembre de 2026, etapa 4.
+// (el avance de una unidad es el de sus temas). Ver la auditoría de diciembre de 2026, etapas 4 (A1) y 5 (A2).
 import type { Level } from '../types'
 
 export interface RouteUnit {
@@ -75,6 +75,54 @@ export const ROUTE: RouteUnit[] = [
     topics: ['v21', 'g10', 'v09', 'g19', 'g20', 'l04'],
     extra: ['l06'],
     requires: ['g04', 'g05'],
+  },
+  {
+    id: 'a2-1',
+    level: 'A2',
+    title: 'Last weekend',
+    titleEs: 'Contar lo que hiciste',
+    goal: 'Contar tu fin de semana o un día especial: qué hiciste, qué estabas haciendo y qué pasó.',
+    topics: ['g12', 'v07', 'g13', 'g22', 'rw05'],
+    extra: ['l07', 'sp05'],
+    requires: ['g04', 'g05'],
+  },
+  {
+    id: 'a2-2',
+    level: 'A2',
+    title: 'Travel',
+    titleEs: 'Viajes, hoteles y clima',
+    goal: 'Viajar por tu cuenta: comprar pasajes, registrarte en un hotel, hablar del clima y comparar lugares.',
+    topics: ['v22', 'v24', 'g21', 'v27', 'l09', 'sp07', 'rw08'],
+    requires: ['g12'],
+  },
+  {
+    id: 'a2-3',
+    level: 'A2',
+    title: 'Plans and invitations',
+    titleEs: 'Planes e invitaciones',
+    goal: 'Hacer planes, invitar, aceptar o rechazar, y escribir mensajes a amigos.',
+    topics: ['g14', 'v30', 'g15', 'v29', 'rw09'],
+    extra: ['l08', 'sp06', 'rw07'],
+    requires: ['g10'],
+  },
+  {
+    id: 'a2-4',
+    level: 'A2',
+    title: 'Health and advice',
+    titleEs: 'Salud, comida y consejos',
+    goal: 'Explicar qué te duele, entender al médico, pedir en un restaurante y dar consejos.',
+    topics: ['v26', 'g16', 'v25', 'g24', 'l10'],
+    requires: ['g11'],
+  },
+  {
+    id: 'a2-5',
+    level: 'A2',
+    title: 'Life stories',
+    titleEs: 'Tu vida, estudios y experiencias',
+    goal: 'Hablar de tus estudios y experiencias de vida (Have you ever…?), con números grandes y fechas.',
+    topics: ['v28', 'g23', 'v23', 'sp08'],
+    extra: ['rw02', 'rw04', 'rw06'],
+    requires: ['g12', 'g13'],
   },
 ]
 

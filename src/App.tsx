@@ -56,7 +56,7 @@ function route(h: string) {
       return t ? <TopicView key={t.id + (p[3] ?? '')} m={m} t={t} sec={p[3]} /> : <ModuleView m={m} />
     }
     case 'ruta':
-      if (p[1] === 'simulacro') return <MockView />
+      if (p[1] === 'simulacro') return <MockView key={p[2] ?? 'a1'} level={p[2] === 'a2' ? 'A2' : 'A1'} />
       return p[1] && p[2] === 'evaluacion' ? <UnitEvalView key={p[1]} id={p[1]} /> : <RouteView />
     case 'errores':
       return <ErrorsView />

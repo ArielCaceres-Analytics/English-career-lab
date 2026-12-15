@@ -132,7 +132,7 @@ export interface DiagnosticResult {
   byLevel: Record<Level, { correct: number; total: number }>
   bySkill: Record<string, { correct: number; total: number }>
   weak: Skill[]
-  /** Unidad de la Ruta en la que conviene empezar ('a1-1' … 'a1-6', o 'a2' si las A1 salieron bien). */
+  /** Unidad de la Ruta en la que conviene empezar ('a1-1' … 'a1-6', o 'a2' si las A1 salieron bien: se empieza en la unidad A2-1). */
   startUnit?: string
 }
 

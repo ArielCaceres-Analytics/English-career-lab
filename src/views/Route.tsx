@@ -1,12 +1,12 @@
-// Ruta de aprendizaje A1: unidades que enlazan temas de los módulos, evaluación de unidad y simulacro.
+// Ruta de aprendizaje A1 y A2: unidades que enlazan temas de los módulos, evaluación de unidad y simulacro por nivel.
 import { useMemo, useState } from 'react'
 import { ExerciseRunner } from '../components/Exercise'
 import { Progress } from '../components/ui'
 import { STATE_INFO, topicRecord, topicState, type Topic } from '../lib/course'
-import { buildMock, buildUnitEval, currentUnit, MOCK, mockId, mockVerdict, ROUTE, UNIT_EVAL, unitEvalId, unitLabel, unitSummary, type QuizItem } from '../lib/route'
+import { buildMock, buildUnitEval, currentUnit, MOCK, MOCK_LEVELS, mockHref, mockId, mockVerdict, nextLevel, ROUTE, UNIT_EVAL, unitEvalId, unitLabel, unitSummary, type QuizItem } from '../lib/route'
 import { unitById, type RouteUnit } from '../content/route'
 import { useStore, useStudyTimer } from '../store'
-import { SKILL_ES, type Skill } from '../types'
+import { SKILL_ES, type Level, type Skill } from '../types'
 
 const topicHref = (t: Topic) => `#/m/${t.moduleId}/${t.id}`
 const MOD_SHORT: Record<string, string> = { grammar: 'Grammar', vocabulary: 'Vocabulary', listening: 'Listening', speaking: 'Speaking', readwrite: 'Reading & Writing', da: 'Professional' }
@@ -31,33 +31,45 @@ function TopicLine({ t }: { t: Topic }) {
 export function RouteView() {
   const { profile, attempts } = useStore()
   const cur = currentUnit(profile, attempts)
-  const mock = topicRecord(profile, mockId(MOCK.level)).tests.at(-1)
   return (
     <div className="narrow">
       <h1>
-        Ruta de aprendizaje <span className="es-inline">· A1</span>
+        Ruta de aprendizaje <span className="es-inline">· A1 y A2</span>
       </h1>
       <p className="muted">
-        Seis unidades que combinan temas de Grammar, Vocabulary, Listening, Speaking y Reading &amp; Writing alrededor de una situación real. Es una <b>recomendación</b>: cada enlace abre el tema de siempre, con tu mismo progreso, y puedes abrir cualquier tema cuando quieras. Una unidad está terminada cuando dominas todos sus temas.
+        Unidades que combinan temas de Grammar, Vocabulary, Listening, Speaking y Reading &amp; Writing alrededor de una situación real. Es una <b>recomendación</b>: cada enlace abre el tema de siempre, con tu mismo progreso, y puedes abrir cualquier tema cuando quieras. Una unidad está terminada cuando dominas todos sus temas.
       </p>
-      <div className="card">
-        <div className="cta-row">
-          <div>
-            <h3>🎯 Simulacro A1</h3>
-            <p className="muted small">
-              {Object.values(MOCK.quota).reduce((a, b) => a + (b ?? 0), 0)} preguntas de gramática, vocabulario, audio y lectura de toda la Ruta A1, sin pistas. Te dice si estás preparado para pasar a A2 en esta plataforma.
-              {mock && ` Último intento (${mock.date}): ${mock.ok}/${mock.total}${mock.passed ? ' ✅' : ''}.`}
-            </p>
-          </div>
-          <a className="btn primary" href="#/ruta/simulacro">
-            {mock ? 'Repetir simulacro' : 'Hacer el simulacro'}
-          </a>
+      {MOCK_LEVELS.map((level) => (
+        <div key={level}>
+          <h2>Nivel {level}</h2>
+          {ROUTE.filter((u) => u.level === level).map((u) => (
+            <UnitCard key={u.id} u={u} current={u.id === cur.id} />
+          ))}
+          <MockCard level={level} />
         </div>
-      </div>
-      {ROUTE.map((u) => (
-        <UnitCard key={u.id} u={u} current={u.id === cur.id} />
       ))}
-      <p className="muted small">Las unidades A2 y B1 se agregan en las etapas siguientes.</p>
+      <p className="muted small">Las unidades B1 se agregan en la etapa siguiente.</p>
+    </div>
+  )
+}
+
+function MockCard({ level }: { level: Level }) {
+  const { profile } = useStore()
+  const mock = topicRecord(profile, mockId(level)).tests.at(-1)
+  return (
+    <div className="card">
+      <div className="cta-row">
+        <div>
+          <h3>🎯 Simulacro {level}</h3>
+          <p className="muted small">
+            {Object.values(MOCK.quota).reduce((a, b) => a + (b ?? 0), 0)} preguntas de gramática, vocabulario, audio y lectura de toda la Ruta {level}, sin pistas. Te dice si estás preparado para pasar a {nextLevel(level)} en esta plataforma.
+            {mock && ` Último intento (${mock.date}): ${mock.ok}/${mock.total}${mock.passed ? ' ✅' : ''}.`}
+          </p>
+        </div>
+        <a className="btn primary" href={mockHref(level)}>
+          {mock ? 'Repetir simulacro' : 'Hacer el simulacro'}
+        </a>
+      </div>
     </div>
   )
 }
@@ -93,7 +105,7 @@ function UnitCard({ u, current }: { u: RouteUnit; current: boolean }) {
           {s.extra.length > 0 && (
             <>
               <p className="small">
-                <b>Extra profesional</b> (opcional, no cuenta para terminar la unidad):
+                <b>Extra</b> (opcional, con contexto de trabajo; no cuenta para terminar la unidad):
               </p>
               <div className="list">
                 {s.extra.map((t) => (
@@ -223,28 +235,28 @@ export function UnitEvalView({ id }: { id: string }) {
   )
 }
 
-export function MockView() {
+export function MockView({ level }: { level: Level }) {
   const { saveTest, profile } = useStore()
   useStudyTimer()
   const [stage, setStage] = useState<'intro' | 'test' | 'result'>('intro')
   const [seed, setSeed] = useState(0)
   const [res, setRes] = useState<null | (ReturnType<typeof mockVerdict> & { results: boolean[] })>(null)
-  const items = useMemo(() => buildMock(MOCK.level), [seed]) // eslint-disable-line react-hooks/exhaustive-deps
-  const prev = topicRecord(profile, mockId(MOCK.level)).tests
+  const items = useMemo(() => buildMock(level), [seed]) // eslint-disable-line react-hooks/exhaustive-deps
+  const prev = topicRecord(profile, mockId(level)).tests
   return (
     <div className="narrow">
       <p className="crumbs">
-        <a href="#/ruta">Ruta</a> › Simulacro {MOCK.level}
+        <a href="#/ruta">Ruta</a> › Simulacro {level}
       </p>
-      <h1>Simulacro {MOCK.level}</h1>
+      <h1>Simulacro {level}</h1>
       {stage === 'intro' && (
         <div className="card">
           <p>
-            {items.length} preguntas de inglés general, sin pistas, de todos los temas de la Ruta {MOCK.level}:{' '}
+            {items.length} preguntas de inglés general, sin pistas, de todos los temas de la Ruta {level}:{' '}
             {(Object.entries(MOCK.quota) as [Skill, number][]).map(([s, n]) => `${SKILL_ES[s].toLowerCase()} (${n})`).join(', ')}. Unos 25 minutos.
           </p>
           <p>
-            Para estar <b>preparado para A2 en esta plataforma</b> necesitas {Math.round(MOCK.pass * 100)} % en total y al menos {Math.round(MOCK.passSkill * 100)} % en cada habilidad.
+            Para estar <b>preparado para {nextLevel(level)} en esta plataforma</b> necesitas {Math.round(MOCK.pass * 100)} % en total y al menos {Math.round(MOCK.passSkill * 100)} % en cada habilidad.
           </p>
           <p className="warn-box">
             Es una práctica, no un examen oficial: no dice qué nivel MCER tienes ni a qué ciclo del Británico entrarías. Habla y escritura no se puntúan aquí; practícalas en Speaking y Reading &amp; Writing.
@@ -267,7 +279,7 @@ export function MockView() {
             doneLabel="Ver mi resultado"
             onDone={async (_ok, _total, results) => {
               const v = mockVerdict(items, results)
-              await saveTest(mockId(MOCK.level), 'test', v.ok, v.total, MOCK.pass, v.bySkill)
+              await saveTest(mockId(level), 'test', v.ok, v.total, MOCK.pass, v.bySkill)
               setRes({ ...v, results })
               setStage('result')
             }}
@@ -280,7 +292,7 @@ export function MockView() {
             <b>
               {res.ok} de {res.total}
             </b>
-            {res.ready ? ' · 🎉 Preparado para A2 en esta plataforma.' : ' · Aún no: refuerza las habilidades marcadas y repite el simulacro con otras preguntas.'}
+            {res.ready ? ` · 🎉 Preparado para ${nextLevel(level)} en esta plataforma.` : ' · Aún no: refuerza las habilidades marcadas y repite el simulacro con otras preguntas.'}
           </div>
           {Object.entries(res.bySkill).map(([s, v]) => (
             <div key={s} className="bar-row">

@@ -16,10 +16,10 @@ Igual que la web «Dominio de Datos»: **módulos → temas**, avanzas por domin
 
 Hay dos recorridos:
 
-- **General English** (el principal, el que mide tu nivel): Grammar (20 temas: 15 A1 y 5 A2), Vocabulary (20: 17 A1 y 3 A2), Listening (8), Speaking (6) y Reading & Writing (7).
+- **General English** (el principal, el que mide tu nivel): Grammar (24 temas: 15 A1 y 9 A2), Vocabulary (27: 17 A1 y 10 A2), Listening (10), Speaking (8) y Reading & Writing (9).
 - **Professional English** (la especialización, con barra de avance propia): Workplace English (3 temas de vocabulario de oficina, trabajo y empleo) y Data Analyst English (10).
 
-**Ruta de aprendizaje** (`#/ruta`, `src/content/route.ts`): 6 unidades A1 que enlazan temas que ya existen (gramática, palabras y habilidades de una misma situación). Es una recomendación encima de los módulos: no bloquea nada y el avance de una unidad es el de sus temas. «Sesión de hoy» sugiere el siguiente tema de la unidad en la que vas; cada tema muestra un aviso suave si conviene dominar antes algún tema de Grammar (`requires`). Cada unidad tiene una evaluación de 20 preguntas y hay un simulacro A1 de 40 (gramática 16, vocabulario 10, audio 8, lectura 6) que dice si estás preparado para A2 *en esta plataforma* (70 % en total y 60 % en cada habilidad), nunca un nivel oficial.
+**Ruta de aprendizaje** (`#/ruta`, `src/content/route.ts`): 6 unidades A1 y 5 A2 que enlazan temas que ya existen (gramática, palabras y habilidades de una misma situación). Es una recomendación encima de los módulos: no bloquea nada y el avance de una unidad es el de sus temas. «Sesión de hoy» sugiere el siguiente tema de la unidad en la que vas; cada tema muestra un aviso suave si conviene dominar antes algún tema de Grammar (`requires`). Cada unidad tiene una evaluación de 20 preguntas y hay un simulacro por nivel (A1 en `#/ruta/simulacro`, A2 en `#/ruta/simulacro/a2`) de 40 preguntas (gramática 16, vocabulario 10, audio 8, lectura 6) que dice si estás preparado para el nivel siguiente *en esta plataforma* (70 % en total y 60 % en cada habilidad), nunca un nivel oficial.
 
 El orden de los temas de cada módulo está en `TOPIC_ORDER` (`src/lib/course.ts`); el número de tema sale de ese orden y los ids nunca cambian, porque el progreso guardado depende de ellos. Ningún tema contiene material de un nivel más alto que el suyo (lo verifica `tests/course.test.ts`). Listening, Speaking y Reading & Writing agrupan por situación los 65 diálogos, 20 role-plays, 26 lecturas y 17 escrituras (`src/content/skillsCourse.ts`); cada tema enlaza a ese material completo en los Labs. Fuera de Grammar, los ejercicios y la prueba se generan desde el contenido de cada tema (`src/lib/generate.ts`): comprensión con audio o con el texto a la vista, escuchar y completar, dictado, ordenar oraciones y elegir o escribir la respuesta modelo.
 
@@ -28,7 +28,7 @@ El orden de los temas de cada módulo está en `TOPIC_ORDER` (`src/lib/course.ts
 | Parte | Contenido |
 |---|---|
 | Prueba diagnóstica | 60 preguntas de inglés general (20 gramática, 15 vocabulario, 15 escucha, 10 lectura) de A1 a B2 + 5 tareas de habla sin puntaje. Recomienda en qué unidad de la Ruta empezar |
-| Grammar | 20 temas (15 A1 y 5 A2) con ejemplos de la vida diaria, fichas, ejemplo resuelto y prueba de dominio (12 preguntas por tema) + 40 ejercicios por tema = 800, con 5 tipos: elegir, completar, ordenar, transformar y corregir. Explicación en español de cada error |
+| Grammar | 24 temas (15 A1 y 9 A2) con ejemplos de la vida diaria, fichas, ejemplo resuelto y prueba de dominio (12 preguntas por tema) + 40 ejercicios por tema = 960, con 5 tipos: elegir, completar, ordenar, transformar y corregir. Explicación en español de cada error |
 | Vocabulary Trainer | ~1,140 palabras generales + 150 términos de Data Analyst, con audio, ejemplo y repetición espaciada (SM-2) |
 | Listening Lab | 65 diálogos con 2 voces, velocidad ajustable, transcripción ocultable, preguntas, dictado y shadowing |
 | Reading Lab | 26 lecturas graduadas (5 preguntas cada una), la mitad de trabajo |

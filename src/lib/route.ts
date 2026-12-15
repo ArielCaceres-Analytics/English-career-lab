@@ -1,6 +1,6 @@
-// Lógica de la Ruta de aprendizaje, la evaluación de unidad y el simulacro A1.
+// Lógica de la Ruta de aprendizaje, la evaluación de unidad y los simulacros por nivel (A1, A2).
 // Nada aquí bloquea: la Ruta solo recomienda y los resultados se guardan como pruebas
-// (profile.topics['unit:a1-1'], profile.topics['mock:A1']) para que entren en los respaldos.
+// (profile.topics['unit:a1-1'], profile.topics['mock:A1'], profile.topics['mock:A2']) para que entren en los respaldos.
 import { ROUTE, unitOfTopic, type RouteUnit } from '../content/route'
 import type { Attempt, Exercise, ExerciseMedia, Level, Profile, Skill } from '../types'
 import { moduleById, topicByIdCourse, topicRecord, topicState, type Topic } from './course'
@@ -8,9 +8,10 @@ import { shuffle } from './normalize'
 
 export { ROUTE }
 export const UNIT_EVAL = { size: 20, pass: 0.7 }
-/** Simulacro A1: preguntas por habilidad (gramática, vocabulario, audio y lectura). */
+/** Niveles de la Ruta que tienen simulacro, en orden. */
+export const MOCK_LEVELS: Level[] = ['A1', 'A2']
+/** Simulacro de nivel: preguntas por habilidad (gramática, vocabulario, audio y lectura). Igual para cada nivel. */
 export const MOCK = {
-  level: 'A1' as Level,
   quota: { grammar: 16, vocabulary: 10, listening: 8, reading: 6 } as Partial<Record<Skill, number>>,
   pass: 0.7,
   passSkill: 0.6,
@@ -76,8 +77,8 @@ function roundRobin(topics: Topic[], n: number): QuizItem[] {
 /** Evaluación de unidad: 20 preguntas de las pruebas de sus temas (sin pistas). */
 export const buildUnitEval = (u: RouteUnit) => roundRobin(topicsOf(u.topics), UNIT_EVAL.size)
 
-/** Simulacro A1: preguntas por habilidad de todos los temas de las unidades A1. */
-export function buildMock(level: Level = MOCK.level): QuizItem[] {
+/** Simulacro de un nivel: preguntas por habilidad de todos los temas de las unidades de ese nivel. */
+export function buildMock(level: Level = 'A1'): QuizItem[] {
   const topics = topicsOf(ROUTE.filter((u) => u.level === level).flatMap((u) => u.topics))
   const out: QuizItem[] = []
   for (const [skill, n] of Object.entries(MOCK.quota) as [Skill, number][])
@@ -107,3 +108,8 @@ export function todayUnit(p: Profile, a: Attempt[]) {
   const s = unitSummary(u, p, a)
   return { u, s, label: unitLabel(u), moduleName: s.next ? moduleById(s.next.moduleId)?.name : undefined }
 }
+
+/** Nivel siguiente (para los textos del simulacro). */
+export const nextLevel = (level: Level): Level => (level === 'A1' ? 'A2' : level === 'A2' ? 'B1' : 'B2')
+/** Enlace del simulacro de un nivel: #/ruta/simulacro (A1) o #/ruta/simulacro/a2. */
+export const mockHref = (level: Level) => (level === 'A1' ? '#/ruta/simulacro' : `#/ruta/simulacro/${level.toLowerCase()}`)

@@ -21,7 +21,7 @@ export function DiagnosticView() {
   const result = profile.diagnostic
 
   const finishTest = async (all: boolean[]) => {
-    const r = scoreDiagnostic(items.map((it, k) => ({ level: it.level, skill: it.skill, correct: all[k], unit: it.unit })), ROUTE.map((u) => u.id))
+    const r = scoreDiagnostic(items.map((it, k) => ({ level: it.level, skill: it.skill, correct: all[k], unit: it.unit })), ROUTE.filter((u) => u.level === 'A1').map((u) => u.id))
     await updateProfile((p) => ({ ...p, diagnostic: r }))
   }
 
@@ -189,7 +189,7 @@ function StartUnit({ result }: { result: NonNullable<ReturnType<typeof useStore>
     </p>
   ) : (
     <p>
-      📍 Respondiste bien todas las preguntas A1. Haz el <a href="#/ruta/simulacro">simulacro A1</a> para confirmarlo; si lo apruebas, tu siguiente paso es A2 (las unidades A2 se agregan en la próxima etapa).
+      📍 Respondiste bien todas las preguntas A1. Haz el <a href="#/ruta/simulacro">simulacro A1</a> para confirmarlo; si lo apruebas, empieza en la <a href="#/ruta">Unidad A2-1 de la Ruta</a>.
     </p>
   )
 }
