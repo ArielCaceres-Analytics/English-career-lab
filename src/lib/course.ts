@@ -7,6 +7,7 @@ import { vocabCourse } from '../content/vocabCourse'
 import { grammarCourse1 } from '../content/grammarCourse1'
 import { grammarCourse2 } from '../content/grammarCourse2'
 import { grammarCourse3 } from '../content/grammarCourse3'
+import { grammarCourse4 } from '../content/grammarCourse4'
 import type { Attempt, DaPhrase, Exercise, ExerciseMedia, Ficha, GrammarCourse, Level, Profile, Skill, TestResult, TopicRecord, MediaTopicSrc, VocabWord, WordTopicSrc } from '../types'
 import type { IconName } from '../components/icons'
 import { buildMediaTopic, buildWordTopic, type MediaItem } from './generate'
@@ -79,7 +80,7 @@ export interface Module {
   soon?: { note: string; links: { href: string; label: string }[] }
 }
 
-const courses: Record<string, GrammarCourse> = Object.fromEntries([...grammarCourse1, ...grammarCourse2, ...grammarCourse3].map((c) => [c.id, c]))
+const courses: Record<string, GrammarCourse> = Object.fromEntries([...grammarCourse1, ...grammarCourse2, ...grammarCourse3, ...grammarCourse4].map((c) => [c.id, c]))
 
 /**
  * Orden de los temas en cada módulo, por id. El número de tema (n) sale de este orden.
@@ -87,7 +88,7 @@ const courses: Record<string, GrammarCourse> = Object.fromEntries([...grammarCou
  */
 export const TOPIC_ORDER: Record<string, string[]> = {
   // A1 primero (can sube al 6.º lugar; temas nuevos g17–g20 intercalados), luego A2 (pasado y futuro).
-  grammar: ['g01', 'g02', 'g03', 'g04', 'g05', 'g11', 'g06', 'g19', 'g17', 'g07', 'g08', 'g09', 'g18', 'g10', 'g20', 'g12', 'g13', 'g14', 'g15', 'g16'],
+  grammar: ['g01', 'g02', 'g03', 'g04', 'g05', 'g11', 'g06', 'g19', 'g17', 'g07', 'g08', 'g09', 'g18', 'g10', 'g20', 'g12', 'g13', 'g22', 'g21', 'g14', 'g15', 'g16', 'g24', 'g23'],
   // A1 por situación (17 temas, en el orden de la auditoría), luego A2.
   vocabulary: ['v13', 'v14', 'v01', 'v15', 'v04', 'v03', 'v02', 'v16', 'v11', 'v17', 'v18', 'v19', 'v10', 'v20', 'v21', 'v08', 'v09', 'v22', 'v23', 'v07'],
   listening: ['l01', 'l02', 'l03', 'l04', 'l05', 'l06', 'l07', 'l08'],

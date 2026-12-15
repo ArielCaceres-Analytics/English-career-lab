@@ -9,13 +9,13 @@ const profile = (topics: Profile['topics'] = {}): Profile => ({ startDate: '2026
 const att = (itemId: string, correct: boolean): Attempt => ({ ts: 1, date: '2026-12-10', skill: 'grammar', itemId, correct, source: 'practice' })
 
 describe('módulo Grammar', () => {
-  it('tiene 20 temas numerados del 1 al 20: primero A1 (can en el 6.º lugar), luego A2', () => {
-    expect(grammar.topics.map((t) => t.n)).toEqual(Array.from({ length: 20 }, (_, i) => i + 1))
+  it('tiene 24 temas numerados del 1 al 24: primero A1 (can en el 6.º lugar), luego A2', () => {
+    expect(grammar.topics.map((t) => t.n)).toEqual(Array.from({ length: 24 }, (_, i) => i + 1))
     expect(grammar.topics.map((t) => t.id)).toEqual(TOPIC_ORDER.grammar)
     expect(grammar.topics[5].id).toBe('g11')
     const levels = grammar.topics.map((t) => t.level)
     expect(levels.lastIndexOf('A1')).toBeLessThan(levels.indexOf('A2'))
-    expect(new Set(grammar.topics.map((t) => t.id)).size).toBe(20)
+    expect(new Set(grammar.topics.map((t) => t.id)).size).toBe(24)
   })
 
   it('cada tema tiene por qué importa, lista de «podrás», fichas completas, ejemplo y pista', () => {

@@ -34,6 +34,8 @@ const IRREGULAR: Record<string, string> = {
   taught: 'teach', caught: 'catch', won: 'win', put: 'put', set: 'set', cut: 'cut', shut: 'shut', let: 'let',
   children: 'child', women: 'woman', men: 'man', people: 'person', feet: 'foot', teeth: 'tooth',
   better: 'good', best: 'good', worse: 'bad', worst: 'bad',
+  rang: 'ring', rung: 'ring', flew: 'fly', flown: 'fly', rode: 'ride', ridden: 'ride', eaten: 'eat', driven: 'drive',
+  swam: 'swim', swum: 'swim', sang: 'sing', sung: 'sing', farther: 'far', farthest: 'far',
 }
 // Contracciones: la parte después del apóstrofo.
 const CONTRACTION: Record<string, string> = { m: 'am', re: 'are', ll: 'will', ve: 'have', d: 'would' }

@@ -832,6 +832,112 @@ Did she send the photos? | ¿Ella envió las fotos?
 He bought a new phone | Él compró un teléfono nuevo.
 They didn't make a mistake | No cometieron ningún error.
 Did you meet her parents? | ¿Conociste a sus padres?
+# g22
+At 9 p.m. I was watching TV. | A las 9 p. m. yo estaba viendo televisión.
+They were playing soccer in the park. | Ellos estaban jugando fútbol en el parque.
+She was sleeping when I called. | Ella estaba durmiendo cuando llamé.
+What were you doing at 7 o'clock? | ¿Qué estabas haciendo a las 7?
+It was raining, so we stayed home. | Estaba lloviendo, así que nos quedamos en casa.
+I was cooking when the phone rang. | Estaba cocinando cuando sonó el teléfono.
+We were having dinner when the lights went out. | Estábamos cenando cuando se fue la luz.
+Was he working at 10 yesterday? | ¿Él estaba trabajando ayer a las 10?
+I wasn't listening. Can you repeat that? | No estaba escuchando. ¿Puedes repetir eso?
+While I was walking home, I saw an old friend. | Mientras caminaba a casa, vi a un viejo amigo.
+The children weren't sleeping when we arrived. | Los niños no estaban durmiendo cuando llegamos.
+What was she doing? — She was reading a book. | ¿Qué estaba haciendo ella? — Estaba leyendo un libro.
+I was reading a book at 10 last night. | Anoche a las 10 estaba leyendo un libro.
+My parents were watching a movie. | Mis padres estaban viendo una película.
+She wasn't listening to the teacher. | Ella no estaba escuchando al profesor.
+Were you sleeping when I called? | ¿Estabas durmiendo cuando llamé?
+It was snowing in the mountains. | Estaba nevando en las montañas.
+We weren't waiting for the bus. We were walking. | No estábamos esperando el bus. Estábamos caminando.
+What was he doing at the party? | ¿Qué estaba haciendo él en la fiesta?
+I was taking a shower when the doorbell rang. | Me estaba duchando cuando sonó el timbre.
+While she was cooking, I set the table. | Mientras ella cocinaba, yo puse la mesa.
+They were running in the park at 6 a.m. | Ellos estaban corriendo en el parque a las 6 a. m.
+I was watching TV at 9 p.m. | Estaba viendo televisión a las 9 p. m.
+What were you doing last night? | ¿Qué estabas haciendo anoche?
+She was sleeping when I arrived. | Ella estaba durmiendo cuando llegué.
+We weren't playing video games. | No estábamos jugando videojuegos.
+It was raining all morning. | Estuvo lloviendo toda la mañana.
+Were they studying at the library? | ¿Ellos estaban estudiando en la biblioteca?
+I was cooking dinner at 7 yesterday. | Ayer a las 7 estaba cocinando la cena.
+They weren't dancing. | Ellos no estaban bailando.
+Was she working at 8? | ¿Ella estaba trabajando a las 8?
+What were you doing at 6 p.m.? | ¿Qué estabas haciendo a las 6 p. m.?
+I was walking when I saw a dog. | Estaba caminando cuando vi un perro.
+While I was studying, my brother was playing. | Mientras yo estudiaba, mi hermano jugaba.
+I was watching TV. | Estaba viendo televisión.
+They were playing outside. | Ellos estaban jugando afuera.
+She was cooking dinner at 7. | Ella estaba cocinando la cena a las 7.
+What were you doing? | ¿Qué estabas haciendo?
+I was studying when you called. | Estaba estudiando cuando llamaste.
+He wasn't listening to me. | Él no me estaba escuchando.
+We were having breakfast at 8 a.m. | Estábamos tomando desayuno a las 8 a. m.
+I was reading when you called. | Estaba leyendo cuando llamaste.
+Was it raining when you left? | ¿Estaba lloviendo cuando saliste?
+She was talking on the phone at 5. | Ella estaba hablando por teléfono a las 5.
+They weren't working yesterday at noon. | Ayer al mediodía ellos no estaban trabajando.
+What were you doing when I called? | ¿Qué estabas haciendo cuando llamé?
+We were walking to school. | Estábamos caminando al colegio.
+He was playing the guitar. | Él estaba tocando la guitarra.
+What was she doing? | ¿Qué estaba haciendo ella?
+I wasn't sleeping. | No estaba durmiendo.
+We were eating when the lights went out. | Estábamos comiendo cuando se fue la luz.
+While I was cooking dinner, my phone rang. | Mientras cocinaba la cena, sonó mi teléfono.
+# g21
+My sister is taller than me. | Mi hermana es más alta que yo.
+This bag is cheaper than that one. | Esta bolsa es más barata que esa.
+English is easier than Chinese for me. | Para mí, el inglés es más fácil que el chino.
+A car is more expensive than a bike. | Un carro es más caro que una bicicleta.
+Today is hotter than yesterday. | Hoy hace más calor que ayer.
+This is the best restaurant in town. | Este es el mejor restaurante de la ciudad.
+Mount Everest is the highest mountain in the world. | El Everest es la montaña más alta del mundo.
+That was the most interesting movie of the year. | Esa fue la película más interesante del año.
+My cold is worse today. I feel terrible. | Mi resfriado está peor hoy. Me siento fatal.
+Who is the oldest person in your family? | ¿Quién es la persona mayor de tu familia?
+My brother is as tall as my dad. | Mi hermano es tan alto como mi papá.
+Your house is farther from the school than mine. | Tu casa está más lejos del colegio que la mía.
+Cusco is colder than Lima. | Cusco es más frío que Lima.
+My new phone is better than my old phone. | Mi celular nuevo es mejor que mi celular viejo.
+The bus is slower than the train. | El bus es más lento que el tren.
+This test is more difficult than the last one. | Este examen es más difícil que el anterior.
+Sunday is the busiest day at the market. | El domingo es el día más concurrido en el mercado.
+Who is the funniest person in your class? | ¿Quién es la persona más graciosa de tu clase?
+This is the most beautiful beach in Peru. | Esta es la playa más bonita del Perú.
+Monday is the worst day of the week for me. | Para mí, el lunes es el peor día de la semana.
+My room is bigger than my sister's room. | Mi cuarto es más grande que el cuarto de mi hermana.
+Pedro is as old as Luis. They are both 20. | Pedro tiene la misma edad que Luis. Los dos tienen 20.
+My brother is taller than me. | Mi hermano es más alto que yo.
+This is the best pizza in town. | Esta es la mejor pizza de la ciudad.
+The city is more expensive than the country. | La ciudad es más cara que el campo.
+Who is the youngest in your family? | ¿Quién es el menor de tu familia?
+My bag is as heavy as your bag. | Mi bolsa es tan pesada como tu bolsa.
+Today is colder than yesterday. | Hoy hace más frío que ayer.
+Lima is bigger than Arequipa. | Lima es más grande que Arequipa.
+The red shirt is more expensive than the blue shirt. | La camisa roja es más cara que la camisa azul.
+It is the cheapest restaurant in the city. | Es el restaurante más barato de la ciudad.
+She is the best student in the class. | Ella es la mejor alumna de la clase.
+My cat is as small as your cat. | Mi gato es tan pequeño como tu gato.
+The weather is worse today than yesterday. | Hoy el clima está peor que ayer.
+She is taller than her mother. | Ella es más alta que su mamá.
+This book is more interesting than that one. | Este libro es más interesante que ese.
+He is the fastest runner in the team. | Él es el corredor más rápido del equipo.
+My car is better than yours. | Mi carro es mejor que el tuyo.
+She is older than me. | Ella es mayor que yo.
+It is the most expensive hotel in the city. | Es el hotel más caro de la ciudad.
+My dog is bigger than my cat. | Mi perro es más grande que mi gato.
+This is the best day of my life! | ¡Este es el mejor día de mi vida!
+Spanish is easier than English for me. | Para mí, el español es más fácil que el inglés.
+The new mall is more modern than the old one. | El centro comercial nuevo es más moderno que el viejo.
+July is the coldest month in Lima. | Julio es el mes más frío en Lima.
+My sister is as tall as me. | Mi hermana es tan alta como yo.
+My house is smaller than yours. | Mi casa es más pequeña que la tuya.
+She is the youngest in the class. | Ella es la menor de la clase.
+This movie is worse than the book. | Esta película es peor que el libro.
+My bike is faster than your bike. | Mi bicicleta es más rápida que tu bicicleta.
+It is the most interesting museum in Lima. | Es el museo más interesante de Lima.
+Today is worse than yesterday. It's raining a lot. | Hoy está peor que ayer. Está lloviendo mucho.
 # g14
 Tomorrow I am going to visit my grandmother. | Mañana voy a visitar a mi abuela.
 She is going to cook pasta tonight. | Ella va a cocinar pasta esta noche.
@@ -990,4 +1096,104 @@ Does he have to work | ¿Él tiene que trabajar?
 Do you have to wear a uniform? | ¿Tienes que usar uniforme?
 He doesn't have to pay | Él no tiene que pagar.
 What should I do? I can't find my keys! | ¿Qué debería hacer? ¡No encuentro mis llaves!
+# g24
+Please speak slowly. I'm learning English. | Por favor, habla despacio. Estoy aprendiendo inglés.
+She sings very well. | Ella canta muy bien.
+He drives carefully. He never has accidents. | Él maneja con cuidado. Nunca tiene accidentes.
+Don't run! Walk quietly. | ¡No corras! Camina en silencio.
+The soup is too hot. I can't eat it. | La sopa está demasiado caliente. No puedo comerla.
+I'm not tall enough to play basketball. | No soy lo bastante alto para jugar básquet.
+We don't have enough money for a taxi. | No tenemos suficiente dinero para un taxi.
+He works very hard. | Él trabaja muy duro.
+She answered the question easily. | Ella respondió la pregunta fácilmente.
+This T-shirt is too small for me. I need a bigger one. | Este polo me queda demasiado pequeño. Necesito uno más grande.
+Is the water warm enough for swimming? | ¿El agua está lo bastante tibia para nadar?
+My grandmother walks slowly. | Mi abuela camina despacio.
+Please drive carefully. | Por favor, maneja con cuidado.
+My brother plays the guitar very well. | Mi hermano toca la guitarra muy bien.
+The baby is sleeping. Please talk quietly. | El bebé está durmiendo. Por favor, habla bajito.
+She runs very fast. | Ella corre muy rápido.
+I can't carry this box. It's too heavy. | No puedo cargar esta caja. Es demasiado pesada.
+Are you old enough to vote? | ¿Tienes edad suficiente para votar?
+We have enough food for everyone. Don't buy more. | Tenemos suficiente comida para todos. No compres más.
+He finished the test easily. | Él terminó el examen fácilmente.
+The children played happily in the garden. | Los niños jugaron felices en el jardín.
+It's too late to call her. She's sleeping. | Es demasiado tarde para llamarla. Está durmiendo.
+She speaks English very well. | Ella habla inglés muy bien.
+Please close the door quietly. | Por favor, cierra la puerta sin hacer ruido.
+This coffee is too hot. | Este café está demasiado caliente.
+I'm not old enough to drive. | No tengo edad suficiente para manejar.
+We don't have enough chairs. | No tenemos suficientes sillas.
+He drives very carefully. | Él maneja con mucho cuidado.
+She drives carefully. | Ella maneja con cuidado.
+He swims well. | Él nada bien.
+The shoes are too small. | Los zapatos son demasiado pequeños.
+She runs fast. | Ella corre rápido.
+He speaks English very well. | Él habla inglés muy bien.
+Please speak slowly. | Por favor, habla despacio.
+She drives very carefully. | Ella maneja con mucho cuidado.
+The tea is hot enough. | El té está lo bastante caliente.
+I am too tired to walk. | Estoy demasiado cansado para caminar.
+He plays soccer very well. | Él juega fútbol muy bien.
+The box is too heavy. I can't lift it. | La caja es demasiado pesada. No puedo levantarla.
+Is your English good enough for the exam? | ¿Tu inglés es lo bastante bueno para el examen?
+Please read the instructions carefully. | Por favor, lee las instrucciones con cuidado.
+She opened the door slowly. | Ella abrió la puerta despacio.
+We don't have enough time. Let's take a taxi. | No tenemos suficiente tiempo. Tomemos un taxi.
+She speaks very quietly. | Ella habla muy bajito.
+This room is big enough. | Este cuarto es lo bastante grande.
+He walks slowly. | Él camina despacio.
+The bag is too expensive. | La bolsa es demasiado cara.
+We have enough eggs for the cake. | Tenemos suficientes huevos para el pastel.
+# g23
+I have been to Arequipa. | He estado en Arequipa.
+She has tried sushi. | Ella ha probado el sushi.
+Have you ever seen snow? | ¿Alguna vez has visto nieve?
+I have never ridden a horse. | Nunca he montado a caballo.
+Have you ever been to Brazil? — Yes, I have. | ¿Alguna vez has estado en Brasil? — Sí.
+He has never flown on a plane. | Él nunca ha volado en avión.
+We have visited Machu Picchu. | Hemos visitado Machu Picchu.
+I went to Cusco in 2022. | Fui a Cusco en 2022.
+Has she ever met a famous person? | ¿Ella alguna vez ha conocido a una persona famosa?
+I've never tried octopus. | Nunca he probado el pulpo.
+Have they ever played in a band? | ¿Alguna vez han tocado en una banda?
+My parents have never been to Europe. | Mis padres nunca han estado en Europa.
+I've seen this movie three times. Use the short form. | He visto esta película tres veces. (Usa la forma corta.)
+She's been to Mexico twice. Use the short form. | Ella ha estado en México dos veces. (Usa la forma corta.)
+Have you ever eaten ceviche? | ¿Alguna vez has comido ceviche?
+I have never driven a car. | Nunca he manejado un carro.
+Has your brother ever lived in another country? | ¿Tu hermano alguna vez ha vivido en otro país?
+We haven't seen the new museum. | No hemos visto el museo nuevo.
+Have you ever lost your phone? | ¿Alguna vez has perdido tu celular?
+He has never ridden a bike. | Él nunca ha montado bicicleta.
+I went to the beach yesterday. | Ayer fui a la playa.
+Have you ever done yoga? | ¿Alguna vez has hecho yoga?
+I have been to Cusco. | He estado en Cusco.
+Have you ever tried ceviche? | ¿Alguna vez has probado el ceviche?
+She has never seen the sea. | Ella nunca ha visto el mar.
+We have visited many museums. | Hemos visitado muchos museos.
+Has he ever met a famous singer? | ¿Él alguna vez ha conocido a un cantante famoso?
+I have never eaten sushi. | Nunca he comido sushi.
+Have you ever been to Chile? | ¿Alguna vez has estado en Chile?
+I have never seen snow. | Nunca he visto nieve.
+She has visited Lima. | Ella ha visitado Lima.
+Yes, I have. | Sí (lo he hecho).
+No, she hasn't. | No (ella no lo ha hecho).
+I went to Iquitos in 2021. | Fui a Iquitos en 2021.
+She has seen that movie. | Ella ha visto esa película.
+Have you ever eaten sushi? | ¿Alguna vez has comido sushi?
+I have never been there. | Nunca he estado allí.
+I visited Lima last year. | Visité Lima el año pasado.
+Have you ever played golf? | ¿Alguna vez has jugado golf?
+She has never been to Europe. | Ella nunca ha estado en Europa.
+I went to the cinema last night. | Anoche fui al cine.
+I've seen a whale. Use the short form. | He visto una ballena. (Usa la forma corta.)
+Has he ever flown in a helicopter? | ¿Él alguna vez ha volado en helicóptero?
+We haven't tried Japanese food. | No hemos probado la comida japonesa.
+She has been to Brazil. | Ella ha estado en Brasil.
+Have you ever been to a concert? | ¿Alguna vez has ido a un concierto?
+I saw him yesterday. | Lo vi ayer.
+Have you ever eaten octopus? | ¿Alguna vez has comido pulpo?
+No, I haven't. | No (no lo he hecho).
+My grandparents have never flown. | Mis abuelos nunca han volado.
 `

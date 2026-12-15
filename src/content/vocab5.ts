@@ -249,4 +249,25 @@ garage | n. | garaje; taller | My dad fixes cars in his garage.
 postcard | n. | postal | I sent a postcard to my grandmother.
 sandcastle | n. | castillo de arena | The kids made a big sandcastle.
 delicious | adj. | delicioso | This soup is delicious.
+snow | n./v. | nieve; nevar | It was snowing in the mountains.
+doorbell | n. | timbre | The doorbell rang twice.
+terrible | adj. | terrible; fatal | I feel terrible today.
+heavy | adj. | pesado | This box is too heavy.
+mall | n. | centro comercial | We went to the mall on Saturday.
+accident | n. | accidente | He had an accident with his bike.
+vote | v./n. | votar; voto | You can vote at 18 in Peru.
+lift | v. | levantar | I can't lift this box.
+instructions | n. | instrucciones | Read the instructions first.
+sushi | n. | sushi | Have you ever eaten sushi?
+ever | adv. | alguna vez | Have you ever been to Brazil?
+ride | v. | montar; ir en (bici, caballo) | I ride my bike to school.
+horse | n. | caballo | I have never ridden a horse.
+band | n. | banda (de música) | My brother plays in a band.
+ceviche | n. | ceviche | Ceviche is a famous Peruvian dish.
+yoga | n. | yoga | My mom does yoga every morning.
+golf | n. | golf | Have you ever played golf?
+whale | n. | ballena | We saw a whale from the boat.
+helicopter | n. | helicóptero | The helicopter is flying over the city.
+concert | n. | concierto | We went to a rock concert.
+octopus | n. | pulpo | I've never tried octopus.
 `
