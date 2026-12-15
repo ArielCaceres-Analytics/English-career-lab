@@ -260,6 +260,72 @@ export const speakingSrc = `
 = How much is it?
 > It's 70 soles.
 = OK, one ticket, please. Can I pay by card?
+
+## s28 | Make a complaint | Haz un reclamo | B1
+@ Compraste unos audífonos por internet y llegaron malogrados. Llamas a atención al cliente.
+> Customer service, how can I help you?
+= Hi. I'm calling because I ordered some headphones, and they arrived broken.
+> I'm sorry about that. When did you buy them?
+= I bought them last Monday, and they arrived yesterday.
+> Would you like a new pair or a refund?
+= I'd prefer a refund, please. I don't want to wait again.
+> No problem. Is there anything else?
+= Yes. Could you send me an email to confirm the refund?
+
+## s29 | Give your opinion | Da tu opinión | B1
+@ En una conversación te preguntan tu opinión sobre la vida en la ciudad y el medio ambiente.
+> Do you think it's better to live in a big city or in a small town?
+= In my opinion, small towns are better because they are quieter and cleaner.
+> But there are more jobs in big cities, right?
+= That's true. However, the traffic and the pollution are terrible.
+> What could the government do about pollution?
+= I think they should build more bike lanes and improve public transport.
+> Do you recycle at home?
+= Yes, I do. We recycle plastic and paper, and we try not to waste water.
+
+## s30 | Ask for advice | Pide y da consejos | B1
+@ Un amigo tiene un problema y te pide consejo. Usa el condicional 2 y should.
+> I want to learn English faster, but I don't have much time. What should I do?
+= If I were you, I would study for twenty minutes every day.
+> Only twenty minutes?
+= Yes. It's better to study a little every day than a lot once a week.
+> What else would you do?
+= I would watch series in English with subtitles. That really helps.
+> Thanks! And what if I get bored?
+= If you get bored, you should change the activity. Try music or podcasts.
+
+## s31 | Talk about your life | Habla de tu vida | B1
+@ En una entrevista de ubicación te piden hablar de tu vida. Usa used to, present perfect y pasado.
+> Can you tell me a little about yourself?
+= Sure. I was born in Puno, but I've lived in Lima for fifteen years.
+> What did you use to do when you were a child?
+= I used to play soccer in the street with my friends every afternoon.
+> Have you ever lived in another country?
+= No, I haven't. But I'd love to live abroad for a year.
+> What has been your biggest achievement so far?
+= I think my biggest achievement was finishing university while I was working.
+
+## s32 | Tell a friend what someone said | Cuenta lo que dijo alguien | B1
+@ Fuiste al médico y tu familia te pregunta qué te dijo. Usa el estilo indirecto.
+> So, what did the doctor say?
+= She said it was just a bad cold.
+> Did she give you any medicine?
+= Yes. She told me to take these pills three times a day.
+> Can you go to work tomorrow?
+= She said I should rest for two days.
+> Did she ask about your allergies?
+= Yes, she asked me if I was allergic to anything.
+
+## s33 | Describe a change | Describe un cambio | B1
+@ Te preguntan cómo ha cambiado tu barrio. Usa used to, pasiva y comparativos.
+> How has your neighborhood changed in the last ten years?
+= It has changed a lot. There used to be a big park, but now there's a mall.
+> Is that good or bad?
+= Both. The mall is useful, but the neighborhood is noisier than before.
+> What else is different?
+= A lot of new buildings were built, and the rent has risen sharply.
+> Would you move to another neighborhood?
+= If I could afford it, I would move somewhere quieter.
 `
 // Preguntas de entrevista: pregunta | español | modelo A2 | modelo B1 | consejo
 export const interviewSrc = `

@@ -320,4 +320,49 @@ Remember: small changes are easier than big ones. Start with one tip this week!
 ? Do you have to go to the gym? | Yes, every day. ~ *No, walking 30 minutes is enough. ~ Only on weekends.
 ? How many glasses of water should you drink? | Two or three ~ *Six to eight ~ Twelve
 ? What is the main advice at the end? | Change everything now. ~ *Start with one small change. ~ Go to the doctor.
+## r31 | Should cities close streets to cars? | ¿Las ciudades deberían cerrar calles a los carros? | B1
+Every Sunday, more and more cities around the world close some of their main streets to cars. People can walk, ride their bikes or skate safely. In Bogotá, this has happened every week since the 1970s, and today more than a million people take part. But is it a good idea for every city?
+Supporters say that car-free streets reduce pollution and noise, and they give families a free place to exercise. Children love it. They also argue that local businesses benefit, because people walking are more likely to stop and buy something.
+However, not everyone agrees. The idea has critics too. Some drivers complain that they have to take longer routes, and some shop owners worry that their customers won't be able to park.
+In my opinion, the advantages are much bigger than the disadvantages. If a city closes a street for just a few hours a week, the effect on traffic is small, but the effect on people's health and happiness can be huge.
+? How long has Bogotá closed streets on Sundays? | Since 2010 ~ *Since the 1970s ~ For two years
+? According to supporters, why do local businesses benefit? | Rents are cheaper. ~ *People walking are more likely to stop and buy. ~ There are more cars.
+? What do some drivers complain about? | The noise ~ *Having to take longer routes ~ The price of gas
+? What do some shop owners worry about? | Pollution ~ *Their customers won't be able to park. ~ Bikes are dangerous.
+? What is the writer's opinion? | The disadvantages are bigger. ~ *The advantages are much bigger. ~ The writer doesn't give an opinion.
+
+## r32 | A complaint email | Un correo de reclamo | B1
+Dear Customer Service,
+I am writing to complain about an order I made on your website on March 3. I ordered a blue jacket in size M, but I received a black jacket in size S. In addition, the package arrived four days late.
+I called your customer service line twice. The first time, I waited for forty minutes and nobody answered. The second time, the agent told me that someone would call me back the next day, but nobody did.
+I would like to exchange the jacket for the correct one. If that is not possible, I would like a full refund, including the shipping cost.
+I have been a customer for three years, and this is the first time I have had a problem. I hope you can solve it quickly. Thank you for your help.
+Yours faithfully,
+Lucia Torres
+? What did Lucia order? | A black jacket in size S ~ *A blue jacket in size M ~ A blue jacket in size S
+? How late did the package arrive? | One day ~ *Four days ~ Two weeks
+? What happened the second time she called? | Nobody answered. ~ *The agent promised a call back, but nobody called. ~ She got a refund.
+? What does she want if an exchange is not possible? | A discount ~ *A full refund, including shipping ~ A new jacket for free
+? How long has she been a customer? | One month ~ *Three years ~ Ten years
+
+## r33 | The lost wallet | La billetera perdida | B1
+Last summer, Daniel was traveling around Peru with his backpack. One afternoon in Cusco, he was sitting in a café when he realized that his wallet wasn't in his pocket. He had used it at the market an hour before, so he ran back there immediately. He was very worried.
+When he arrived, most of the stalls had already closed. He asked an old woman who was selling fruit if she had seen a brown wallet. She smiled and said that a young boy had found it and taken it to the police station.
+Daniel went to the station, where a police officer gave him his wallet. He couldn't believe it. Nothing was missing: his money, his cards and even a photo of his family were still there. The officer told him that the boy didn't want a reward.
+Daniel says it was the moment he fell in love with Peru. Although he lost his wallet, he found something more valuable: trust in people.
+? Where was Daniel when he realized his wallet was missing? | At the market ~ *In a café ~ At the police station
+? Who did he ask about the wallet? | A police officer ~ *An old woman selling fruit ~ A young boy
+? Where did the boy take the wallet? | To the café ~ *To the police station ~ To his house
+? Was anything missing from the wallet? | Yes, the money. ~ *No, nothing was missing. ~ Yes, the photo.
+? What did Daniel find, according to the end of the story? | A new job ~ *Trust in people ~ A new wallet
+
+## r34 | Prices are rising | Los precios están subiendo | B1
+According to a new survey, the majority of families in the city are spending more on food than they did two years ago. The price of some basic products has risen sharply: rice has increased by 15 percent, and cooking oil has almost doubled. Many families are worried.
+At the same time, salaries have only increased slightly. As a result, many people say they can't afford the same things as before. About 40 percent of the people in the survey said they had stopped eating out, and a smaller number said they had borrowed money from friends or family. Life is getting more expensive. Nobody knows when it will stop.
+Experts are not surprised. They say there are several reasons for the rise, including bad weather, which damaged crops, and higher transport costs. They believe prices might fall a little next year, but they don't expect them to return to the old levels.
+? What does the survey say most families are doing? | Saving more ~ *Spending more on food ~ Eating out more
+? What happened to the price of cooking oil? | It fell. ~ *It almost doubled. ~ It increased by 15 percent.
+? How much have salaries increased? | Sharply ~ *Slightly ~ They have tripled.
+? What did about 40 percent of people stop doing? | Buying rice ~ *Eating out ~ Using transport
+? What do experts expect next year? | Prices will triple. ~ *Prices might fall a little. ~ Prices will return to old levels.
 `

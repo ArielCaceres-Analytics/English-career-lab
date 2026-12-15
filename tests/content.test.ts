@@ -37,24 +37,24 @@ describe('contenido de la fase 1', () => {
     }
   })
 
-  it('tiene 73 diálogos con 3 preguntas', () => {
-    expect(dialogues).toHaveLength(73)
+  it('tiene 81 diálogos con 3 preguntas', () => {
+    expect(dialogues).toHaveLength(81)
     for (const d of dialogues) {
       expect(d.lines.length, d.id).toBeGreaterThanOrEqual(8)
       expect(d.questions, d.id).toHaveLength(3)
       expect(d.lines.every((l) => l.speaker && l.text), d.id).toBe(true)
     }
-    expect(new Set(dialogues.map((d) => d.id)).size).toBe(73)
+    expect(new Set(dialogues.map((d) => d.id)).size).toBe(81)
   })
 
-  it('tiene 30 lecturas con 5 preguntas', () => {
-    expect(readings).toHaveLength(30)
+  it('tiene 34 lecturas con 5 preguntas', () => {
+    expect(readings).toHaveLength(34)
     for (const r of readings) expect(r.questions, r.id).toHaveLength(5)
   })
 
-  it('tiene 90 frases de Data Analyst, 27 role-plays y 20 preguntas de entrevista', () => {
+  it('tiene 90 frases de Data Analyst, 33 role-plays y 20 preguntas de entrevista', () => {
     expect(daPhrases.length).toBeGreaterThanOrEqual(89)
-    expect(speakingTasks).toHaveLength(27)
+    expect(speakingTasks).toHaveLength(33)
     for (const s of speakingTasks) {
       expect(s.turns.length, s.id).toBeGreaterThanOrEqual(3)
       expect(s.turns.every((t) => t.model), s.id).toBe(true)

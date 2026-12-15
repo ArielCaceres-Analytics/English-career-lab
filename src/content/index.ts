@@ -16,6 +16,7 @@ import { dialogues1 } from './dialogues1'
 import { dialogues2 } from './dialogues2'
 import { dialogues3 } from './dialogues3'
 import { dialogues4 } from './dialogues4'
+import { dialogues5 } from './dialogues5'
 import { readingsSrc } from './readings'
 import { interviewSrc, speakingSrc } from './speaking'
 import { diagGrammar, diagListening, diagReading, diagReadingTexts, diagSpeaking, diagVocab } from './diagnostic'
@@ -50,7 +51,7 @@ export const vocabOrder: VocabWord[] = (() => {
 export const wordById = Object.fromEntries(vocabOrder.map((w) => [w.id, w]))
 
 export const daPhrases: DaPhrase[] = parseLines<DaPhrase>(daPhrasesSrc, ['phrase', 'es', 'context'], 'dp')
-export const dialogues = parseDialogues([dialogues1, dialogues2, dialogues3, dialogues4].join('\n'))
+export const dialogues = parseDialogues([dialogues1, dialogues2, dialogues3, dialogues4, dialogues5].join('\n'))
 export const readings = parseReadings(readingsSrc)
 export const speakingTasks = parseSpeaking(speakingSrc)
 export const interviewQuestions: InterviewQuestion[] = parseLines<InterviewQuestion>(interviewSrc, ['question', 'es', 'modelA2', 'modelB1', 'tip'], 'iq')

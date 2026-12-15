@@ -1098,4 +1098,157 @@ Start with one small change. | Empieza con un cambio pequeño.
 The sun is very strong. | El sol es muy fuerte.
 They are healthier and usually cheaper. | Son más sanas y normalmente más baratas.
 Yes, it's in the price of the room. | Sí, está en el precio del cuarto.
+# l11 l12 sp09 sp10 rw10 rw11 (B1)
+A lot of new buildings were built, and the rent has risen sharply. | Se construyeron muchos edificios nuevos, y el alquiler ha subido muchísimo.
+After that, a kind woman helped me, and she changed my ticket for the next flight. | Después, una señora amable me ayudó y cambió mi pasaje para el siguiente vuelo.
+Although it was a bad day, I learned to always leave early. | Aunque fue un mal día, aprendí a salir siempre temprano.
+And do you miss Puno? | ¿Y extrañas Puno?
+And then what? | ¿Y después qué?
+Ariel, why is there plastic in the normal trash? | Ariel, ¿por qué hay plástico en la basura normal?
+At first, yes. I had never lived in such a big city. | Al principio, sí. Nunca había vivido en una ciudad tan grande.
+At the same time, salaries have only increased slightly. | Al mismo tiempo, los sueldos solo han subido un poco.
+Both. The mall is useful, but the neighborhood is noisier than before. | Las dos cosas. El centro comercial es útil, pero el barrio es más ruidoso que antes.
+Customer service, this is Mark. How can I help you? | Atención al cliente, habla Mark. ¿En qué le puedo ayudar?
+Daniel says it was the moment he fell in love with Peru. | Daniel dice que fue el momento en que se enamoró del Perú.
+Dear Customer Service, | Estimado servicio de atención al cliente:
+Dear Customer Service, I am writing to complain about a phone I bought from your online store on May 10. | Estimado servicio de atención al cliente: les escribo para reclamar por un celular que compré en su tienda en línea el 10 de mayo.
+Exactly. Small changes make a big difference. | Exacto. Los cambios pequeños hacen una gran diferencia.
+Finally, I arrived in Cusco at night. | Al final, llegué a Cusco de noche.
+Good idea. Little things like that help the planet. | Buena idea. Las cosas pequeñas como esa ayudan al planeta.
+Great. Thank you for your help. | Genial. Gracias por su ayuda.
+Have you thought about making a budget? | ¿Has pensado en hacer un presupuesto?
+He asked me if we could cover it with plastic for now. | Me preguntó si podíamos cubrirla con plástico por ahora.
+He can't afford it. | No le alcanza el dinero.
+He said he would send someone to fix it on Friday. | Dijo que mandaría a alguien a arreglarla el viernes.
+He said no. | Dijo que no.
+He'd have to leave his family and friends. | Tendría que dejar a su familia y a sus amigos.
+Hi. I'm calling because I ordered some headphones, and they arrived broken. | Hola. Llamo porque pedí unos audífonos y llegaron malogrados.
+His dad found a better job. | Su papá encontró un trabajo mejor.
+However, if I had children, I would prefer to live in a small town. | Sin embargo, si tuviera hijos, preferiría vivir en un pueblo pequeño.
+However, not everyone agrees. | Sin embargo, no todos están de acuerdo.
+I also sent two emails, and I have not received a reply yet. | También envié dos correos y todavía no he recibido respuesta.
+I bought them last Monday, and they arrived yesterday. | Los compré el lunes pasado y llegaron ayer.
+I called your customer service line twice. | Llamé dos veces a su línea de atención al cliente.
+I called your customer service line, but nobody answered. | Llamé a su línea de atención al cliente, pero nadie contestó.
+I know. I told him it was urgent. | Lo sé. Le dije que era urgente.
+I think my biggest achievement was finishing university while I was working. | Creo que mi mayor logro fue terminar la universidad mientras trabajaba.
+I think that's a great idea. There's too much traffic and pollution. | Creo que es una gran idea. Hay demasiado tráfico y contaminación.
+I think they should build more bike lanes and improve public transport. | Creo que deberían construir más ciclovías y mejorar el transporte público.
+I told her not to worry because we would help. | Le dije que no se preocupara porque la ayudaríamos.
+I used to play soccer in the street with my friends every afternoon. | Jugaba fútbol en la calle con mis amigos todas las tardes.
+I would watch series in English with subtitles. That really helps. | Vería series en inglés con subtítulos. Eso ayuda mucho.
+I'd prefer a refund, please. I don't want to wait again. | Preferiría un reembolso, por favor. No quiero esperar otra vez.
+I'd prefer a refund, please. I've already bought another one. | Preferiría un reembolso, por favor. Ya compré otra.
+I'm not so sure. A lot of small shops might lose customers. | No estoy tan segura. Muchas tiendas pequeñas podrían perder clientes.
+I'm sorry to hear that. What's the problem exactly? | Lamento escuchar eso. ¿Cuál es el problema exactamente?
+If I could afford it, I would move somewhere quieter. | Si me alcanzara el dinero, me mudaría a un lugar más tranquilo.
+If I were you, I would study for twenty minutes every day. | Yo que tú, estudiaría veinte minutos todos los días.
+If I were you, I'd think about the long term. | Yo que tú, pensaría a largo plazo.
+If that is not possible, I would like a full refund. | Si eso no es posible, quisiera un reembolso completo.
+If you get bored, you should change the activity. Try music or podcasts. | Si te aburres, deberías cambiar de actividad. Prueba con música o pódcasts.
+In addition, the package arrived four days late. | Además, el paquete llegó con cuatro días de retraso.
+In my opinion, small towns are better because they are quieter and cleaner. | En mi opinión, los pueblos pequeños son mejores porque son más tranquilos y limpios.
+In my opinion, the advantages are much bigger than the disadvantages. | En mi opinión, las ventajas son mucho mayores que las desventajas.
+In the blue bin. Paper goes in the green one. | En el tacho azul. El papel va en el verde.
+Is that a lot? | ¿Eso es mucho?
+It almost doubled. | Casi se duplicó.
+It arrived damaged and doesn't turn on. | Llegó dañada y no prende.
+It has changed a lot. There used to be a big park, but now there's a mall. | Ha cambiado mucho. Antes había un parque grande, pero ahora hay un centro comercial.
+It was quiet. We used to play in the street every afternoon. | Era tranquilo. Jugábamos en la calle todas las tardes.
+Last summer, Daniel was traveling around Peru with his backpack. | El verano pasado, Daniel viajaba por el Perú con su mochila.
+Life is also more expensive, so it is difficult to save money. | La vida también es más cara, así que es difícil ahorrar.
+Maybe, but more people will walk past the shops. | Quizás, pero más gente pasará caminando frente a las tiendas.
+More and more. The neighbors started a program last year. | Cada vez más. Los vecinos empezaron un programa el año pasado.
+No way! Where was it? | ¡No puede ser! ¿Dónde estaba?
+No, I haven't. But I'd love to live abroad for a year. | No. Pero me encantaría vivir un año en el extranjero.
+No, nothing was missing. | No, no faltaba nada.
+Not really. I just spend money on whatever I want. | La verdad, no. Solo gasto en lo que quiero.
+People can walk, ride their bikes or skate safely. | La gente puede caminar, montar bicicleta o patinar con seguridad.
+People know their neighbors, and life is less stressful. | La gente conoce a sus vecinos y la vida es menos estresante.
+People walking are more likely to stop and buy. | La gente que camina tiene más probabilidad de detenerse a comprar.
+Prices might fall a little. | Los precios podrían bajar un poco.
+Really? What was it like growing up there? | ¿En serio? ¿Cómo fue crecer allí?
+She said I should rest for two days. | Dijo que debería descansar dos días.
+She said it was just a bad cold. | Dijo que era solo un resfriado fuerte.
+She said she would move in March. | Dijo que se mudaría en marzo.
+She told me she was very excited, but she was also a little nervous. | Me dijo que estaba muy emocionada, pero también un poco nerviosa.
+Small shops might lose customers. | Las tiendas pequeñas podrían perder clientes.
+Sorry, I forgot. Where does it go? | Perdón, me olvidé. ¿Dónde va?
+Sure. I was born in Puno, but I've lived in Lima for fifteen years. | Claro. Nací en Puno, pero vivo en Lima desde hace quince años.
+Thank you for your help. | Gracias por su ayuda.
+That was lucky. Most people wouldn't give it back. | Qué suerte. La mayoría de la gente no la devolvería.
+That's a good point. Although some drivers are going to complain. | Buen punto. Aunque algunos conductores se van a quejar.
+That's great news! What's the problem? | ¡Qué buena noticia! ¿Cuál es el problema?
+That's true. And Arequipa is quieter than Lima. | Es cierto. Y Arequipa es más tranquila que Lima.
+That's true. However, the traffic and the pollution are terrible. | Es cierto. Sin embargo, el tráfico y la contaminación son terribles.
+The advantages are much bigger. | Las ventajas son mucho mayores.
+The agent promised a call back, but nobody called. | El agente prometió devolver la llamada, pero nadie llamó.
+The box was broken, and the machine doesn't turn on. | La caja estaba rota y la máquina no prende.
+The first time, I waited for forty minutes and nobody answered. | La primera vez, esperé cuarenta minutos y nadie contestó.
+The officer told him that the boy didn't want a reward. | El policía le dijo que el chico no quería recompensa.
+The traffic is terrible, and the air pollution is bad for your health. | El tráfico es terrible y la contaminación del aire es mala para la salud.
+Their customers won't be able to park. | Sus clientes no podrán estacionar.
+There are still honest people in the world. | Todavía hay gente honesta en el mundo.
+They always complain! I'm definitely going to ride my bike there. | ¡Siempre se quejan! Yo definitivamente voy a ir en bicicleta.
+Was it hard for you? | ¿Fue difícil para ti?
+Well, I guess we have to. Did he say who would pay? | Bueno, supongo que tenemos que hacerlo. ¿Dijo quién pagaría?
+Well, if you take the job, you'll get more experience. | Bueno, si aceptas el trabajo, ganarás más experiencia.
+Were you scared when he spoke to you? | ¿Te asustaste cuando te habló?
+What do you think? | ¿Qué piensas?
+When I finally arrived at the airport, the check in had already closed. | Cuando por fin llegué al aeropuerto, el registro ya había cerrado.
+When he arrived, most of the stalls had already closed. | Cuando llegó, la mayoría de los puestos ya habían cerrado.
+When the phone arrived, the screen was broken. | Cuando llegó el celular, la pantalla estaba rota.
+While we were driving, it started to rain. | Mientras íbamos en el carro, empezó a llover.
+Yes, I called him this morning. | Sí, lo llamé esta mañana.
+Yes, I do. We recycle plastic and paper, and we try not to waste water. | Sí. Reciclamos plástico y papel, y tratamos de no desperdiciar agua.
+Yes, she asked me if I was allergic to anything. | Sí, me preguntó si era alérgico a algo.
+Yes. Could you send me an email to confirm the refund? | Sí. ¿Me podría enviar un correo para confirmar el reembolso?
+Yes. It's better to study a little every day than a lot once a week. | Sí. Es mejor estudiar un poco cada día que mucho una vez por semana.
+Yes. She told me to take these pills three times a day. | Sí. Me dijo que tomara estas pastillas tres veces al día.
+You can also find more universities, hospitals and entertainment. | También puedes encontrar más universidades, hospitales y entretenimiento.
+You won't believe what happened to me yesterday. | No vas a creer lo que me pasó ayer.
+You're right. I think I'll accept it. | Tienes razón. Creo que lo voy a aceptar.
+But is it a good idea for every city? | ¿Pero es una buena idea para todas las ciudades?
+Children love it. | A los niños les encanta.
+Experts are not surprised. | Los expertos no están sorprendidos.
+He couldn't believe it. | No lo podía creer.
+He was very worried. | Estaba muy preocupado.
+I talked to Lucia yesterday, and she told me some big news. | Ayer hablé con Lucía y me contó una gran noticia.
+Life is getting more expensive. | La vida está cada vez más cara.
+Many families are worried. | Muchas familias están preocupadas.
+Nobody knows when it will stop. | Nadie sabe cuándo va a parar.
+Please contact me soon. | Por favor, comuníquense conmigo pronto.
+She also asked me what she should do with her furniture. | También me preguntó qué debería hacer con sus muebles.
+The idea has critics too. | La idea también tiene críticos.
+How late did the package arrive? => Four days | ¿Con cuánto retraso llegó el paquete? → Cuatro días.
+How long has Bogotá closed streets on Sundays? => Since the 1970s | ¿Desde cuándo Bogotá cierra calles los domingos? → Desde los años setenta.
+How long has she been a customer? => Three years | ¿Desde hace cuánto es clienta? → Tres años.
+How much have salaries increased? => Slightly | ¿Cuánto han subido los sueldos? → Un poco.
+What did Daniel find, according to the end of the story? => Trust in people | ¿Qué encontró Daniel, según el final de la historia? → Confianza en la gente.
+What did Lucia order? => A blue jacket in size M | ¿Qué pidió Lucía? → Una casaca azul talla M.
+What did Lucia use to buy every day? => Coffee | ¿Qué compraba Lucía todos los días? → Café.
+What did about 40 percent of people stop doing? => Eating out | ¿Qué dejó de hacer cerca del 40 por ciento de la gente? → Comer fuera.
+What do some drivers complain about? => Having to take longer routes | ¿De qué se quejan algunos conductores? → De tener que tomar rutas más largas.
+What does Ben decide at the end? => To accept the job | ¿Qué decide Ben al final? → Aceptar el trabajo.
+What does Lucia suggest first? => Writing down everything he spends | ¿Qué sugiere Lucía primero? → Anotar todo lo que gasta.
+What does Lucia want? => A refund | ¿Qué quiere Lucía? → Un reembolso.
+What does he miss? => The lake and his grandparents | ¿Qué extraña? → El lago y a sus abuelos.
+What does she want if an exchange is not possible? => A full refund, including shipping | ¿Qué quiere si no es posible el cambio? → Un reembolso completo, incluido el envío.
+What does the survey say most families are doing? => Spending more on food | ¿Qué dice la encuesta que hace la mayoría de familias? → Gastar más en comida.
+What is Ariel going to do? => Ride his bike there | ¿Qué va a hacer Ariel? → Ir en bicicleta allí.
+What is the city going to do? => Close the main avenue to cars on Sundays | ¿Qué va a hacer la ciudad? → Cerrar la avenida principal a los carros los domingos.
+What will Ariel do? => Take his own bag when he goes shopping | ¿Qué hará Ariel? → Llevar su propia bolsa cuando vaya de compras.
+When will she get the money? => In five to seven days | ¿Cuándo recibirá el dinero? → En cinco a siete días.
+When will someone fix the window? => On Friday | ¿Cuándo arreglarán la ventana? → El viernes.
+Where did Ariel grow up? => In Puno | ¿Dónde creció Ariel? → En Puno.
+Where did the boy take the wallet? => To the police station | ¿A dónde llevó el chico la billetera? → A la comisaría.
+Where does plastic go? => In the blue bin | ¿Dónde va el plástico? → En el tacho azul.
+Where had the man found the wallet? => On the floor of the bakery | ¿Dónde había encontrado el hombre la billetera? → En el piso de la panadería.
+Where is the job offer? => In Arequipa | ¿Dónde es la oferta de trabajo? → En Arequipa.
+Where was Daniel when he realized his wallet was missing? => In a café | ¿Dónde estaba Daniel cuando se dio cuenta de que no tenía su billetera? → En una cafetería.
+Where was Kate when the man spoke to her? => At the bus stop | ¿Dónde estaba Kate cuando el hombre le habló? → En el paradero.
+Who did Ariel call? => The landlord | ¿A quién llamó Ariel? → Al dueño del departamento.
+Who did he ask about the wallet? => An old woman selling fruit | ¿A quién le preguntó por la billetera? → A una señora mayor que vendía fruta.
+Who is going to pay? => The landlord | ¿Quién va a pagar? → El dueño.
+Who started the recycling program? => The neighbors | ¿Quién empezó el programa de reciclaje? → Los vecinos.
 `
