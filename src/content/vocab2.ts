@@ -171,7 +171,7 @@ worse | adj. | peor | The results are worse.
 special | adj. | especial | Today is a special day.
 public holiday | n. | feriado | Monday is a public holiday.
 favorite | adj. | favorito | My favorite tool is SQL.
-probably | adv. | probablemente | It is probably a bug.
+probably | adv. | probablemente | It will probably rain tomorrow.
 maybe | adv. | quizás | Maybe tomorrow.
 usually | adv. | normalmente | I usually start at nine.
 sometimes | adv. | a veces | Sometimes I work late.
@@ -241,7 +241,7 @@ type | v./n. | escribir (teclear); tipo | Type your name.
 key | n./adj. | llave, tecla; clave | I can't find my key.
 total | n./adj. | total | The total is 500.
 average | n./adj. | promedio | The average is 20.
-rate | n. | tasa | The growth rate is 5%.
+rate | n. | tasa | The unemployment rate is 7 percent.
 amount | n. | cantidad (incontable) | A large amount of money.
 size | n. | tamaño | What size are these shoes?
 part-time | adj. | medio tiempo | It is a part-time job.

@@ -14,8 +14,8 @@ pass | v. | pasar, aprobar | Did you pass your driving test?
 sit | v. | sentarse | Please sit down.
 stand | v. | estar de pie, soportar | I can't stand the noise.
 lie | v. | mentir; estar acostado | Don't lie to me.
-fall | v. | caer, bajar | Prices fell in May.
-rise | v./n. | subir; subida | Costs rose by 3%.
+fall | v. | caer, bajar | The temperature fell to 5 degrees.
+rise | v./n. | subir; subida | Prices rose by 3 percent last year.
 drop | v./n. | caer; caída | There was a drop in sales.
 reach out | v. | contactar | Feel free to reach out.
 cut | v. | cortar, recortar | They cut the budget.
@@ -61,7 +61,7 @@ count | v. | contar | Count the customers.
 cover | v. | cubrir | The report covers Q1 and Q2.
 deal | n./v. | trato; lidiar | It's a deal. I deal with clients.
 deliver | v. | entregar | We deliver on time.
-depend | v. | depender | It depends on the data.
+depend | v. | depender | It depends on the weather.
 design | v./n. | diseñar; diseño | I designed the dashboard.
 discuss | v. | conversar sobre | Let's discuss it at dinner.
 enjoy | v. | disfrutar | I enjoy working with data.
@@ -79,13 +79,13 @@ miss out | v. | perderse algo | Don't miss out.
 note down | v. | anotar | Note down the numbers.
 obtain | v. | obtener | We obtained the data from the API.
 perform | v. | desempeñar, ejecutar | The model performs well.
-prefer | v. | preferir | I prefer remote work.
-protect | v. | proteger | Protect your password.
+prefer | v. | preferir | I prefer tea to coffee.
+protect | v. | proteger | Sunscreen protects your skin.
 prove | v. | demostrar | The data proves it.
 publish | v. | publicar | We publish the report monthly.
 recommend | v. | recomendar | I recommend the fish. It is very good.
 refer | v. | referirse | I refer to the last report.
-replace | v. | reemplazar | Replace the null values.
+replace | v. | reemplazar | They replaced my broken phone.
 respond | v. | responder | Please respond by Friday.
 review | v./n. | revisar; revisión | Review the numbers.
 save time | v. | ahorrar tiempo | Automation saves time.
@@ -156,7 +156,7 @@ education | n. | educación | Education is important.
 effect | n. | efecto | The effect was positive.
 effort | n. | esfuerzo | It takes effort.
 energy | n. | energía | I have a lot of energy.
-event | n. | evento | It is an online event.
+event | n. | evento | The concert was a big event.
 eye | n. | ojo | She has big brown eyes.
 field | n. | campo | Fill in this field.
 figure | n. | cifra, figura | The figures look good.

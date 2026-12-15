@@ -1,12 +1,12 @@
 export const vocab4 = `
 benefit | n. | beneficio | Health benefits.
-budget | n. | presupuesto | We are over budget.
+budget | n. | presupuesto | We have a small budget for the trip.
 challenge | n. | desafío, reto | It was a big challenge.
 character | n. | carácter, personaje | A strong character.
 conversation | n. | conversación | A short conversation.
-decision | n. | decisión | A data-driven decision.
+decision | n. | decisión | It was a difficult decision.
 demand | n. | demanda | High demand.
-environment | n. | entorno, ambiente | Work environment.
+environment | n. | entorno, ambiente | We need to protect the environment.
 exam | n. | examen | I passed the exam.
 feature | n. | característica, función | A new feature.
 feeling | n. | sentimiento, sensación | I have a good feeling.
@@ -37,10 +37,10 @@ solution | n. | solución | We need a solution.
 stage | n. | etapa | At this stage.
 standard | n./adj. | estándar | Industry standard.
 strategy | n. | estrategia | Business strategy.
-survey | n. | encuesta | Customer survey.
+survey | n. | encuesta | A survey shows that most people like the new park.
 tool | n. | herramienta | Excel is a useful tool.
 topic | n. | tema | What's the topic?
-trend | n. | tendencia | An upward trend.
+trend | n. | tendencia | Online shopping is a growing trend.
 user | n. | usuario | Active users.
 version | n. | versión | The latest version.
 video | n. | video | Watch the video.
@@ -87,7 +87,7 @@ quiet | adj. | tranquilo, callado | A quiet office.
 loud | adj. | fuerte (sonido) | The music is too loud.
 safe | adj. | seguro | Keep your data safe.
 dangerous | adj. | peligroso | It's dangerous.
-dirty | adj. | sucio | Dirty data.
+dirty | adj. | sucio | The river is very dirty.
 rich | adj. | rico | A rich country.
 poor | adj. | pobre | Poor data quality.
 tall | adj. | alto (persona) | He is tall.
@@ -170,7 +170,7 @@ dear | adj. | estimado | Dear Mr. Smith.
 sincerely | adv. | atentamente | Sincerely, Ariel.
 appreciate | v. | agradecer, valorar | I appreciate your help.
 apologize | v. | disculparse | I apologize for being late.
-delay | n. | retraso | Sorry for the delay.
+delay | n. | retraso | There was a two-hour delay.
 asap | abbr. | lo antes posible | Please reply ASAP.
 fyi | abbr. | para tu información | FYI, the meeting moved.
 `

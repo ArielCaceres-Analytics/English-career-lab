@@ -645,4 +645,126 @@ This app is useful. | Esta aplicación es útil.
 Watch the video. | Mira el video.
 Thanks for the invitation. | Gracias por la invitación.
 This soup is delicious. | Esta sopa está deliciosa.
+I disagree with you about that movie. | No estoy de acuerdo contigo sobre esa película.
+From my point of view, the city is too noisy. | Desde mi punto de vista, la ciudad es demasiado ruidosa.
+One advantage of living in Lima is the food. | Una ventaja de vivir en Lima es la comida.
+The main disadvantage is the traffic. | La principal desventaja es el tráfico.
+I'm definitely going to the concert. | Definitivamente voy al concierto.
+My brothers always argue about soccer. | Mis hermanos siempre discuten sobre fútbol.
+She convinced me to try sushi. | Ella me convenció de probar el sushi.
+It's not fair. I did all the work! | No es justo. ¡Yo hice todo el trabajo!
+Is this sentence true or false? | ¿Esta oración es verdadera o falsa?
+I had a happy childhood in Puno. | Tuve una infancia feliz en Puno.
+When I was a teenager, I played in a band. | Cuando era adolescente, tocaba en una banda.
+Tickets are 20 soles for adults. | Las entradas cuestan 20 soles para adultos.
+I grew up in a small town. | Crecí en un pueblo pequeño.
+My best memory is a trip with my dad. | Mi mejor recuerdo es un viaje con mi papá.
+My dream is to travel around the world. | Mi sueño es viajar por el mundo.
+She achieved her goal of running a marathon. | Ella logró su meta de correr una maratón.
+This job is a great opportunity. | Este trabajo es una gran oportunidad.
+I graduated from university in 2020. | Me gradué de la universidad en 2020.
+They got married last year. | Se casaron el año pasado.
+My father retired when he was 65. | Mi papá se jubiló a los 65 años.
+Good luck with your exam! | ¡Suerte en tu examen!
+My neighbor always complains about the noise. | Mi vecino siempre se queja del ruido.
+I want to make a complaint. | Quiero hacer un reclamo.
+Can I get a refund, please? | ¿Me pueden devolver el dinero, por favor?
+The box arrived damaged. | La caja llegó dañada.
+The phone has a one-year warranty. | El celular tiene un año de garantía.
+I called customer service three times. | Llamé a atención al cliente tres veces.
+Can I exchange this shirt for a bigger one? | ¿Puedo cambiar esta camisa por una más grande?
+The elevator is out of order. | El ascensor está malogrado.
+My grandfather reads the newspaper every morning. | Mi abuelo lee el periódico todas las mañanas.
+I read an interesting article about climate change. | Leí un artículo interesante sobre el cambio climático.
+She is a journalist for a TV channel. | Ella es periodista de un canal de televisión.
+Did you see today's headlines? | ¿Viste los titulares de hoy?
+The president gave a speech on TV. | El presidente dio un discurso en la televisión.
+The election is next Sunday. | La elección es el próximo domingo.
+Crime is a big problem in some cities. | La delincuencia es un gran problema en algunas ciudades.
+Lima has a population of about ten million. | Lima tiene una población de unos diez millones.
+There was a protest in the main square. | Hubo una protesta en la plaza principal.
+Air pollution is bad in big cities. | La contaminación del aire es mala en las ciudades grandes.
+We recycle plastic and paper at home. | En casa reciclamos plástico y papel.
+Don't use plastic bags. | No uses bolsas de plástico.
+Please put the trash in the bin. | Por favor, pon la basura en el tacho.
+Climate change affects the glaciers in Peru. | El cambio climático afecta a los glaciares del Perú.
+Don't waste water. | No desperdicies el agua.
+We only have one planet. | Solo tenemos un planeta.
+The Amazon forest is very big. | La selva amazónica es muy grande.
+She earns more than her husband. | Ella gana más que su esposo.
+I can't afford a new car. | No me alcanza para un carro nuevo.
+Can I borrow your pen? | ¿Me prestas tu lapicero?
+Can you lend me 20 soles? | ¿Me puedes prestar 20 soles?
+They got a bank loan to buy a house. | Sacaron un préstamo del banco para comprar una casa.
+He has a lot of debt. | Él tiene muchas deudas.
+Students get a 10 percent discount. | Los estudiantes tienen un 10 por ciento de descuento.
+This jacket was a bargain! | ¡Esta casaca fue una ganga!
+I used my savings to travel. | Usé mis ahorros para viajar.
+The price includes tax. | El precio incluye impuestos.
+I'm looking for my keys. | Estoy buscando mis llaves.
+I found out the truth yesterday. | Ayer me enteré de la verdad.
+My dad gave up smoking. | Mi papá dejó de fumar.
+Can you turn on the light? | ¿Puedes prender la luz?
+Turn off your phone, please. | Apaga tu celular, por favor.
+I'll pick you up at the airport. | Te recojo en el aeropuerto.
+My grandmother looks after my little brother. | Mi abuela cuida a mi hermanito.
+Put on your jacket. It's cold. | Ponte la casaca. Hace frío.
+Please take off your shoes. | Por favor, quítate los zapatos.
+We go out on Friday nights. | Salimos los viernes en la noche.
+When are you coming back? | ¿Cuándo vuelves?
+We ran out of milk. | Nos quedamos sin leche.
+Get on the bus at the next stop. | Sube al bus en el siguiente paradero.
+Get off at the third stop. | Bájate en el tercer paradero.
+I'm looking forward to the holidays. | Espero con ganas las vacaciones.
+Two point five is a decimal number. | Dos punto cinco es un número decimal.
+One half is a fraction. | Un medio es una fracción.
+The number of tourists decreased in 2020. | El número de turistas disminuyó en 2020.
+The price of rent tripled in ten years. | El precio del alquiler se triplicó en diez años.
+The majority of people voted yes. | La mayoría de la gente votó que sí.
+Only a minority of students failed. | Solo una minoría de alumnos desaprobó.
+There was a steady increase in prices. | Hubo un aumento constante de los precios.
+Prices rose sharply in January. | Los precios subieron bruscamente en enero.
+The temperature fell slightly. | La temperatura bajó un poco.
+It depends on the weather. | Depende del clima.
+I prefer tea to coffee. | Prefiero el té al café.
+It will probably rain tomorrow. | Probablemente llueva mañana.
+Actually, I'm from Cusco, not Lima. | En realidad, soy de Cusco, no de Lima.
+We moved to Lima when I was ten. | Nos mudamos a Lima cuando yo tenía diez años.
+It was a difficult decision. | Fue una decisión difícil.
+There is a problem with my order. | Hay un problema con mi pedido.
+My phone is broken. | Mi celular está malogrado.
+There was a two-hour delay. | Hubo un retraso de dos horas.
+They replaced my broken phone. | Me cambiaron el celular malogrado.
+The government is building a new hospital. | El gobierno está construyendo un hospital nuevo.
+The concert was a big event. | El concierto fue un gran evento.
+There is a public library near my house. | Hay una biblioteca pública cerca de mi casa.
+We need to protect the environment. | Necesitamos proteger el medio ambiente.
+The river is very dirty. | El río está muy sucio.
+Sunscreen protects your skin. | El bloqueador protege tu piel.
+I spend too much money on clothes. | Gasto demasiado dinero en ropa.
+We have a small budget for the trip. | Tenemos un presupuesto pequeño para el viaje.
+The price of bread increased by 10 percent. | El precio del pan aumentó un 10 por ciento.
+Prices rose by 3 percent last year. | Los precios subieron un 3 por ciento el año pasado.
+The temperature fell to 5 degrees. | La temperatura bajó a 5 grados.
+The unemployment rate is 7 percent. | La tasa de desempleo es del 7 por ciento.
+Online shopping is a growing trend. | Comprar por internet es una tendencia creciente.
+A survey shows that most people like the new park. | Una encuesta muestra que a la mayoría le gusta el parque nuevo.
+I was born in Peru. | Nací en el Perú.
+I believe you. | Te creo.
+What is the reason? | ¿Cuál es la razón?
+Be honest. | Sé honesto.
+That is true. | Eso es cierto.
+Give me a chance. | Dame una oportunidad.
+We need a solution. | Necesitamos una solución.
+Everyone makes mistakes. | Todos cometemos errores.
+Good news! | ¡Buenas noticias!
+It's the law. | Es la ley.
+Call the police. | Llama a la policía.
+Modern society. | La sociedad moderna.
+I have a lot of energy. | Tengo mucha energía.
+I love nature. | Me encanta la naturaleza.
+Traffic is terrible in Lima. | El tráfico es terrible en Lima.
+Fresh air. | Aire fresco.
+The Amazon River. | El río Amazonas.
+The rent is high. | El alquiler es caro.
 `

@@ -77,8 +77,8 @@ describe('estados de dominio', () => {
 
 describe('módulos Vocabulary y Professional English', () => {
   const mods = MODULES.filter((m) => m.id === 'vocabulary' || m.id === 'da')
-  it('Vocabulary tiene 27 temas generales (17 A1 y luego 10 A2) y Professional English 13 (3 Workplace + 10 Data Analyst)', () => {
-    expect(mods.map((m) => m.topics.length)).toEqual([27, 13])
+  it('Vocabulary tiene 35 temas generales (17 A1, 10 A2 y 8 B1) y Professional English 13 (3 Workplace + 10 Data Analyst)', () => {
+    expect(mods.map((m) => m.topics.length)).toEqual([35, 13])
     const levels = mods[0].topics.map((t) => t.level)
     expect(levels.filter((l) => l === 'A1').length).toBe(17)
     expect(levels.lastIndexOf('A1')).toBeLessThan(levels.indexOf('A2'))
@@ -172,7 +172,7 @@ describe('General English y Professional English', () => {
     }
     const ids = MODULES.flatMap((m) => m.topics.map((t) => t.id))
     expect(new Set(ids).size).toBe(ids.length)
-    expect(ids.length).toBe(91)
+    expect(ids.length).toBe(108)
   })
 
   it('ningún tema tiene material de un nivel más alto que el del tema', () => {
@@ -185,6 +185,6 @@ describe('General English y Professional English', () => {
     const p = profile({ d03: { tests: [{ ts: 5, date: '2026-12-10', ok: 9, total: 10, passed: true }], confirmations: [] } })
     expect(trackSummary('general', p, []).mastered).toBe(0)
     expect(trackSummary('professional', p, []).mastered).toBe(1)
-    expect(trackSummary('general', p, []).topics + trackSummary('professional', p, []).topics).toBe(91)
+    expect(trackSummary('general', p, []).topics + trackSummary('professional', p, []).topics).toBe(108)
   })
 })

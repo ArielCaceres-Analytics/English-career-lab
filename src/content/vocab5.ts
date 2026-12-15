@@ -47,8 +47,8 @@ fridge | n. | refrigeradora, nevera | The milk is in the fridge.
 salad | n. | ensalada | I eat a salad for lunch.
 rest | n./v. | descanso; descansar | You should rest today.
 fifth | num. | quinto | Our office is on the fifth floor.
-born | adj. | nacido (I was born = nací) | I was born in Peru.
-broken | adj. | roto, que no funciona | The printer is broken.
+born | adj. | nacido; I was born = nací | I was born in Peru.
+broken | adj. | roto, que no funciona | My phone is broken.
 helpful | adj. | útil, servicial | Your feedback was helpful.
 original | adj. | original | Keep the original file.
 offline | adj./adv. | sin conexión | The server is offline.
@@ -381,4 +381,84 @@ asleep | adj. | dormido | The baby is asleep.
 foot | n. | pie (plural: feet) | My feet hurt after the walk.
 impossible | adj. | imposible | It's impossible to finish this today.
 cry | v. | llorar | The baby is crying.
+disagree | v. | no estar de acuerdo | I disagree with you about that movie.
+point of view | n. | punto de vista | From my point of view, the city is too noisy.
+advantage | n. | ventaja | One advantage of living in Lima is the food.
+disadvantage | n. | desventaja | The main disadvantage is the traffic.
+definitely | adv. | definitivamente, sin duda | I'm definitely going to the concert.
+argue | v. | discutir, argumentar | My brothers always argue about soccer.
+convince | v. | convencer | She convinced me to try sushi.
+fair | adj. | justo | It's not fair. I did all the work!
+false | adj. | falso | Is this sentence true or false?
+childhood | n. | infancia | I had a happy childhood in Puno.
+teenager | n. | adolescente | When I was a teenager, I played in a band.
+adult | n. | adulto | Tickets are 20 soles for adults.
+grow up | v. | crecer, criarse | I grew up in a small town.
+memory | n. | recuerdo; memoria | My best memory is a trip with my dad.
+dream | n./v. | sueño; soñar | My dream is to travel around the world.
+achieve | v. | lograr | She achieved her goal of running a marathon.
+opportunity | n. | oportunidad | This job is a great opportunity.
+graduate | v. | graduarse | I graduated from university in 2020.
+get married | v. | casarse | They got married last year.
+retire | v. | jubilarse | My father retired when he was 65.
+luck | n. | suerte | Good luck with your exam!
+complain | v. | quejarse | My neighbor always complains about the noise.
+complaint | n. | queja, reclamo | I want to make a complaint.
+refund | n. | reembolso | Can I get a refund, please?
+damaged | adj. | dañado | The box arrived damaged.
+warranty | n. | garantía | The phone has a one-year warranty.
+customer service | n. | atención al cliente | I called customer service three times.
+exchange | v./n. | cambiar (en una tienda); cambio | Can I exchange this shirt for a bigger one?
+out of order | adj. | malogrado, fuera de servicio | The elevator is out of order.
+newspaper | n. | periódico | My grandfather reads the newspaper every morning.
+article | n. | artículo | I read an interesting article about climate change.
+journalist | n. | periodista | She is a journalist for a TV channel.
+headline | n. | titular | Did you see today's headlines?
+president | n. | presidente | The president gave a speech on TV.
+election | n. | elección | The election is next Sunday.
+crime | n. | delito, crimen | Crime is a big problem in some cities.
+population | n. | población | Lima has a population of about ten million.
+protest | n./v. | protesta; protestar | There was a protest in the main square.
+pollution | n. | contaminación | Air pollution is bad in big cities.
+recycle | v. | reciclar | We recycle plastic and paper at home.
+plastic | n./adj. | plástico | Don't use plastic bags.
+trash | n. | basura | Please put the trash in the bin.
+climate change | n. | cambio climático | Climate change affects the glaciers in Peru.
+waste | v./n. | desperdiciar; desperdicio | Don't waste water.
+planet | n. | planeta | We only have one planet.
+forest | n. | bosque | The Amazon forest is very big.
+earn | v. | ganar (dinero) | She earns more than her husband.
+afford | v. | poder pagar, alcanzar (el dinero) | I can't afford a new car.
+borrow | v. | pedir prestado | Can I borrow your pen?
+lend | v. | prestar | Can you lend me 20 soles?
+loan | n. | préstamo | They got a bank loan to buy a house.
+debt | n. | deuda | He has a lot of debt.
+discount | n. | descuento | Students get a 10 percent discount.
+bargain | n. | ganga | This jacket was a bargain!
+savings | n. | ahorros | I used my savings to travel.
+tax | n. | impuesto | The price includes tax.
+look for | v. | buscar | I'm looking for my keys.
+find out | v. | averiguar, enterarse | I found out the truth yesterday.
+give up | v. | dejar (un hábito), rendirse | My dad gave up smoking.
+turn on | v. | prender, encender | Can you turn on the light?
+turn off | v. | apagar | Turn off your phone, please.
+pick up | v. | recoger | I'll pick you up at the airport.
+look after | v. | cuidar | My grandmother looks after my little brother.
+put on | v. | ponerse (ropa) | Put on your jacket. It's cold.
+take off | v. | quitarse (ropa); despegar | Please take off your shoes.
+go out | v. | salir (a divertirse) | We go out on Friday nights.
+come back | v. | volver, regresar | When are you coming back?
+run out of | v. | quedarse sin | We ran out of milk.
+get on | v. | subir (a un bus, tren) | Get on the bus at the next stop.
+get off | v. | bajar (de un bus, tren) | Get off at the third stop.
+look forward to | v. | esperar con ganas | I'm looking forward to the holidays.
+decimal | n. | decimal | Two point five is a decimal number.
+fraction | n. | fracción | One half is a fraction.
+decrease | v./n. | disminuir; disminución | The number of tourists decreased in 2020.
+triple | v./adj. | triplicar; triple | The price of rent tripled in ten years.
+majority | n. | mayoría | The majority of people voted yes.
+minority | n. | minoría | Only a minority of students failed.
+steady | adj. | estable, constante | There was a steady increase in prices.
+sharply | adv. | bruscamente, fuertemente | Prices rose sharply in January.
+slightly | adv. | ligeramente, un poco | The temperature fell slightly.
 `

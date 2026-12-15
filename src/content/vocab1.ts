@@ -120,7 +120,7 @@ between | prep. | entre | The difference between A and B.
 feel | v. | sentir | I feel tired today.
 too | adv. | también; demasiado | It is too slow.
 still | adv. | todavía | I am still working.
-problem | n. | problema | There is a problem with the data.
+problem | n. | problema | There is a problem with my order.
 write | v. | escribir | Write a short email.
 same | adj. | mismo | We use the same tool.
 lot | n. | (a lot of = mucho) | We have a lot of data.
@@ -200,7 +200,7 @@ bring | v. | traer | Bring your laptop.
 early | adj./adv. | temprano | I go to bed early.
 hand | n. | mano | Wash your hands before lunch.
 state | n. | estado | He lives in the state of Texas.
-move | v. | mover, mudarse | Move the column to the left.
+move | v. | mover, mudarse | We moved to Lima when I was ten.
 money | n. | dinero | Time is money.
 fact | n. | hecho | In fact, it is correct.
 however | adv. | sin embargo | However, the data is incomplete.
@@ -216,7 +216,7 @@ without | prep. | sin | I can't work without coffee.
 information | n. | información | I need more information.
 open | v./adj. | abrir; abierto | Open the file.
 order | n./v. | pedido, orden; pedir | Are you ready to order?
-government | n. | gobierno | The government data is public.
+government | n. | gobierno | The government is building a new hospital.
 word | n. | palabra | What does this word mean?
 issue | n. | problema, tema | We have an issue with the server.
 market | n. | mercado | I buy fruit at the market.
@@ -230,7 +230,7 @@ second | adj./n. | segundo | Give me a second.
 though | conj. | aunque | Though it's late, I'll finish it.
 yes | adv. | sí | Yes, of course.
 love | v./n. | amar, encantar; amor | I love this tool.
-increase | v./n. | aumentar; aumento | Sales increased by 10%.
+increase | v./n. | aumentar; aumento | The price of bread increased by 10 percent.
 job | n. | trabajo, empleo | My mom has a new job.
 plan | n./v. | plan; planear | What is the plan?
 result | n. | resultado | The results are good.
@@ -258,7 +258,7 @@ room | n. | habitación, sala | My room is small.
 until | prep. | hasta | I work until six.
 reason | n. | razón | What is the reason?
 form | n. | formulario, forma | Fill out the form.
-spend | v. | gastar, pasar (tiempo) | I spend two hours on reports.
+spend | v. | gastar, pasar (tiempo) | I spend too much money on clothes.
 head | n. | cabeza; jefe | My head hurts.
 car | n. | auto, carro | I don't have a car.
 learn | v. | aprender | I learn something new every day.
@@ -287,11 +287,11 @@ low | adj. | bajo | The price is low.
 speak | v. | hablar | Do you speak English?
 within | prep. | dentro de | Within two days.
 process | n./v. | proceso; procesar | The process takes one hour.
-public | adj. | público | It is public data.
+public | adj. | público | There is a public library near my house.
 often | adv. | a menudo | I often work late.
 train | v./n. | tren; entrenar | The train to Cusco is slow.
 possible | adj. | posible | Is it possible?
-actually | adv. | en realidad | Actually, it is correct.
+actually | adv. | en realidad | Actually, I'm from Cusco, not Lima.
 rather | adv. | más bien, bastante | I would rather work from home.
 view | n./v. | vista; ver | Our room has a view of the sea.
 together | adv. | juntos | We always have lunch together.
