@@ -8,9 +8,9 @@ const w = (id: string, level: WritingTask['level'], title: string, prompt: strin
 })
 
 export const writingTasks: WritingTask[] = [
-  w('w01', 'A1', 'Preséntate por escrito', 'Escribe 3 a 5 oraciones: tu nombre, de dónde eres, tu profesión y las herramientas que usas.', 20, 60,
-    "Hi! My name is Ariel. I'm from Lima, Peru. I'm a data analyst. I work with Excel, SQL and Power BI.",
-    [['Dices tu nombre', "my name is|i'm [A-Z]|i am [A-Z]", 'Usa "My name is…".'], ['Dices de dónde eres', "\\bfrom\\b", 'Usa "I\'m from…".'], ['Dices tu profesión con artículo', "\\b(a|an) [a-z]* ?(analyst|engineer|developer|accountant|manager)", 'La profesión lleva "a/an": I\'m a data analyst.'], ['Mencionas una herramienta', 'excel|sql|power bi|python|tableau', 'Menciona tus herramientas.']]),
+  w('w01', 'A1', 'Preséntate por escrito', 'Escribe 3 a 5 oraciones: tu nombre, de dónde eres, a qué te dedicas y algo que te gusta.', 20, 60,
+    "Hi! My name is Ariel. I'm from Lima, Peru. I'm a data analyst. I like music and soccer, and I love movies.",
+    [['Dices tu nombre', "my name is|i'm [A-Z]|i am [A-Z]", 'Usa "My name is…".'], ['Dices de dónde eres', "\\bfrom\\b", 'Usa "I\'m from…".'], ['Dices a qué te dedicas', "\\b(i'm|i am) (a|an) [a-z]+|\\b(i'm|i am) (a )?student\\b|\\bi (work|study)\\b", 'Di tu profesión con "a/an" (I\'m a teacher, I\'m an engineer) o qué haces (I work at…, I study…).'], ['Dices algo que te gusta', "\\bi (really )?(like|love|enjoy)\\b", 'Agrega algo que te gusta: I like music. I love soccer.']]),
   w('w02', 'A1', 'Mensaje a tu equipo nuevo', 'Escribe un mensaje corto de saludo para tu nuevo equipo en Slack. Incluye un saludo, quién eres y una frase amable.', 20, 60,
     "Hi everyone! I'm Ariel, the new data analyst. I'm from Peru. I'm very happy to join the team. Nice to meet you all!",
     [['Saludo', '\\b(hi|hello|good morning)\\b', 'Empieza con "Hi everyone!".'], ['Dices quién eres', "i'm|i am|my name", 'Preséntate.'], ['Frase amable', 'nice to meet|happy to|excited to|looking forward', 'Agrega "Nice to meet you all!" o "I\'m happy to join the team".']]),

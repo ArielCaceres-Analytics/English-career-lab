@@ -617,6 +617,14 @@ Does ten work for you? | ¿Te queda bien a las diez?
 The dashboard is very slow. What should I do? | El dashboard está muy lento. ¿Qué debería hacer?
 Should I tell the client? | ¿Debería decírselo al cliente?
 Would you like to come to dinner with the team on Friday? | ¿Te gustaría venir a cenar con el equipo el viernes?
+Do you like music? | ¿Te gusta la música?
+Yes, I love music. I listen to music every day. | Sí, me encanta la música. Escucho música todos los días.
+What kind of food do you like? | ¿Qué tipo de comida te gusta?
+I like Peruvian food. My favorite dish is ceviche. | Me gusta la comida peruana. Mi plato favorito es el ceviche.
+Do you like sports? | ¿Te gustan los deportes?
+Yes, I like soccer, but I don't like running. | Sí, me gusta el fútbol, pero no me gusta correr.
+What do you do on Sundays? | ¿Qué haces los domingos?
+I usually visit my family and watch a movie. | Normalmente visito a mi familia y veo una película.
 # rw01
 Where is Ariel from? => Lima, Peru | ¿De dónde es Ariel? → De Lima, Perú.
 What is Lucía's job? => Nurse | ¿Cuál es el trabajo de Lucía? → Enfermera.
@@ -641,6 +649,7 @@ My favorite exercise is dictation, because I can hear my mistakes. | Mi ejercici
 At the beginning, I couldn't understand fast speakers. | Al principio, no entendía a las personas que hablan rápido.
 I started this English course one month ago. | Empecé este curso de inglés hace un mes.
 I work with Excel, SQL and Power BI. | Trabajo con Excel, SQL y Power BI.
+I like music and soccer, and I love movies. | Me gustan la música y el fútbol, y me encantan las películas.
 Nice to meet you all! | ¡Mucho gusto a todos!
 Hi everyone! | ¡Hola a todos!
 I'm Ariel, the new data analyst. | Soy Ariel, el nuevo analista de datos.

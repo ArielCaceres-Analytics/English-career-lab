@@ -14,7 +14,12 @@ Igual que la web «Dominio de Datos»: **módulos → temas**, avanzas por domin
 - **Estados:** Pendiente → En práctica → Dominado · por confirmar → Dominio confirmado.
 - **Mis errores** agrupados por tema y **Progreso** con la tabla de todos los temas.
 
-Los 6 módulos están organizados por temas: Grammar (14), Vocabulary (12), Listening (8), Speaking (6), Reading & Writing (7) y Data Analyst English (10). Listening, Speaking y Reading & Writing agrupan por situación los 65 diálogos, 20 role-plays, 26 lecturas y 17 escrituras (`src/content/skillsCourse.ts`); cada tema enlaza a ese material completo en los Labs. Fuera de Grammar, los ejercicios y la prueba se generan desde el contenido de cada tema (`src/lib/generate.ts`): comprensión con audio o con el texto a la vista, escuchar y completar, dictado, ordenar oraciones y elegir o escribir la respuesta modelo.
+Hay dos recorridos:
+
+- **General English** (el principal, el que mide tu nivel): Grammar (14 temas), Vocabulary (9), Listening (8), Speaking (6) y Reading & Writing (7).
+- **Professional English** (la especialización, con barra de avance propia): Workplace English (3 temas de vocabulario de oficina, trabajo y empleo) y Data Analyst English (10).
+
+El orden de los temas de cada módulo está en `TOPIC_ORDER` (`src/lib/course.ts`); el número de tema sale de ese orden y los ids nunca cambian, porque el progreso guardado depende de ellos. Ningún tema contiene material de un nivel más alto que el suyo (lo verifica `tests/course.test.ts`). Listening, Speaking y Reading & Writing agrupan por situación los 65 diálogos, 20 role-plays, 26 lecturas y 17 escrituras (`src/content/skillsCourse.ts`); cada tema enlaza a ese material completo en los Labs. Fuera de Grammar, los ejercicios y la prueba se generan desde el contenido de cada tema (`src/lib/generate.ts`): comprensión con audio o con el texto a la vista, escuchar y completar, dictado, ordenar oraciones y elegir o escribir la respuesta modelo.
 
 ## Contenido
 
@@ -25,11 +30,11 @@ Los 6 módulos están organizados por temas: Grammar (14), Vocabulary (12), List
 | Vocabulary Trainer | ~1,010 palabras generales por frecuencia + 150 términos de Data Analyst, con audio, ejemplo y repetición espaciada (SM-2) |
 | Listening Lab | 65 diálogos con 2 voces, velocidad ajustable, transcripción ocultable, preguntas, dictado y shadowing |
 | Reading Lab | 26 lecturas graduadas (5 preguntas cada una), la mitad de trabajo |
-| Speaking Practice | 20 role-plays guiados con grabación y transcripción del navegador |
+| Speaking Practice | 21 role-plays guiados con grabación y transcripción del navegador |
 | Writing Lab | 17 tareas (mensajes, correos, standup, describir gráficos) con corrección verificable por reglas |
 | Entrevista | 20 preguntas con respuesta modelo A2 y B1 y consejo |
 | Data Analyst English | 90 frases del día + términos de SQL, Excel, Power BI y KPIs |
-| Repaso de errores | Cada respuesta incorrecta vuelve al día siguiente y se repite con intervalos crecientes hasta acertarla 3 veces seguidas |
+| Repaso de errores | Cada respuesta incorrecta en los ejercicios de cualquier tema (también Vocabulary, Speaking y Professional English) vuelve al día siguiente y se repite con intervalos crecientes hasta acertarla 3 veces seguidas |
 | Progreso | Minutos reales, racha, temas dominados, % por habilidad, dictado, vocabulario dominado, errores frecuentes, pruebas de dominio |
 | Respaldo | Exportar / importar el progreso en JSON (sirve para pasar el avance de la laptop al iPhone) |
 

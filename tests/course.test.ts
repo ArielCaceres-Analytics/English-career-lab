@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { LEVELS, levelOf, MODULES, RULES, confirmationAvailable, topicProgress, topicState } from '../src/lib/course'
+import { LEVELS, levelOf, MODULES, RULES, TOPIC_ORDER, TRACKS, confirmationAvailable, modulesOf, topicProgress, topicState, trackSummary } from '../src/lib/course'
 import { matches } from '../src/lib/normalize'
 import { dialogues, readings, speakingTasks, writingTasks } from '../src/content'
 import type { Attempt, Profile } from '../src/types'
@@ -70,10 +70,10 @@ describe('estados de dominio', () => {
   })
 })
 
-describe('módulos Vocabulary y Data Analyst English', () => {
+describe('módulos Vocabulary y Professional English', () => {
   const mods = MODULES.filter((m) => m.id === 'vocabulary' || m.id === 'da')
-  it('tienen 12 y 10 temas con contenido de estudio', () => {
-    expect(mods.map((m) => m.topics.length)).toEqual([12, 10])
+  it('Vocabulary tiene 9 temas generales y Professional English 13 (3 Workplace + 10 Data Analyst)', () => {
+    expect(mods.map((m) => m.topics.length)).toEqual([9, 13])
     for (const t of mods.flatMap((m) => m.topics)) {
       expect(t.fichas.length, t.id).toBeGreaterThanOrEqual(2)
       expect(t.antes.length, t.id).toBeGreaterThanOrEqual(3)
@@ -135,5 +135,47 @@ describe('módulos Listening, Speaking y Reading & Writing', () => {
       const ids = [...t.exercises, ...t.test].map((e) => e.id)
       expect(new Set(ids).size, t.id).toBe(ids.length)
     }
+  })
+})
+
+describe('General English y Professional English', () => {
+  it('General tiene los 5 módulos de habilidades y Professional el módulo de trabajo y datos', () => {
+    expect(TRACKS.map((t) => t.id)).toEqual(['general', 'professional'])
+    expect(modulesOf('general').map((m) => m.id)).toEqual(['grammar', 'vocabulary', 'listening', 'speaking', 'readwrite'])
+    expect(modulesOf('professional').map((m) => m.id)).toEqual(['da'])
+  })
+
+  it('las palabras de oficina y empleo (v05, v06, v12) están en Professional English, bloque Workplace English', () => {
+    const da = MODULES.find((m) => m.id === 'da')!
+    const vocab = MODULES.find((m) => m.id === 'vocabulary')!
+    for (const id of ['v05', 'v06', 'v12']) {
+      expect(vocab.topics.some((t) => t.id === id), id).toBe(false)
+      expect(da.topics.find((t) => t.id === id)?.block, id).toBe('Workplace English')
+    }
+    expect(da.topics.filter((t) => t.block === 'Data Analyst English').map((t) => t.id)).toEqual(['d01', 'd02', 'd03', 'd04', 'd05', 'd06', 'd07', 'd08', 'd09', 'd10'])
+  })
+
+  it('el orden de cada módulo sale de TOPIC_ORDER, numerado desde 1, y conserva todos los ids', () => {
+    for (const m of MODULES) {
+      expect(m.topics.map((t) => t.id), m.id).toEqual(TOPIC_ORDER[m.id])
+      expect(m.topics.map((t) => t.n), m.id).toEqual(m.topics.map((_, i) => i + 1))
+      for (const t of m.topics) expect(t.moduleId, t.id).toBe(m.id)
+    }
+    const ids = MODULES.flatMap((m) => m.topics.map((t) => t.id))
+    expect(new Set(ids).size).toBe(ids.length)
+    expect(ids.length).toBe(57)
+  })
+
+  it('ningún tema tiene material de un nivel más alto que el del tema', () => {
+    const rank = { A1: 1, A2: 2, B1: 3, B2: 4 }
+    for (const t of MODULES.flatMap((m) => m.topics))
+      for (const i of t.items ?? []) expect(rank[i.level], `${t.id} (${t.level}) contiene ${i.href} (${i.level})`).toBeLessThanOrEqual(rank[t.level])
+  })
+
+  it('el avance de cada recorrido cuenta solo sus propios temas', () => {
+    const p = profile({ d03: { tests: [{ ts: 5, date: '2026-12-10', ok: 9, total: 10, passed: true }], confirmations: [] } })
+    expect(trackSummary('general', p, []).mastered).toBe(0)
+    expect(trackSummary('professional', p, []).mastered).toBe(1)
+    expect(trackSummary('general', p, []).topics + trackSummary('professional', p, []).topics).toBe(57)
   })
 })

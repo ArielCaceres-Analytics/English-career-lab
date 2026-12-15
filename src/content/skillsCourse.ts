@@ -8,7 +8,7 @@ const L = (s: string) => s.split(',').map((x) => x.trim())
 export const listeningCourse: MediaTopicSrc[] = [
   {
     id: 'l01', level: 'A1', title: 'First contact', titleEs: 'Presentaciones y primer contacto',
-    dialogues: L('d01, d02, d04, d07, d18, d61, d62'),
+    dialogues: L('d01, d02, d04, d07, d18'),
     porque: 'Los primeros minutos con un equipo nuevo son los más difíciles de entender: nombres, deletreos, correos. Si entrenas el oído con estas conversaciones, el primer día no te toma por sorpresa.',
     antes: ['Entender saludos y presentaciones a velocidad normal.', 'Escribir un nombre o un correo que te deletrean.', 'Captar de dónde es alguien y qué hace.'],
     pista: 'Escucha primero sin leer. Fíjate en las palabras con acento: el nombre, el país y la profesión.',
@@ -56,9 +56,9 @@ export const listeningCourse: MediaTopicSrc[] = [
   },
   {
     id: 'l05', level: 'A1', title: 'Asking for help and calls', titleEs: 'Pedir ayuda y llamadas',
-    dialogues: L('d09, d30, d36, d37, d38, d57, d59'),
+    dialogues: L('d09, d30, d36, d37, d38'),
     porque: 'Las llamadas y videollamadas son lo más difícil de entender: no ves los labios y a veces el audio se corta. Aquí entrenas justo eso.',
-    antes: ['Entender instrucciones paso a paso.', 'Seguir una llamada corta (con un reclutador o un compañero).', 'Reconocer cuándo te piden algo (Can you…? Could you…?).'],
+    antes: ['Entender instrucciones paso a paso.', 'Seguir una llamada corta con un compañero.', 'Reconocer cuándo te piden algo (Can you…? Could you…?).'],
     pista: 'Cuando oigas Can you / Could you, viene un pedido: presta atención al verbo que sigue.',
     fichas: [
       { grupo: 'Lo que vas a oír', titulo: 'Pedidos e instrucciones', resumen: 'Can you / Could you + verbo, o imperativo directo.', para: 'Saber qué te están pidiendo.', estructura: '**Could you** send me the file?\n**Can you** share your screen?\n**Click** on Refresh. **Open** the second tab.', ojo: 'Could you suena "cúdyu": se une.', ejemplos: ['Could you check the totals, please?'] },
@@ -68,9 +68,9 @@ export const listeningCourse: MediaTopicSrc[] = [
   },
   {
     id: 'l06', level: 'A1', title: 'Work in progress', titleEs: 'Trabajo en curso y habilidades',
-    dialogues: L('d05, d10, d31, d33, d39, d40, d64'),
-    porque: 'En un standup o en una revisión te preguntan qué estás haciendo y qué sabes hacer. Además, vas a oír números y gráficos explicados en voz alta.',
-    antes: ['Entender el presente continuo (I\'m working on…).', 'Captar números grandes y porcentajes.', 'Seguir la explicación de un gráfico.'],
+    dialogues: L('d05, d10, d31, d33, d39, d40'),
+    porque: 'En un standup o en una revisión te preguntan qué estás haciendo y qué sabes hacer. Además, vas a oír números dichos en voz alta.',
+    antes: ['Entender el presente continuo (I\'m working on…).', 'Captar números grandes y porcentajes.', 'Entender qué sabe hacer alguien (can / can\'t).'],
     pista: 'La terminación -ing indica algo en curso: working on, checking, cleaning.',
     fichas: [
       { grupo: 'Lo que vas a oír', titulo: 'Qué estás haciendo', resumen: 'Am / is / are + -ing.', para: 'Seguir un standup.', estructura: 'What are you working on? — I\'m working on the sales report.\nShe\'s cleaning the data. · They\'re testing the dashboard.', ojo: 'La contracción I\'m / she\'s / they\'re se oye muy corta.', ejemplos: ['I\'m still working on it.'] },
@@ -80,7 +80,7 @@ export const listeningCourse: MediaTopicSrc[] = [
   },
   {
     id: 'l07', level: 'A2', title: 'Telling the past', titleEs: 'Contar el pasado',
-    dialogues: L('d41, d42, d43, d44, d45, d46, d47, d48, d50'),
+    dialogues: L('d41, d42, d43, d44, d45, d46, d47, d48, d50, d61, d62, d64'),
     porque: 'Cuando te cuentan qué pasó (un error, un viaje, un trabajo anterior) tienes que reconocer el pasado al oído, incluida la -ed que casi no suena.',
     antes: ['Reconocer verbos en pasado al oído (-ed e irregulares).', 'Entender preguntas con did.', 'Seguir una historia corta en orden.'],
     pista: 'Busca did, was / were y verbos irregulares (went, had, sent): anuncian pasado.',
@@ -92,7 +92,7 @@ export const listeningCourse: MediaTopicSrc[] = [
   },
   {
     id: 'l08', level: 'A2', title: 'Plans, meetings and advice', titleEs: 'Planes, reuniones y consejos',
-    dialogues: L('d49, d51, d52, d53, d54, d55, d56, d58, d60, d63, d65'),
+    dialogues: L('d49, d51, d52, d53, d54, d55, d56, d57, d58, d59, d60, d63, d65'),
     porque: 'Las reuniones están llenas de planes (going to, will), sugerencias (Why don\'t we…?) y consejos (You should…). Entenderlos te permite participar.',
     antes: ['Reconocer going to y will al oído.', 'Entender sugerencias e invitaciones.', 'Captar un consejo y responder.'],
     pista: 'Gonna = going to. Should = consejo. Why don\'t we / Let\'s = sugerencia.',
@@ -143,21 +143,21 @@ export const speakingCourse: MediaTopicSrc[] = [
   },
   {
     id: 'sp04', level: 'A1', title: 'Everyday conversations', titleEs: 'Conversaciones de la vida diaria',
-    speaking: L('s09, s12, s13'),
-    porque: 'Pedir comida, hablar del clima o de tu fin de semana: el small talk crea relación con tu equipo y es buena práctica sin presión.',
-    antes: ['Pedir comida en un restaurante.', 'Hablar de tu tiempo libre y el clima.', 'Contar tu fin de semana en pasado.'],
-    pista: 'Para pedir: I\'d like… Para el fin de semana: verbos en pasado (went, watched, visited).',
+    speaking: L('s09, s12, s21'),
+    porque: 'Pedir comida, hablar del clima o de tu tiempo libre: el small talk crea relación con la gente y es buena práctica sin presión.',
+    antes: ['Pedir comida en un restaurante.', 'Hablar de tu tiempo libre y el clima.', 'Devolver la pregunta para seguir la conversación.'],
+    pista: 'Para pedir: I\'d like… (frase hecha, muy amable). Para tu tiempo libre: presente simple (I play, I watch).',
     fichas: [
       { grupo: 'Las frases', titulo: 'Pedir y ofrecer', resumen: 'I\'d like y Can I have…?', para: 'Restaurantes y tiendas.', estructura: 'I\'d like a coffee, please.\nCan I have the menu?\nFor here, please. / To go, please.', ojo: 'I\'d like es más amable que I want.', ejemplos: ['I\'d like the chicken, please.'] },
-      { grupo: 'Las frases', titulo: 'Small talk', resumen: 'Respuestas cortas con un detalle.', para: 'Antes de una reunión.', estructura: 'How was your weekend? — It was great. I went to the beach.\nWhat do you do in your free time? — I play soccer.\nHow\'s the weather? — It\'s sunny and warm.', ojo: 'Devuelve la pregunta: And you?', ejemplos: ['It was nice, thanks. And you?'] },
+      { grupo: 'Las frases', titulo: 'Small talk', resumen: 'Respuestas cortas con un detalle.', para: 'Antes de una reunión.', estructura: 'What do you do on weekends? — I usually visit my family.\nWhat do you do in your free time? — I play soccer.\nHow\'s the weather? — It\'s sunny and warm.', ojo: 'Devuelve la pregunta: And you?', ejemplos: ['It was nice, thanks. And you?'] },
     ],
-    ejemplo: { enunciado: 'Te preguntan el lunes: "How was your weekend?"', pasos: ['Opinión: It was great.', 'Detalle en pasado: I visited my family.', 'Devuelve: And you?'], resultado: 'It was great, thanks. I visited my family. And you?', porque: 'Opinión + un detalle + pregunta de vuelta es la fórmula del small talk.' },
+    ejemplo: { enunciado: 'Te preguntan: "What do you do in your free time?"', pasos: ['Qué haces: I play soccer.', 'Detalle: I usually play on Saturdays with my friends.', 'Devuelve: And you?'], resultado: 'I play soccer. I usually play on Saturdays with my friends. And you?', porque: 'Respuesta + un detalle + pregunta de vuelta es la fórmula del small talk.' },
   },
   {
     id: 'sp05', level: 'A2', title: 'Talking about your experience', titleEs: 'Contar tu experiencia',
-    speaking: L('s14, s15, s16, s20'),
+    speaking: L('s13, s14, s15, s16, s20'),
     porque: 'Contar lo que hiciste ayer y en tu trabajo anterior es la base del standup y de "Tell me about your last job" en la entrevista.',
-    antes: ['Contar lo que hiciste ayer en el trabajo.', 'Describir tu último trabajo.', 'Dar un standup completo.'],
+    antes: ['Contar tu fin de semana en pasado.', 'Contar lo que hiciste ayer en el trabajo.', 'Describir tu último trabajo.', 'Dar un standup completo.'],
     pista: 'Pasado para lo que hiciste (I built, I analyzed), presente para lo que haces hoy.',
     fichas: [
       { grupo: 'Las frases', titulo: 'Standup', resumen: 'Ayer, hoy y bloqueos.', para: 'La reunión diaria.', estructura: 'Yesterday I finished…\nToday I\'m going to…\nI\'m blocked by… / No blockers.', ojo: 'Usa verbos concretos: finished, fixed, updated.', ejemplos: ['Yesterday I fixed the bug in the report.'] },
@@ -193,7 +193,7 @@ export const readWriteCourse: MediaTopicSrc[] = [
     ejemplo: { enunciado: 'Escribe tu mensaje de bienvenida a un equipo nuevo.', pasos: ['Saludo: Hi everyone!', 'Quién eres: I\'m Ariel, the new data analyst.', 'Frase amable: I\'m happy to join the team.'], resultado: 'Hi everyone! I\'m Ariel, the new data analyst. I\'m from Peru. I\'m happy to join the team!', porque: 'Saludo, presentación y frase amable: tres oraciones cortas bastan.' },
   },
   {
-    id: 'rw02', level: 'A1', title: 'Work emails and messages', titleEs: 'Correos y mensajes de trabajo',
+    id: 'rw02', level: 'A2', title: 'Work emails and messages', titleEs: 'Correos y mensajes de trabajo',
     readings: L('r04, r14, r25'), writing: L('w05, w07, w14, w15'),
     porque: 'En un trabajo remoto la mayor parte de la comunicación es escrita. Un correo claro y cortés dice mucho de ti.',
     antes: ['Entender un correo de tu jefe o una invitación.', 'Pedir ayuda y reportar un problema por escrito.', 'Aceptar una reunión o pedir cambiarla.'],
@@ -217,7 +217,7 @@ export const readWriteCourse: MediaTopicSrc[] = [
     ejemplo: { enunciado: 'Describe tu espacio de trabajo en 3 oraciones.', pasos: ['Dónde: I work from home.', 'Singular: There is a desk next to the window.', 'Plural: There are two monitors on my desk.'], resultado: 'I work from home. There is a desk next to the window. There are two monitors on my desk.', porque: 'There is / there are + preposición describen cualquier lugar.' },
   },
   {
-    id: 'rw04', level: 'A1', title: 'Data and business', titleEs: 'Datos y negocio',
+    id: 'rw04', level: 'A2', title: 'Data and business', titleEs: 'Datos y negocio',
     readings: L('r06, r08, r15, r16, r21'), writing: L('w17'),
     porque: 'Textos sobre KPIs, clientes, encuestas y hojas de cálculo: es lo que vas a leer en documentación y reportes de tu trabajo.',
     antes: ['Entender textos cortos sobre datos y métricas.', 'Encontrar cifras en un texto.', 'Describir un gráfico por escrito.'],
@@ -229,7 +229,7 @@ export const readWriteCourse: MediaTopicSrc[] = [
     ejemplo: { enunciado: 'Describe un gráfico de ventas mensuales por escrito.', pasos: ['Qué muestra: The chart shows monthly sales.', 'Tendencia: Sales increased by 20% and peaked in July.', 'Conclusión: In conclusion, summer was the best season.'], resultado: 'The chart shows monthly sales in 2025. Sales increased by 20% from January to June and peaked in July. In conclusion, summer was the best season.', porque: 'Qué muestra, qué pasó y qué significa: tres oraciones bastan.' },
   },
   {
-    id: 'rw05', level: 'A1', title: 'Daily life', titleEs: 'Vida diaria',
+    id: 'rw05', level: 'A2', title: 'Daily life', titleEs: 'Vida diaria',
     readings: L('r07, r12, r20'), writing: L('w10'),
     porque: 'Leer y escribir sobre compras, hábitos y viajes te da vocabulario para el small talk y practica el pasado de forma relajada.',
     antes: ['Entender textos sobre compras, hábitos y viajes.', 'Escribir sobre tu fin de semana en pasado.'],

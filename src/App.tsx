@@ -21,7 +21,7 @@ const moduleOfHash = (h: string) => {
   return p[0] === 'm' ? p[1] : p[0] === 'practice' ? PRACTICE_MODULE[p[1]] : undefined
 }
 
-const SHORT: Record<string, string> = { grammar: 'Grammar', vocabulary: 'Vocabulary', listening: 'Listening', speaking: 'Speaking', readwrite: 'Reading & Writing', da: 'Data English' }
+const SHORT: Record<string, string> = { grammar: 'Grammar', vocabulary: 'Vocabulary', listening: 'Listening', speaking: 'Speaking', readwrite: 'Reading & Writing', da: 'Professional' }
 
 /** Menú de escritorio, como en la web de datos: Inicio, un enlace por módulo, Mis errores y Progreso. */
 const TOPNAV: { href: string; label: string; match: (h: string) => boolean }[] = [

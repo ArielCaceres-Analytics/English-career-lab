@@ -53,7 +53,7 @@ describe('contenido de la fase 1', () => {
 
   it('tiene 90 frases de Data Analyst, 20 role-plays y 20 preguntas de entrevista', () => {
     expect(daPhrases.length).toBeGreaterThanOrEqual(89)
-    expect(speakingTasks).toHaveLength(20)
+    expect(speakingTasks).toHaveLength(21)
     for (const s of speakingTasks) {
       expect(s.turns.length, s.id).toBeGreaterThanOrEqual(3)
       expect(s.turns.every((t) => t.model), s.id).toBe(true)

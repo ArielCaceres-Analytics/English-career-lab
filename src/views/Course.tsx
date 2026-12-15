@@ -11,6 +11,7 @@ import {
   levelOf,
   moduleById,
   MODULES,
+  modulesOf,
   moduleSummary,
   pendingConfirmations,
   RULES,
@@ -19,6 +20,7 @@ import {
   topicProgress,
   topicRecord,
   topicState,
+  TRACKS,
   videoSearchUrl,
   type LevelKey,
   type Module,
@@ -184,10 +186,26 @@ export function HomeView() {
 }
 
 function ModuleGrid() {
+  return (
+    <>
+      {TRACKS.map((tr) => (
+        <section key={tr.id} className={`track track-${tr.id}`}>
+          <h2 className="track-title">
+            {tr.name} <span className="es-inline">· {tr.es}</span>
+          </h2>
+          <p className="muted small">{tr.desc}</p>
+          <ModuleCards list={modulesOf(tr.id)} />
+        </section>
+      ))}
+    </>
+  )
+}
+
+function ModuleCards({ list }: { list: Module[] }) {
   const { profile, attempts } = useStore()
   return (
     <div className="mod-grid">
-      {MODULES.map((m) => {
+      {list.map((m) => {
         if (!m.topics.length)
           return (
             <a key={m.id} className={`card mod-card sk-${m.sk}`} href={`#/m/${m.id}`}>
@@ -238,7 +256,7 @@ export function ModulesView() {
     <div>
       <Crumbs items={[['Inicio', '#/'], ['Módulos']]} />
       <h1>Módulos</h1>
-      <p className="muted">Seis módulos. Cada uno tiene su sílabo y sus temas; ninguno bloquea a otro.</p>
+      <p className="muted">General English es el recorrido principal (cinco módulos) y Professional English la especialización. Cada módulo tiene su sílabo y sus temas; ninguno bloquea a otro.</p>
       <ModuleGrid />
     </div>
   )
@@ -282,11 +300,14 @@ export function ModuleView({ m }: { m: Module }) {
         </div>
       )}
       <div className="ruta">
-        {m.topics.map((t) => {
+        {m.topics.map((t, i) => {
           const p = topicProgress(t, attempts)
           const s = topicState(t, profile, attempts)
+          const newBlock = t.block && t.block !== m.topics[i - 1]?.block
           return (
-            <div key={t.id} className="ruta-item">
+            <div key={t.id} className="ruta-item-wrap">
+            {newBlock && <h2 className="block-title">{t.block}</h2>}
+            <div className="ruta-item">
               <Anillo pct={p.pct} label={`${p.done}/${p.total}`} ok={s === 'confirmado'} />
               <a className="card tarjeta" href={topicHref(t)}>
                 <div className="ruta-num">
@@ -307,6 +328,7 @@ export function ModuleView({ m }: { m: Module }) {
                   <span className="lv">🏁 {topicRecord(profile, t.id).tests.length ? `${topicRecord(profile, t.id).tests.length} prueba(s)` : 'Sin prueba'}</span>
                 </div>
               </a>
+            </div>
             </div>
           )
         })}
@@ -412,8 +434,7 @@ function GrammarWords({ t }: { t: Topic }) {
     })
   const knownCount = fresh.filter((w) => known.has(w.base)).length
   const toReview = fresh.filter((w) => !known.has(w.base) && !cards.has(w.entry.id))
-  const vocab = MODULES.find((m) => m.id === 'vocabulary')
-  const related = (vocab?.topics ?? [])
+  const related = MODULES.flatMap((m) => m.topics.filter((v) => v.words?.length))
     .map((v) => ({ v, n: fresh.filter((w) => v.words?.some((x) => x.id === w.entry.id)).length }))
     .filter((x) => x.n >= 3)
     .sort((a, b) => b.n - a.n)

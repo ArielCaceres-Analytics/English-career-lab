@@ -548,3 +548,11 @@ table.mini th { font-size: 0.78rem; color: var(--muted); text-transform: upperca
 .words-help-list { list-style: none; padding: 0.5rem 0.7rem; margin: 0.4rem 0 0; border: 1px solid var(--line); border-radius: 12px; display: grid; gap: 0.35rem; }
 .option-row { display: flex; gap: 0.4rem; align-items: center; }
 .option-row .option { flex: 1; }
+
+/* Recorridos General English / Professional English */
+.track { margin-bottom: 0.6rem; }
+.track-title { margin: 1.2rem 0 0.2rem; font-size: 1.25rem; }
+.track-professional .track-title { color: var(--muted, inherit); }
+.ruta-item-wrap { display: flex; flex-direction: column; gap: 0.5rem; }
+.block-title { margin: 0.8rem 0 0.1rem; font-size: 1.1rem; }
+.track-bars .bar-row span:first-child { min-width: 9rem; }

@@ -2,6 +2,7 @@ import { createContext, useCallback, useContext, useEffect, useMemo, useRef, use
 import type { Attempt, Card, DayLog, Profile, StepKey, TopicRecord, WeekendStepKey } from './types'
 import * as db from './lib/db'
 import { addDays, today } from './lib/normalize'
+import { exerciseById } from './content'
 import { newCard, review, type Grade } from './lib/srs'
 import { DEFAULT_RATE, setSpeechPrefs } from './lib/speech'
 import { enviarAJarvisLuego } from './lib/jarvis'
@@ -108,7 +109,10 @@ export function StoreProvider({ children }: { children: ReactNode }) {
       const errorCards: Card[] = []
       for (const a of list) {
         if (a.source === 'diagnostic' || a.source === 'review') continue
-        if (a.skill === 'vocabulary' || a.skill === 'speaking' || a.skill === 'writing') continue
+        // Los ejercicios de los temas (de cualquier módulo) siempre vuelven si los fallas.
+        // Fuera de los temas, vocabulario, habla y escritura tienen su propio repaso.
+        const topicExercise = !!exerciseById[a.itemId]
+        if (!topicExercise && (a.skill === 'vocabulary' || a.skill === 'speaking' || a.skill === 'writing')) continue
         if (!a.correct) {
           const id = `err:${a.itemId}`
           errorCards.push({ ...newCard(id, 'error', d), due: addDays(d, 1) })

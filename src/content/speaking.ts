@@ -183,6 +183,17 @@ export const speakingSrc = `
 = I analyzed sales data and built weekly dashboards for the sales and finance teams.
 > What are you going to focus on this week?
 = This week I'm going to learn your data model and meet the team.
+
+## s21 | What do you like? | ¿Qué te gusta? | A1
+@ Conoces a alguien en una reunión de amigos y hablan de sus gustos.
+> Do you like music?
+= Yes, I love music. I listen to music every day.
+> What kind of food do you like?
+= I like Peruvian food. My favorite dish is ceviche.
+> Do you like sports?
+= Yes, I like soccer, but I don't like running.
+> What do you do on Sundays?
+= I usually visit my family and watch a movie.
 `
 // Preguntas de entrevista: pregunta | español | modelo A2 | modelo B1 | consejo
 export const interviewSrc = `
