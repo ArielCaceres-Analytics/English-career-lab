@@ -21,7 +21,7 @@ reach out | v. | contactar | Feel free to reach out.
 cut | v. | cortar, recortar | They cut the budget.
 pick | v. | escoger, recoger | Pick a date.
 carry | v. | llevar, cargar | I carry my laptop every day.
-draw | v. | dibujar; sacar (conclusión) | Draw a conclusion from the data.
+draw | v. | dibujar; sacar (conclusión) | My daughter loves to draw.
 drive | v. | manejar | I drive to work.
 fly | v. | volar | I fly to Miami next week.
 join | v. | unirse; unir | Join the call. Join the tables.
@@ -42,7 +42,7 @@ spend time | v. | pasar tiempo | I spend time with my family.
 suppose | v. | suponer | I suppose you are right.
 teach | v. | enseñar | She teaches English.
 touch | v. | tocar | Don't touch the server.
-wear | v. | usar (ropa) | I wear a shirt to interviews.
+wear | v. | usar (ropa) | I wear a uniform at school.
 wish | v./n. | desear; deseo | Best wishes.
 worry | v. | preocuparse | Don't worry.
 accept | v. | aceptar | I accept the offer.
@@ -99,7 +99,7 @@ update | v./n. | actualizar; actualización | Update the dashboard.
 upload | v. | subir (archivo) | Upload the file.
 download | v. | descargar | Download the report.
 log in | v. | iniciar sesión | Log in to the system.
-quick | adj. | rápido | Quick question.
+quick | adj. | rápido | A quick lunch.
 slowly | adv. | despacio | Please speak slowly.
 quickly | adv. | rápidamente | I learn quickly.
 carefully | adv. | con cuidado | Read it carefully.
@@ -118,7 +118,7 @@ along | prep. | a lo largo de | Along the way.
 behind | prep. | detrás de | We are behind schedule.
 below | prep. | debajo de, por debajo | Below average.
 above | prep. | encima de, por encima | Above average.
-near | prep. | cerca de | Near the office.
+near | prep. | cerca de | My school is near my house.
 outside | adv. | afuera | It's cold outside.
 inside | adv. | adentro | Stay inside.
 toward | prep. | hacia | A step toward my goal.
@@ -136,7 +136,7 @@ air | n. | aire | Fresh air.
 animal | n. | animal | My favorite animal is the dog.
 dog | n. | perro | I have a dog.
 art | n. | arte | I like modern art.
-bag | n. | bolsa, mochila | My laptop is in my bag.
+bag | n. | bolsa, mochila | My keys are in my bag.
 bed | n. | cama | I go to bed at eleven.
 bit | n. | poco (a bit) | I'm a bit tired.
 blood | n. | sangre | Blood test.
@@ -216,7 +216,7 @@ thought | n. | pensamiento | Any thoughts?
 top | n./adj. | parte superior; principal | Top 10 products.
 town | n. | pueblo, ciudad pequeña | A small town.
 trade | n. | comercio | International trade.
-trip | n. | viaje | A business trip.
+trip | n. | viaje | A trip to Cusco.
 trouble | n. | problema | I have trouble with the formula.
 truth | n. | verdad | Tell me the truth.
 unit | n. | unidad | Units sold.
@@ -230,7 +230,7 @@ north | n. | norte | North region.
 south | n. | sur | South America.
 yard | n. | patio; yarda | A big yard.
 able to | adj. | capaz de | I'm able to start next week.
-available | adj. | disponible | Are you available on Monday?
+available | adj. | disponible | Is this table available?
 basic | adj. | básico | Basic English.
 certain | adj. | cierto, seguro | I'm certain.
 common | adj. | común | A common mistake.
@@ -247,7 +247,7 @@ fine | adj. | bien | I'm fine, thanks.
 foreign | adj. | extranjero | A foreign company.
 general | adj. | general | General information.
 global | adj. | global | A global company.
-huge | adj. | enorme | A huge dataset.
+huge | adj. | enorme | Their house is huge.
 human | adj. | humano | Human error.
 international | adj. | internacional | International clients.
 key point | n. | punto clave | That is the key point.
@@ -265,7 +265,7 @@ negative | adj. | negativo | Negative growth.
 previous | adj. | anterior | The previous month.
 private | adj. | privado | Private data.
 recent | adj. | reciente | Recent changes.
-short | adj. | corto | A short meeting.
+short | adj. | corto | She has short hair.
 similar | adj. | similar | Similar results.
 single | adj. | único, soltero | A single file.
 social | adj. | social | Social media.

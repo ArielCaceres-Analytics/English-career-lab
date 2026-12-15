@@ -125,4 +125,123 @@ smoke | v. | fumar | You mustn't smoke here.
 belt | n. | cinturón | Wear your seat belt.
 hurry | v. | apurarse | We don't have to hurry.
 fever | n. | fiebre | You have a fever.
+hi | interj. | hola (informal) | Hi, I'm Ana.
+bye | interj. | chau | Bye, see you tomorrow!
+thank you | expr. | gracias | Thank you very much.
+thanks | expr. | gracias (informal) | Thanks for your help.
+excuse me | expr. | disculpe, permiso | Excuse me, where is the bathroom?
+nice to meet you | expr. | mucho gusto | Nice to meet you, Ana.
+how are you | expr. | ¿cómo estás? | Hi, Carlos! How are you?
+nationality | n. | nacionalidad | What is your nationality?
+Peru | n. | Perú | I live in Peru.
+Peruvian | adj./n. | peruano | I am Peruvian.
+Mexico | n. | México | Mexico is a big country.
+Mexican | adj./n. | mexicano | I love Mexican food.
+United States | n. | Estados Unidos | My cousin lives in the United States.
+American | adj./n. | estadounidense | My teacher is American.
+Spain | n. | España | Madrid is in Spain.
+Brazil | n. | Brasil | Brazil is very big.
+Brazilian | adj./n. | brasileño | She is Brazilian.
+Colombia | n. | Colombia | Bogota is in Colombia.
+Colombian | adj./n. | colombiano | My neighbor is Colombian.
+Chile | n. | Chile | Chile is next to Peru.
+Argentina | n. | Argentina | Buenos Aires is in Argentina.
+Canada | n. | Canadá | It's very cold in Canada.
+England | n. | Inglaterra | London is in England.
+British | adj./n. | británico | He is British. He's from London.
+France | n. | Francia | Paris is in France.
+French | adj./n. | francés | She speaks French.
+Japan | n. | Japón | Tokyo is in Japan.
+Japanese | adj./n. | japonés | I like Japanese food.
+fourteen | num. | catorce | My son is fourteen.
+sixteen | num. | dieciséis | She is sixteen years old.
+seventeen | num. | diecisiete | Bus number seventeen.
+eighteen | num. | dieciocho | I am eighteen years old.
+nineteen | num. | diecinueve | My sister is nineteen.
+forty | num. | cuarenta | My dad is forty.
+sixty | num. | sesenta | One hour has sixty minutes.
+seventy | num. | setenta | My grandfather is seventy.
+eighty | num. | ochenta | It costs eighty soles.
+ninety | num. | noventa | My grandmother is ninety.
+phone number | n. | número de teléfono | My phone number is 987 654 321.
+lawyer | n. | abogado | My aunt is a lawyer.
+police officer | n. | policía | The police officer is very kind.
+waiter | n. | mesero, mozo | The waiter brings the menu.
+driver | n. | conductor, chofer | The bus driver is very nice.
+farmer | n. | agricultor | My grandfather is a farmer.
+artist | n. | artista | She is an artist. She paints.
+shop assistant | n. | vendedor de tienda | The shop assistant is very helpful.
+businessman | n. | hombre de negocios | My uncle is a businessman.
+housewife | n. | ama de casa | My mother is a housewife.
+chef | n. | chef, cocinero | He is a chef in a restaurant.
+grandfather | n. | abuelo | My grandfather lives in Cusco.
+aunt | n. | tía | My aunt has two kids.
+take a shower | v. | ducharse | I take a shower in the morning.
+get dressed | v. | vestirse | I get dressed after breakfast.
+have breakfast | v. | tomar desayuno | We have breakfast together.
+go to work | v. | ir al trabajo | I go to work by bus.
+go to school | v. | ir al colegio | My kids go to school at eight.
+go home | v. | ir a casa | I go home at six.
+watch TV | v. | ver televisión | We watch TV after dinner.
+relax | v. | relajarse, descansar | I relax on Sundays.
+go to bed | v. | acostarse | My kids go to bed at nine.
+every day | adv. | todos los días | I walk my dog every day.
+juice | n. | jugo | An orange juice, please.
+cheese | n. | queso | A cheese sandwich.
+banana | n. | plátano | I eat a banana every morning.
+potato | n. | papa | This potato is very big.
+green | adj. | verde | The park is very green.
+yellow | adj. | amarillo | A yellow taxi.
+white | adj. | blanco | White socks.
+orange | adj./n. | naranja (color y fruta) | An orange T-shirt.
+brown | adj. | marrón | My dog is brown.
+pink | adj. | rosado | She has a pink bag.
+gray | adj. | gris | The sky is gray today.
+T-shirt | n. | polo, camiseta | I wear a T-shirt at home.
+pants | n. | pantalón | Black pants.
+jeans | n. | jean | I wear jeans on weekends.
+skirt | n. | falda | A long skirt.
+hat | n. | sombrero, gorro | Take a hat. It's sunny.
+socks | n. | medias | My socks are under the bed.
+living room | n. | sala | We watch TV in the living room.
+shower | n. | ducha | The shower is in the bathroom.
+lamp | n. | lámpara | There is a lamp next to my bed.
+stairs | n. | escaleras | The stairs are on the left.
+wallet | n. | billetera | My money is in my wallet.
+glasses | n. | lentes, anteojos | I can't read without my glasses.
+watch (clock) | n. | reloj de pulsera | I don't have a watch.
+pencil | n. | lápiz | Can I use your pencil?
+notebook | n. | cuaderno | Write the words in your notebook.
+toothbrush | n. | cepillo de dientes | My toothbrush is in the bathroom.
+headphones | n. | audífonos | I listen to music with my headphones.
+museum | n. | museo | The museum is closed on Mondays.
+library | n. | biblioteca | I study at the library.
+square | n. | plaza | The main square is beautiful.
+next to | prep. | al lado de | The bank is next to the park.
+opposite | prep. | frente a | The pharmacy is opposite the bank.
+credit card | n. | tarjeta de crédito | Can I pay by credit card?
+sale | n. | oferta, venta | These shoes are on sale.
+try on | v. | probarse (ropa) | Can I try on this jacket?
+how much | expr. | cuánto | How much is this shirt?
+receipt | n. | boleta, recibo | Here is your receipt.
+sol | n. | sol (moneda de Perú) | It costs one sol.
+hobby | n. | pasatiempo | My hobby is painting.
+free time | n. | tiempo libre | What do you do in your free time?
+basketball | n. | básquet | We play basketball on Fridays.
+tennis | n. | tenis | Do you play tennis?
+sing | v. | cantar | I sing in the shower.
+paint | v. | pintar | My aunt loves to paint.
+plane | n. | avión | The plane leaves at ten.
+flight | n. | vuelo | The flight to Cusco is one hour.
+suitcase | n. | maleta | My suitcase is very heavy.
+bus stop | n. | paradero | The bus stop is next to the bank.
+double | adj. | doble | A double room, please.
+dozen | n. | docena | A dozen eggs, please.
+retired | adj. | jubilado | My grandfather is retired.
+kilo | n. | kilo | A kilo of rice, please.
+gram | n. | gramo | The bag weighs 500 grams.
+liter | n. | litro | A liter of milk.
+meter | n. | metro | The pool is 25 meters long.
+kilometer | n. | kilómetro | My house is two kilometers from here.
+centimeter | n. | centímetro | I am 170 centimeters tall.
 `

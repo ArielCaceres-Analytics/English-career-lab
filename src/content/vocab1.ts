@@ -35,7 +35,7 @@ go | v. | ir | I go to the office on Mondays.
 so | adv./conj. | así que, tan | It was late, so I went home.
 all | det. | todo, todos | All the files are here.
 if | conj. | si (condición) | Call me if you have questions.
-one | num. | uno | I have one question.
+one | num. | uno | I have one brother.
 would | v. aux. | (condicional) | I would like a coffee.
 about | prep. | sobre, acerca de | The meeting is about sales.
 can | v. aux. | poder | I can speak a little English.
@@ -57,10 +57,10 @@ some | det. | algo de, algunos | I have some questions.
 other | adj. | otro | The other file is old.
 out | adv. | fuera | He is out of the office.
 good | adj. | bueno | That is a good question.
-people | n. | gente, personas | Many people use Excel.
-year | n. | año | I started last year.
+people | n. | gente, personas | Many people live in Lima.
+year | n. | año | This year I'm learning English.
 take | v. | tomar, llevar | It takes ten minutes.
-no | det. | ningún, no | There is no data.
+no | det. | ningún, no | There is no bread.
 well | adv. | bien | You did it well.
 because | conj. | porque | I study because I want a new job.
 very | adv. | muy | It is very important.
@@ -79,7 +79,7 @@ look | v. | mirar, parecer | Look at this chart.
 want | v. | querer | I want to learn English.
 give | v. | dar | Give me five minutes.
 first | adj./adv. | primero | First, open the file.
-new | adj. | nuevo | We have a new client.
+new | adj. | nuevo | I have a new phone.
 way | n. | manera, camino | This is a better way.
 find | v. | encontrar | I can't find the file.
 over | prep. | sobre, más de | Over 50 people came.
@@ -92,10 +92,10 @@ most | adv./det. | lo más, la mayoría | Most customers are happy.
 should | v. aux. | debería | You should check it.
 need | v. | necesitar | I need help.
 much | det. | mucho | Thank you very much.
-right | adj. | correcto; derecho | You are right.
+right | adj. | correcto; derecho | Turn right at the park.
 how | adv. | cómo | How are you?
 back | adv. | de vuelta, atrás | I'll be back at three.
-mean | v. | significar, querer decir | What does "churn" mean?
+mean | v. | significar, querer decir | What does "hello" mean?
 even | adv. | incluso | It works even offline.
 may | v. aux. | poder (posibilidad) | It may rain today.
 here | adv. | aquí | The file is here.
@@ -112,10 +112,10 @@ through | prep. | a través de | We talk through Zoom.
 down | adv. | abajo | Sales went down.
 show | v. | mostrar | The chart shows the trend.
 life | n. | vida | Work-life balance is important.
-man | n. | hombre | That man is the director.
-change | v./n. | cambiar; cambio | We need to change the format.
+man | n. | hombre | That man is my uncle.
+change | v./n. | cambiar; cambio | Here is your change.
 place | n. | lugar | This is a good place to work.
-long | adj. | largo | It was a long meeting.
+long | adj. | largo | A long day.
 between | prep. | entre | The difference between A and B.
 feel | v. | sentir | I feel tired today.
 too | adv. | también; demasiado | It is too slow.
@@ -136,7 +136,7 @@ little | adj. | pequeño, poco | I speak a little English.
 help | v./n. | ayudar; ayuda | Can you help me?
 ask | v. | preguntar, pedir | Can I ask a question?
 meet | v. | reunirse, conocer | Nice to meet you.
-start | v. | empezar | Let's start the meeting.
+start | v. | empezar | The class starts at eight.
 talk | v. | hablar, conversar | Can we talk later?
 something | pron. | algo | I need something.
 put | v. | poner | Put the file here.
@@ -144,11 +144,11 @@ another | det. | otro (más) | I need another day.
 become | v. | llegar a ser, convertirse | I want to become a data analyst.
 interest | n. | interés | Thank you for your interest.
 country | n. | país | Peru is a beautiful country.
-old | adj. | viejo, antiguo | This file is old.
+old | adj. | viejo, antiguo | This car is old.
 each | det. | cada | Each row is a customer.
 school | n. | escuela, colegio | My son goes to school.
 late | adj./adv. | tarde | Sorry, I am late.
-high | adj. | alto | The cost is very high.
+high | adj. | alto | The mountains are very high.
 different | adj. | diferente | That is a different file.
 off | adv. | apagado, fuera | Turn off the computer.
 next | adj. | siguiente, próximo | See you next week.
@@ -158,7 +158,7 @@ why | adv. | por qué | Why is it late?
 while | conj. | mientras | I listen to music while I work.
 world | n. | mundo | It is a big world.
 week | n. | semana | I study five days a week.
-play | v. | jugar, tocar, reproducir | Play the audio again.
+play | v. | jugar, tocar, reproducir | The kids play in the park.
 might | v. aux. | podría (posibilidad) | It might be an error.
 must | v. aux. | deber (obligación) | You must save the file.
 home | n. | casa, hogar | I work from home.
@@ -171,7 +171,7 @@ group | n. | grupo | We work in a small group.
 case | n. | caso | In that case, call me.
 woman | n. | mujer | She is a strong woman.
 around | prep. | alrededor, aproximadamente | It costs around 50 dollars.
-book | n./v. | libro; reservar | I want to book a room.
+book | n./v. | libro; reservar | I'm reading a good book.
 family | n. | familia | My family lives in Cusco.
 seem | v. | parecer | It seems correct.
 let | v. | dejar, permitir | Let me check.
@@ -184,20 +184,20 @@ every | det. | cada, todos | I study every day.
 question | n. | pregunta | I have a question.
 during | prep. | durante | Don't call during the meeting.
 always | adv. | siempre | I always check twice.
-big | adj. | grande | It is a big dataset.
+big | adj. | grande | My house is big.
 set | v./n. | establecer; conjunto | Let's set a goal.
-small | adj. | pequeño | It is a small team.
+small | adj. | pequeño | It's a small dog.
 study | v./n. | estudiar; estudio | I study English every day.
 follow | v. | seguir | Follow the steps.
 begin | v. | comenzar | The class begins at seven.
 important | adj. | importante | This is very important.
 since | prep. | desde | I have worked here since 2022.
-run | v. | correr; ejecutar | Run the query again.
+run | v. | correr; ejecutar | I run in the park every morning.
 under | prep. | debajo de, menos de | It is under 100 dollars.
 turn | v./n. | girar; turno | It's your turn.
 few | det. | pocos | Only a few people came.
 bring | v. | traer | Bring your laptop.
-early | adj./adv. | temprano | I start early.
+early | adj./adv. | temprano | I go to bed early.
 hand | n. | mano | Raise your hand.
 state | n. | estado | He lives in the state of Texas.
 move | v. | mover, mudarse | Move the column to the left.
@@ -209,8 +209,8 @@ provide | v. | proporcionar, brindar | We provide data solutions.
 name | n. | nombre | What is your name?
 read | v. | leer | I read the news every day.
 friend | n. | amigo | He is my friend.
-month | n. | mes | I get paid every month.
-large | adj. | grande | It is a large file.
+month | n. | mes | I pay the rent every month.
+large | adj. | grande | A large pizza, please.
 business | n. | negocio | Business is good.
 without | prep. | sin | I can't work without coffee.
 information | n. | información | I need more information.
@@ -219,8 +219,8 @@ order | n./v. | pedido, orden; pedir | Sort in ascending order.
 government | n. | gobierno | The government data is public.
 word | n. | palabra | What does this word mean?
 issue | n. | problema, tema | We have an issue with the server.
-market | n. | mercado | The market is growing.
-pay | v. | pagar | How much do they pay?
+market | n. | mercado | I buy fruit at the market.
+pay | v. | pagar | Can I pay by card?
 build | v. | construir | We build dashboards.
 hold | v. | sostener, mantener | Please hold the line.
 service | n. | servicio | Customer service is important.
@@ -231,7 +231,7 @@ though | conj. | aunque | Though it's late, I'll finish it.
 yes | adv. | sí | Yes, of course.
 love | v./n. | amar, encantar; amor | I love this tool.
 increase | v./n. | aumentar; aumento | Sales increased by 10%.
-job | n. | trabajo, empleo | I want a remote job.
+job | n. | trabajo, empleo | My mom has a new job.
 plan | n./v. | plan; planear | What is the plan?
 result | n. | resultado | The results are good.
 away | adv. | lejos, fuera | She is away this week.
@@ -242,19 +242,19 @@ young | adj. | joven | He is a young analyst.
 close | v./adj. | cerrar; cercano | Close the window.
 program | n. | programa | It is a training program.
 lead | v. | liderar, llevar | She leads the data team.
-buy | v. | comprar | I want to buy a new laptop.
+buy | v. | comprar | I want to buy new shoes.
 understand | v. | entender | I don't understand.
 thank | v. | agradecer | Thank you for your help.
 far | adv. | lejos | Is it far from here?
 today | adv. | hoy | Today is a good day.
-hour | n. | hora | The meeting is one hour long.
+hour | n. | hora | The class is one hour long.
 student | n. | estudiante | I am an English student.
 face | n./v. | cara; enfrentar | We face many challenges.
 hope | v./n. | esperar (desear); esperanza | I hope you are well.
 idea | n. | idea | That is a great idea.
-cost | n./v. | costo; costar | What is the total cost?
+cost | n./v. | costo; costar | How much does it cost?
 less | adv./det. | menos | It takes less time.
-room | n. | habitación, sala | The meeting room is free.
+room | n. | habitación, sala | My room is small.
 until | prep. | hasta | I work until six.
 reason | n. | razón | What is the reason?
 form | n. | formulario, forma | Fill out the form.
@@ -289,17 +289,17 @@ within | prep. | dentro de | Within two days.
 process | n./v. | proceso; procesar | The process takes one hour.
 public | adj. | público | It is public data.
 often | adv. | a menudo | I often work late.
-train | v./n. | entrenar, capacitar; tren | They train new employees.
+train | v./n. | tren; entrenar | The train to Cusco is slow.
 possible | adj. | posible | Is it possible?
 actually | adv. | en realidad | Actually, it is correct.
 rather | adv. | más bien, bastante | I would rather work from home.
 view | n./v. | vista; ver | Change to table view.
 together | adv. | juntos | Let's work together.
 consider | v. | considerar | Consider all the options.
-price | n. | precio | The price went up.
+price | n. | precio | The price is ten soles.
 parent | n. | padre o madre | My parents live in Arequipa.
 hard | adj./adv. | difícil; duro | English is hard but fun.
-party | n. | fiesta; parte | It was a great party.
+party | n. | fiesta; parte | Let's have a party!
 local | adj. | local | Local time is 9 a.m.
 control | n./v. | control; controlar | Quality control.
 already | adv. | ya | I already sent it.

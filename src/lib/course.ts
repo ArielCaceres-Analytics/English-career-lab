@@ -88,7 +88,8 @@ const courses: Record<string, GrammarCourse> = Object.fromEntries([...grammarCou
 export const TOPIC_ORDER: Record<string, string[]> = {
   // A1 primero (can sube al 6.º lugar; temas nuevos g17–g20 intercalados), luego A2 (pasado y futuro).
   grammar: ['g01', 'g02', 'g03', 'g04', 'g05', 'g11', 'g06', 'g19', 'g17', 'g07', 'g08', 'g09', 'g18', 'g10', 'g20', 'g12', 'g13', 'g14', 'g15', 'g16'],
-  vocabulary: ['v01', 'v02', 'v03', 'v04', 'v11', 'v08', 'v09', 'v10', 'v07'],
+  // A1 por situación (17 temas, en el orden de la auditoría), luego A2.
+  vocabulary: ['v13', 'v14', 'v01', 'v15', 'v04', 'v03', 'v02', 'v16', 'v11', 'v17', 'v18', 'v19', 'v10', 'v20', 'v21', 'v08', 'v09', 'v22', 'v23', 'v07'],
   listening: ['l01', 'l02', 'l03', 'l04', 'l05', 'l06', 'l07', 'l08'],
   speaking: ['sp01', 'sp02', 'sp03', 'sp04', 'sp05', 'sp06'],
   readwrite: ['rw01', 'rw03', 'rw05', 'rw02', 'rw04', 'rw06', 'rw07'],
@@ -161,7 +162,7 @@ export const MODULES: Module[] = [
     es: 'Vocabulario',
     icon: 'vocabulary',
     sk: 'vocabulary',
-    intro: `${vocabulary.length} temas con las palabras de la vida diaria, agrupadas por situación: números, fechas, horarios, familia, comida y rutina, adjetivos, emociones, la ciudad y la comunicación. Las palabras de oficina y de empleo están en Professional English. Cada tema tiene fichas, ejercicios en 3 niveles, una prueba de dominio y un botón para pasar sus palabras a tu repaso con tarjetas. El resto de las ${vocabOrder.length.toLocaleString('en-US')} palabras sigue en el Vocabulary Trainer.`,
+    intro: `${vocabulary.length} temas con las palabras de la vida diaria, agrupadas por situación: primero 17 temas A1 (saludos, países, números, profesiones, familia, horarios, rutina, comida, ropa, la casa, objetos, la ciudad, compras, pasatiempos, adjetivos y emociones) y luego 3 temas A2 (transporte, números grandes y comunicación). Las palabras de oficina y de empleo están en Professional English. Cada tema tiene fichas, ejercicios en 3 niveles, una prueba de dominio y un botón para pasar sus palabras a tu repaso con tarjetas. El resto de las ${vocabOrder.length.toLocaleString('en-US')} palabras sigue en el Vocabulary Trainer.`,
     topics: vocabulary,
     links: [
       { href: '#/practice/vocab', label: 'Vocabulary Trainer (todas las palabras)' },
