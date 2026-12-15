@@ -224,6 +224,7 @@ export const MODULES: Module[] = [
     intro: 'La especialización, en tres bloques. Workplace English: las palabras de la oficina, del trabajo diario y del empleo. Work Communication: escuchar, hablar, leer y escribir en el trabajo (la oficina, trabajo remoto, reuniones, correos, tu experiencia). Data Analyst English: presentarte como analista, datos y limpieza, SQL, Excel y Power BI, métricas, estadística, gráficos, presentar hallazgos, reuniones, la entrevista, pedir acceso a datos, explicar tu proceso, explicar errores o retrasos, negociar plazos y presentar tu portafolio. Complementa al inglés general y no cuenta para tu nivel general.',
     topics: professional,
     links: [
+      { href: '#/ruta/simulacro/pro', label: '🎯 Simulacro de Professional English (40 preguntas)' },
       { href: '#/practice/da', label: 'Todas las frases y términos' },
       { href: '#/practice/interview', label: 'Simulador de entrevista' },
     ],

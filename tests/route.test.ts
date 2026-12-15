@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest'
 import { ROUTE } from '../src/content/route'
 import { MODULES, modulesOf, topicByIdCourse } from '../src/lib/course'
 import { scoreDiagnostic } from '../src/lib/diagnostic'
-import { buildMock, buildUnitEval, currentUnit, missingPrereqs, MOCK, mockVerdict, UNIT_EVAL, unitSummary } from '../src/lib/route'
+import { buildMock, buildUnitEval, currentUnit, missingPrereqs, MOCK, mockHref, mockVerdict, PRO_MOCK, UNIT_EVAL, unitSummary } from '../src/lib/route'
 import type { Profile } from '../src/types'
 
 const profile = (topics: Profile['topics'] = {}): Profile => ({ startDate: '2026-12-01', newWordsPerDay: 15, rate: 0.9, lessons: {}, weekends: {}, introducedWords: 0, topics })
@@ -74,6 +74,14 @@ describe('Ruta de aprendizaje A1, A2 y B1', () => {
     const noListening = mockVerdict(q, q.map((x) => x.skill !== 'listening'))
     expect(noListening.ok / noListening.total).toBeGreaterThanOrEqual(MOCK.pass)
     expect(noListening.ready).toBe(false)
+  })
+
+  it('el simulacro de Professional English usa solo temas de Professional English y respeta sus cuotas', () => {
+    const m = buildMock('PRO')
+    for (const [s, n] of Object.entries(PRO_MOCK.quota)) expect(m.filter((x) => x.skill === s).length, s).toBe(n)
+    expect(m.every((x) => x.topic.moduleId === 'da')).toBe(true)
+    expect(new Set(m.map((x) => x.exercise.id)).size).toBe(m.length)
+    expect(mockHref('PRO')).toBe('#/ruta/simulacro/pro')
   })
 
   it('el diagnóstico recomienda la primera unidad con errores (A1 → A2 → B1)', () => {

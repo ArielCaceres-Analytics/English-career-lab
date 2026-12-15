@@ -3,10 +3,10 @@ import { useMemo, useState } from 'react'
 import { ExerciseRunner } from '../components/Exercise'
 import { Progress } from '../components/ui'
 import { STATE_INFO, topicRecord, topicState, type Topic } from '../lib/course'
-import { buildMock, buildUnitEval, currentUnit, MOCK, MOCK_LEVELS, mockHref, mockId, mockVerdict, nextLevel, ROUTE, UNIT_EVAL, unitEvalId, unitLabel, unitSummary, type QuizItem } from '../lib/route'
+import { buildMock, buildUnitEval, currentUnit, MOCK, MOCK_LEVELS, mockHref, mockId, mockQuota, type MockKind, mockVerdict, nextLevel, ROUTE, UNIT_EVAL, unitEvalId, unitLabel, unitSummary, type QuizItem } from '../lib/route'
 import { unitById, type RouteUnit } from '../content/route'
 import { useStore, useStudyTimer } from '../store'
-import { SKILL_ES, type Level, type Skill } from '../types'
+import { SKILL_ES, type Skill } from '../types'
 
 const topicHref = (t: Topic) => `#/m/${t.moduleId}/${t.id}`
 const MOD_SHORT: Record<string, string> = { grammar: 'Grammar', vocabulary: 'Vocabulary', listening: 'Listening', speaking: 'Speaking', readwrite: 'Reading & Writing', da: 'Professional' }
@@ -48,20 +48,27 @@ export function RouteView() {
           <MockCard level={level} />
         </div>
       ))}
+      <h2>Professional English</h2>
+      <MockCard level="PRO" />
     </div>
   )
 }
 
-function MockCard({ level }: { level: Level }) {
+const mockName = (k: MockKind) => (k === 'PRO' ? 'Professional English' : k)
+const quotaTotal = (k: MockKind) => Object.values(mockQuota(k)).reduce((a, b) => a + (b ?? 0), 0)
+
+function MockCard({ level }: { level: MockKind }) {
   const { profile } = useStore()
   const mock = topicRecord(profile, mockId(level)).tests.at(-1)
   return (
     <div className="card">
       <div className="cta-row">
         <div>
-          <h3>🎯 Simulacro {level}</h3>
+          <h3>🎯 Simulacro {mockName(level)}</h3>
           <p className="muted small">
-            {Object.values(MOCK.quota).reduce((a, b) => a + (b ?? 0), 0)} preguntas de gramática, vocabulario, audio y lectura de toda la Ruta {level}, sin pistas. Te dice si estás preparado para pasar a {nextLevel(level)} en esta plataforma.
+            {level === 'PRO'
+              ? `${quotaTotal(level)} preguntas de palabras de trabajo y de datos, audio, conversación y lectura de todo Professional English, sin pistas. Es aparte de tu nivel general.`
+              : `${quotaTotal(level)} preguntas de gramática, vocabulario, audio y lectura de toda la Ruta ${level}, sin pistas. Te dice si estás preparado para pasar a ${nextLevel(level)} en esta plataforma.`}
             {mock && ` Último intento (${mock.date}): ${mock.ok}/${mock.total}${mock.passed ? ' ✅' : ''}.`}
           </p>
         </div>
@@ -234,7 +241,7 @@ export function UnitEvalView({ id }: { id: string }) {
   )
 }
 
-export function MockView({ level }: { level: Level }) {
+export function MockView({ kind: level }: { kind: MockKind }) {
   const { saveTest, profile } = useStore()
   useStudyTimer()
   const [stage, setStage] = useState<'intro' | 'test' | 'result'>('intro')
@@ -245,20 +252,20 @@ export function MockView({ level }: { level: Level }) {
   return (
     <div className="narrow">
       <p className="crumbs">
-        <a href="#/ruta">Ruta</a> › Simulacro {level}
+        <a href="#/ruta">Ruta</a> › Simulacro {mockName(level)}
       </p>
-      <h1>Simulacro {level}</h1>
+      <h1>Simulacro {mockName(level)}</h1>
       {stage === 'intro' && (
         <div className="card">
           <p>
-            {items.length} preguntas de inglés general, sin pistas, de todos los temas de la Ruta {level}:{' '}
-            {(Object.entries(MOCK.quota) as [Skill, number][]).map(([s, n]) => `${SKILL_ES[s].toLowerCase()} (${n})`).join(', ')}. Unos 25 minutos.
+            {items.length} preguntas {level === 'PRO' ? 'de inglés de trabajo y de datos, sin pistas, de todos los temas de Professional English' : `de inglés general, sin pistas, de todos los temas de la Ruta ${level}`}:{' '}
+            {(Object.entries(mockQuota(level)) as [Skill, number][]).map(([s, n]) => `${SKILL_ES[s].toLowerCase()} (${n})`).join(', ')}. Unos 25 minutos.
           </p>
           <p>
-            Para estar <b>preparado para {nextLevel(level)} en esta plataforma</b> necesitas {Math.round(MOCK.pass * 100)} % en total y al menos {Math.round(MOCK.passSkill * 100)} % en cada habilidad.
+            Para {level === 'PRO' ? <b>aprobarlo</b> : <b>estar preparado para {nextLevel(level)} en esta plataforma</b>} necesitas {Math.round(MOCK.pass * 100)} % en total y al menos {Math.round(MOCK.passSkill * 100)} % en cada habilidad.
           </p>
           <p className="warn-box">
-            Es una práctica, no un examen oficial: no dice qué nivel MCER tienes ni a qué ciclo del Británico entrarías. Habla y escritura no se puntúan aquí; practícalas en Speaking y Reading &amp; Writing.
+            Es una práctica, no un examen oficial: no dice qué nivel MCER tienes ni a qué ciclo del Británico entrarías. {level === 'PRO' ? 'La conversación se evalúa eligiendo o escribiendo la respuesta modelo; la escritura libre no se puntúa aquí.' : 'Habla y escritura no se puntúan aquí; practícalas en Speaking y Reading & Writing.'}
           </p>
           {prev.length > 0 && (
             <p className="muted small">
@@ -291,7 +298,7 @@ export function MockView({ level }: { level: Level }) {
             <b>
               {res.ok} de {res.total}
             </b>
-            {res.ready ? ` · 🎉 Preparado para ${nextLevel(level)} en esta plataforma.` : ' · Aún no: refuerza las habilidades marcadas y repite el simulacro con otras preguntas.'}
+            {res.ready ? (level === 'PRO' ? ' · 🎉 Aprobado: tu inglés de trabajo va bien en esta plataforma.' : ` · 🎉 Preparado para ${nextLevel(level)} en esta plataforma.`) : ' · Aún no: refuerza las habilidades marcadas y repite el simulacro con otras preguntas.'}
           </div>
           {Object.entries(res.bySkill).map(([s, v]) => (
             <div key={s} className="bar-row">
