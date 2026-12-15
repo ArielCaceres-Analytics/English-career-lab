@@ -341,4 +341,44 @@ anniversary | n. | aniversario | Today is my parents' anniversary.
 celebrate | v. | celebrar | We celebrated her birthday at home.
 gift | n. | regalo | I bought a gift for my best friend.
 best friend | n. | mejor amigo | Lucía is my best friend.
+hair | n. | pelo, cabello | She has long black hair.
+wake | v. | despertarse (wake up) | I wake up at six every day.
+tree | n. | árbol | There is a big tree in our garden.
+shy | adj. | tímido | He was very shy as a child.
+lock | v./n. | cerrar con llave; cerradura | Don't forget to lock the door.
+chess | n. | ajedrez | My grandfather taught me to play chess.
+fried | adj. | frito | I try not to eat fried food.
+heat | v./n. | calentar; calor | Heat the soup for two minutes.
+boil | v. | hervir | Water boils at 100 degrees.
+lottery | n. | lotería | What would you do if you won the lottery?
+unless | conj. | a menos que | I won't go unless you come with me.
+mix | v. | mezclar | Mix the flour and the eggs.
+ice | n. | hielo | Can I have some ice in my drink?
+melt | v. | derretirse | Ice melts in the sun.
+tomato | n. | tomate | I need two tomatoes for the salad.
+picnic | n. | pícnic | Let's have a picnic in the park.
+ghost | n. | fantasma | Do you believe in ghosts?
+pot | n. | olla | Put the rice in the pot.
+fog | n. | neblina | There is a lot of fog in Lima in winter.
+noise | n. | ruido | I couldn't sleep because of the noise.
+century | n. | siglo | The church is from the 16th century.
+thief | n. | ladrón | The police caught the thief.
+catch | v. | atrapar; tomar (un bus) | The police caught the thief.
+steal | v. | robar | Someone stole my phone on the bus.
+pyramid | n. | pirámide | There are old pyramids near Lima.
+repair | v. | reparar | They repaired our car in one day.
+winner | n. | ganador | The winner gets a free trip.
+announce | v. | anunciar | They announced the winners on TV.
+bridge | n. | puente | The bridge was built in 1990.
+author | n. | autor | Vargas Llosa is a famous Peruvian author.
+castle | n. | castillo | We visited an old castle in Spain.
+anyone | pron. | alguien (en preguntas); nadie (en negativo) | Does anyone have a pen?
+machine | n. | máquina | The washing machine is broken.
+pilot | n. | piloto | My uncle is a pilot.
+race | n. | carrera (competencia) | She won the race.
+horror | n. | terror (horror movie) | I don't like horror movies.
+asleep | adj. | dormido | The baby is asleep.
+foot | n. | pie (plural: feet) | My feet hurt after the walk.
+impossible | adj. | imposible | It's impossible to finish this today.
+cry | v. | llorar | The baby is crying.
 `

@@ -9,13 +9,14 @@ const profile = (topics: Profile['topics'] = {}): Profile => ({ startDate: '2026
 const att = (itemId: string, correct: boolean): Attempt => ({ ts: 1, date: '2026-12-10', skill: 'grammar', itemId, correct, source: 'practice' })
 
 describe('módulo Grammar', () => {
-  it('tiene 24 temas numerados del 1 al 24: primero A1 (can en el 6.º lugar), luego A2', () => {
-    expect(grammar.topics.map((t) => t.n)).toEqual(Array.from({ length: 24 }, (_, i) => i + 1))
+  it('tiene 33 temas numerados del 1 al 33: primero A1 (can en el 6.º lugar), luego A2 y B1', () => {
+    expect(grammar.topics.map((t) => t.n)).toEqual(Array.from({ length: 33 }, (_, i) => i + 1))
     expect(grammar.topics.map((t) => t.id)).toEqual(TOPIC_ORDER.grammar)
     expect(grammar.topics[5].id).toBe('g11')
     const levels = grammar.topics.map((t) => t.level)
     expect(levels.lastIndexOf('A1')).toBeLessThan(levels.indexOf('A2'))
-    expect(new Set(grammar.topics.map((t) => t.id)).size).toBe(24)
+    expect(levels.lastIndexOf('A2')).toBeLessThan(levels.indexOf('B1'))
+    expect(new Set(grammar.topics.map((t) => t.id)).size).toBe(33)
   })
 
   it('cada tema tiene por qué importa, lista de «podrás», fichas completas, ejemplo y pista', () => {
@@ -81,6 +82,7 @@ describe('módulos Vocabulary y Professional English', () => {
     const levels = mods[0].topics.map((t) => t.level)
     expect(levels.filter((l) => l === 'A1').length).toBe(17)
     expect(levels.lastIndexOf('A1')).toBeLessThan(levels.indexOf('A2'))
+    expect(levels.lastIndexOf('A2')).toBeLessThan(levels.indexOf('B1'))
     for (const t of mods.flatMap((m) => m.topics)) {
       expect(t.fichas.length, t.id).toBeGreaterThanOrEqual(2)
       expect(t.antes.length, t.id).toBeGreaterThanOrEqual(3)

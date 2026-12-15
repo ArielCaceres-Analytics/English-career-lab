@@ -1196,4 +1196,464 @@ I saw him yesterday. | Lo vi ayer.
 Have you ever eaten octopus? | ¿Alguna vez has comido pulpo?
 No, I haven't. | No (no lo he hecho).
 My grandparents have never flown. | Mis abuelos nunca han volado.
+# g25
+I have lived in this house for ten years. | Vivo en esta casa desde hace diez años.
+She has worked at the hospital since 2019. | Ella trabaja en el hospital desde 2019.
+How long have you known Ana? | ¿Desde hace cuánto conoces a Ana?
+I've just finished my homework. Can I go out now? | Acabo de terminar mi tarea. ¿Ya puedo salir?
+Have you called your mom yet? | ¿Ya llamaste a tu mamá?
+I haven't seen that movie yet. | Todavía no he visto esa película.
+We've already bought the tickets, so don't worry. | Ya compramos las entradas, así que no te preocupes.
+I went to Cusco in 2019. | Fui a Cusco en 2019.
+They have been married for five years. | Están casados desde hace cinco años.
+He has had this car since he was twenty. | Tiene este carro desde que tenía veinte años.
+Have you finished your coffee yet? | ¿Ya terminaste tu café?
+I haven't seen him since last Christmas. | No lo veo desde la Navidad pasada.
+I have studied English for three years. | Estudio inglés desde hace tres años.
+We have lived here since 2018. | Vivimos aquí desde 2018.
+I've just eaten. I'm not hungry. Use the short form. | Acabo de comer. No tengo hambre. (Usa la forma corta.)
+Has the bus arrived yet? | ¿Ya llegó el bus?
+She's already left. You can call her later. Use the short form. | Ella ya se fue. Puedes llamarla más tarde. (Usa la forma corta.)
+How long have you had your dog? | ¿Desde hace cuánto tienes a tu perro?
+I haven't finished the book yet. | Todavía no he terminado el libro.
+My parents met in 1995. | Mis padres se conocieron en 1995.
+He has been sick since Monday. | Está enfermo desde el lunes.
+I've known Luis for a long time. Use the short form. | Conozco a Luis desde hace mucho tiempo. (Usa la forma corta.)
+I have lived in Lima for ten years. | Vivo en Lima desde hace diez años.
+She has worked here since 2020. | Ella trabaja aquí desde 2020.
+Have you finished your homework yet? | ¿Ya terminaste tu tarea?
+I have just arrived home. | Acabo de llegar a casa.
+We have already seen this movie. | Ya hemos visto esta película.
+How long have you known her? | ¿Desde hace cuánto la conoces?
+I have lived here for ten years. | Vivo aquí desde hace diez años.
+She has worked here since 2021. | Ella trabaja aquí desde 2021.
+Have you finished the report yet? | ¿Ya terminaste el informe?
+I haven't eaten lunch yet. | Todavía no he almorzado.
+I have just finished the exam. | Acabo de terminar el examen.
+How long have you lived in Arequipa? | ¿Desde hace cuánto vives en Arequipa?
+I have lived here since 2015. | Vivo aquí desde 2015.
+I have known her for five years. | La conozco desde hace cinco años.
+Have you finished yet? | ¿Ya terminaste?
+I saw him yesterday. | Lo vi ayer.
+She hasn't called me yet. | Todavía no me ha llamado.
+How long have you known him? | ¿Desde hace cuánto lo conoces?
+I've known Lucía since we were children. | Conozco a Lucía desde que éramos niños.
+We have lived here for six months. | Vivimos aquí desde hace seis meses.
+Have you done your homework yet? | ¿Ya hiciste tu tarea?
+She's just called me. Use the short form. | Ella acaba de llamarme. (Usa la forma corta.)
+How long have you lived in Lima? | ¿Desde hace cuánto vives en Lima?
+I started this job in 2022. | Empecé este trabajo en 2022.
+I have worked here since 2020. | Trabajo aquí desde 2020.
+She finished it last week. | Lo terminó la semana pasada.
+I have known him for five years. | Lo conozco desde hace cinco años.
+I have already eaten. | Ya comí.
+I haven't seen him since Monday. | No lo veo desde el lunes.
+# g26
+When I was a child, I used to play in the park every day. | Cuando era niño, jugaba en el parque todos los días.
+She used to live in Cusco, but now she lives in Lima. | Ella vivía en Cusco, pero ahora vive en Lima.
+Did you use to have long hair? | ¿Antes tenías el pelo largo?
+I didn't use to like vegetables, but now I love them. | Antes no me gustaban las verduras, pero ahora me encantan.
+When we arrived, the movie had already started. | Cuando llegamos, la película ya había empezado.
+I was hungry because I hadn't eaten all day. | Tenía hambre porque no había comido en todo el día.
+She had never seen the sea before that trip. | Ella nunca había visto el mar antes de ese viaje.
+My grandparents used to live in the country. | Mis abuelos vivían en el campo.
+When I got to the station, the train had left. | Cuando llegué a la estación, el tren ya se había ido.
+There used to be a cinema here. Now it's a bank. | Antes había un cine aquí. Ahora es un banco.
+He told me he had lost his keys. | Me dijo que había perdido sus llaves.
+We used to go to the beach every summer when I was young. | Cuando era joven, íbamos a la playa todos los veranos.
+I used to play the guitar, but I stopped. | Antes tocaba la guitarra, pero lo dejé.
+Did you use to walk to school? | ¿Antes ibas caminando al colegio?
+My dad didn't use to cook, but now he cooks every day. | Mi papá antes no cocinaba, pero ahora cocina todos los días.
+When I woke up, my parents had already gone to work. | Cuando me desperté, mis padres ya se habían ido a trabajar.
+I couldn't pay because I had forgotten my wallet. | No pude pagar porque había olvidado mi billetera.
+She was nervous because she had never flown before. | Estaba nerviosa porque nunca había volado.
+There used to be a lot of trees on this street. | Antes había muchos árboles en esta calle.
+By the time we arrived, the party had finished. | Para cuando llegamos, la fiesta ya había terminado.
+They hadn't seen each other for years when they met again. | No se habían visto en años cuando se volvieron a encontrar.
+I used to be very shy. | Antes era muy tímido.
+I used to play soccer every day. | Antes jugaba fútbol todos los días.
+Did you use to live in Cusco? | ¿Antes vivías en Cusco?
+She didn't use to like coffee. | Antes no le gustaba el café.
+When I arrived, the class had already started. | Cuando llegué, la clase ya había empezado.
+I was tired because I hadn't slept well. | Estaba cansado porque no había dormido bien.
+There used to be a market here. | Antes había un mercado aquí.
+I used to play outside every day. | Antes jugaba afuera todos los días.
+Did you use to have a dog? | ¿Antes tenías un perro?
+She didn't use to eat meat. | Antes ella no comía carne.
+When we arrived, the movie had started. | Cuando llegamos, la película había empezado.
+I was hungry because I hadn't eaten breakfast. | Tenía hambre porque no había tomado desayuno.
+There used to be a cinema here. | Antes había un cine aquí.
+I used to play tennis when I was young. | Jugaba tenis cuando era joven.
+Did you use to live here? | ¿Antes vivías aquí?
+She used to live in Cusco. | Ella vivía en Cusco.
+When I arrived, the bus had left. | Cuando llegué, el bus se había ido.
+I was sad because I had lost my phone. | Estaba triste porque había perdido mi celular.
+I didn't use to like fish. | Antes no me gustaba el pescado.
+I used to have a dog when I was a child. | Tenía un perro cuando era niño.
+Did she use to work here? | ¿Ella trabajaba aquí antes?
+When we got to the cinema, the movie had started. | Cuando llegamos al cine, la película había empezado.
+My grandfather used to fish every Sunday. | Mi abuelo pescaba todos los domingos.
+I didn't know her because we had never met before. | No la conocía porque nunca nos habíamos visto.
+There used to be a park here. | Antes había un parque aquí.
+I used to live in Puno when I was young. | Vivía en Puno cuando era joven.
+Did you use to play tennis? | ¿Antes jugabas tenis?
+When I arrived, she had gone. | Cuando llegué, ella se había ido.
+I used to live in Cusco. | Antes vivía en Cusco.
+When I got to the stop, the bus had left. | Cuando llegué al paradero, el bus se había ido.
+She used to eat meat, but now she's vegetarian. | Antes comía carne, pero ahora es vegetariana.
+# g30
+I enjoy running in the morning. | Disfruto correr en la mañana.
+She wants to be a doctor. | Ella quiere ser médica.
+We decided to stay at home. | Decidimos quedarnos en casa.
+Have you finished washing the dishes? | ¿Terminaste de lavar los platos?
+Do you mind opening the window? | ¿Te molestaría abrir la ventana?
+I'm learning to play the guitar. | Estoy aprendiendo a tocar la guitarra.
+Thanks for helping me. | Gracias por ayudarme.
+He's very good at drawing. | Él es muy bueno dibujando.
+I hope to see you soon. | Espero verte pronto.
+You should avoid eating too much sugar. | Deberías evitar comer demasiada azúcar.
+I miss living with my grandparents. | Extraño vivir con mis abuelos.
+Don't forget to lock the door. | No olvides cerrar la puerta con llave.
+I really enjoy reading before bed. | Me encanta leer antes de dormir.
+We need to buy some milk. | Necesitamos comprar leche.
+She stopped smoking last year. | Ella dejó de fumar el año pasado.
+I'm interested in learning Italian. | Me interesa aprender italiano.
+They plan to travel to Chile in July. | Planean viajar a Chile en julio.
+Would you like to come with us? | ¿Te gustaría venir con nosotros?
+He keeps calling me at night. | Me sigue llamando en las noches.
+I promise to help you tomorrow. | Prometo ayudarte mañana.
+She suggested going to the beach. | Ella sugirió ir a la playa.
+I'm tired of waiting. | Estoy cansado de esperar.
+I enjoy cooking for my friends. | Disfruto cocinar para mis amigos.
+Thanks for helping me with my homework. | Gracias por ayudarme con mi tarea.
+I want to learn to drive. | Quiero aprender a manejar.
+Do you mind waiting a few minutes? | ¿Te molesta esperar unos minutos?
+She is good at playing chess. | Ella es buena jugando ajedrez.
+I love swimming in the sea. | Me encanta nadar en el mar.
+I enjoy dancing. | Disfruto bailar.
+We decided to stay home. | Decidimos quedarnos en casa.
+I stopped eating meat. | Dejé de comer carne.
+I would like to visit Japan. | Me gustaría visitar Japón.
+I enjoy reading. | Disfruto leer.
+She wants to go home. | Ella quiere irse a casa.
+I'm interested in learning English. | Me interesa aprender inglés.
+We decided to go by bus. | Decidimos ir en bus.
+Do you mind waiting? | ¿Te molesta esperar?
+I can't stand waiting in long lines. | No soporto hacer colas largas.
+She promised to help me with my project. | Ella prometió ayudarme con mi proyecto.
+I'm thinking about buying a new phone. | Estoy pensando en comprar un celular nuevo.
+Do you enjoy dancing? | ¿Disfrutas bailar?
+We hope to visit you next year. | Esperamos visitarte el próximo año.
+He's afraid of flying. | Él tiene miedo de volar.
+I want to learn French. | Quiero aprender francés.
+She finished cooking at eight. | Ella terminó de cocinar a las ocho.
+I'm good at playing chess. | Soy bueno jugando ajedrez.
+I try to avoid eating fried food. | Trato de evitar comer frituras.
+I need to study tonight. | Necesito estudiar esta noche.
+Would you like to go to the cinema? | ¿Te gustaría ir al cine?
+# g27
+If you heat water to 100 degrees, it boils. | Si calientas agua a 100 grados, hierve.
+If it rains tomorrow, we will stay home. | Si llueve mañana, nos quedaremos en casa.
+If I had more money, I would buy a car. | Si tuviera más dinero, me compraría un carro.
+If I were you, I would see a doctor. | Yo que tú, iría al médico.
+If you study hard, you will pass the exam. | Si estudias mucho, aprobarás el examen.
+What would you do if you won the lottery? | ¿Qué harías si ganaras la lotería?
+If she doesn't hurry, she will miss the bus. | Si no se apura, perderá el bus.
+If I were you, I'd take the job. | Yo que tú, aceptaría el trabajo.
+I don't sleep well if I drink coffee at night. | No duermo bien si tomo café en la noche.
+We won't go to the beach unless it's sunny. | No iremos a la playa a menos que haga sol.
+If I lived near the sea, I would swim every day. | Si viviera cerca del mar, nadaría todos los días.
+If you call me, I'll help you. | Si me llamas, te ayudo.
+If you mix red and white, you get pink. | Si mezclas rojo y blanco, obtienes rosado.
+If it is sunny tomorrow, we'll go to the beach. | Si mañana hace sol, iremos a la playa.
+If I had a car, I would drive to work. | Si tuviera carro, iría al trabajo manejando.
+If you don't leave now, you'll be late. Use the short form. | Si no sales ahora, llegarás tarde. (Usa la forma corta.)
+If I were rich, I would buy a house by the beach. | Si fuera rico, me compraría una casa en la playa.
+If I were you, I would apologize. | Yo que tú, pediría disculpas.
+What would you do if you lost your phone? | ¿Qué harías si perdieras tu celular?
+She won't come unless you invite her. | Ella no vendrá a menos que la invites.
+If he doesn't study, he won't pass. | Si no estudia, no aprobará.
+If we lived in Cusco, we would see the mountains every day. | Si viviéramos en Cusco, veríamos las montañas todos los días.
+If it rains, we will stay home. | Si llueve, nos quedaremos en casa.
+If I had more time, I would travel. | Si tuviera más tiempo, viajaría.
+If you heat ice, it melts. | Si calientas el hielo, se derrite.
+If I were you, I would rest. | Yo que tú, descansaría.
+I won't go unless you come with me. | No iré a menos que vengas conmigo.
+Unless you hurry, you will miss the bus. | Si no te apuras, perderás el bus.
+If I drink coffee at night, I can't sleep. | Si tomo café en la noche, no puedo dormir.
+If I had money, I would travel. | Si tuviera dinero, viajaría.
+If you study, you will pass. | Si estudias, aprobarás.
+If I had time, I would help you. | Si tuviera tiempo, te ayudaría.
+I won't go unless you come. | No iré a menos que tú vengas.
+If you are late again, the teacher will be angry. | Si llegas tarde otra vez, el profesor se enojará.
+If I had a garden, I would grow tomatoes. | Si tuviera un jardín, sembraría tomates.
+If you mix blue and yellow, you get green. | Si mezclas azul y amarillo, obtienes verde.
+If I were you, I would call her. | Yo que tú, la llamaría.
+If it doesn't rain, we'll have a picnic. | Si no llueve, haremos un pícnic.
+What would you do if you saw a ghost? | ¿Qué harías si vieras un fantasma?
+If I see him, I will tell him. | Si lo veo, le diré.
+If I had a car, I would drive you. | Si tuviera carro, te llevaría.
+If I were you, I would study. | Yo que tú, estudiaría.
+If I spoke French, I could work in Paris. | Si hablara francés, podría trabajar en París.
+Unless you hurry, we'll be late. | Si no te apuras, llegaremos tarde.
+I'll call you if I have time. | Te llamo si tengo tiempo.
+# g33
+I was late because there was a lot of traffic. | Llegué tarde porque había mucho tráfico.
+It was late, so we took a taxi. | Era tarde, así que tomamos un taxi.
+Although it was raining, we played soccer. | Aunque estaba lloviendo, jugamos fútbol.
+The hotel was expensive. However, it was very nice. | El hotel era caro. Sin embargo, era muy bonito.
+The flight was canceled because of the storm. | El vuelo se canceló por la tormenta.
+I listen to music while I'm running. | Escucho música mientras corro.
+You won't pass unless you study. | No aprobarás a menos que estudies.
+First, open the box. Then, read the instructions. | Primero, abre la caja. Luego, lee las instrucciones.
+She is very rich, but she isn't happy. | Ella es muy rica, pero no es feliz.
+I didn't go to work because I was sick. | No fui a trabajar porque estaba enfermo.
+He studied a lot. However, he failed the exam. | Estudió mucho. Sin embargo, desaprobó el examen.
+We stayed inside because of the cold weather. | Nos quedamos adentro por el frío.
+I'm hungry, so I'm going to make a sandwich. | Tengo hambre, así que voy a hacerme un sándwich.
+She was happy because she passed the exam. | Ella estaba feliz porque aprobó el examen.
+Although he was tired, he went to the party. | Aunque estaba cansado, fue a la fiesta.
+The food was good. However, the service was slow. | La comida estuvo buena. Sin embargo, el servicio fue lento.
+We canceled the trip because of the rain. | Cancelamos el viaje por la lluvia.
+Don't call me unless it's important. | No me llames a menos que sea importante.
+While I was cooking, my brother set the table. | Mientras yo cocinaba, mi hermano puso la mesa.
+First, wash the rice. Then, put it in the pot. | Primero, lava el arroz. Luego, ponlo en la olla.
+I like Lima, but I prefer Arequipa. | Me gusta Lima, pero prefiero Arequipa.
+It's a small city. However, it has great restaurants. | Es una ciudad pequeña. Sin embargo, tiene restaurantes excelentes.
+I stayed home because it was raining. | Me quedé en casa porque estaba lloviendo.
+It was raining, so I stayed home. | Estaba lloviendo, así que me quedé en casa.
+Although it was cold, we went to the beach. | Aunque hacía frío, fuimos a la playa.
+The hotel was old. However, it was clean. | El hotel era viejo. Sin embargo, estaba limpio.
+The game was canceled because of the rain. | El partido se canceló por la lluvia.
+I won't go unless you come with me. | No iré a menos que vengas conmigo.
+I took a taxi because I was late. | Tomé un taxi porque estaba tarde.
+It was cold, so I wore a jacket. | Hacía frío, así que me puse una casaca.
+Although it was expensive, I bought it. | Aunque era caro, lo compré.
+The movie was long. However, it was very good. | La película fue larga. Sin embargo, fue muy buena.
+The flight was late because of the fog. | El vuelo se retrasó por la neblina.
+While my mom was cooking, I was studying. | Mientras mi mamá cocinaba, yo estudiaba.
+I was tired, so I went to bed. | Estaba cansado, así que me fui a dormir.
+Although it was cold, we went out. | Aunque hacía frío, salimos.
+We stayed home because of the rain. | Nos quedamos en casa por la lluvia.
+I won't go unless you come. | No iré a menos que tú vengas.
+Because I was sick, I stayed home. | Como estaba enfermo, me quedé en casa.
+I couldn't sleep because of the noise. | No pude dormir por el ruido.
+She was tired, so she went to bed early. | Estaba cansada, así que se acostó temprano.
+Although he is very young, he speaks three languages. | Aunque es muy joven, habla tres idiomas.
+We missed the bus, so we took a taxi. | Perdimos el bus, así que tomamos un taxi.
+The test was hard. However, I passed. | El examen fue difícil. Sin embargo, aprobé.
+You can't come in unless you have a ticket. | No puedes entrar a menos que tengas entrada.
+Although it was sunny, it was cold. | Aunque hacía sol, hacía frío.
+I was late because of the traffic. | Llegué tarde por el tráfico.
+Because it was late, we left. | Como era tarde, nos fuimos.
+Although he was sick, he went to school. | Aunque estaba enfermo, fue al colegio.
+I was thirsty, so I drank some water. | Tenía sed, así que tomé agua.
+I like the city. However, I prefer the country. | Me gusta la ciudad. Sin embargo, prefiero el campo.
+# g29
+Spanish is spoken in many countries. | El español se habla en muchos países.
+These shoes are made in Italy. | Estos zapatos se fabrican en Italia.
+Machu Picchu was built in the 15th century. | Machu Picchu fue construido en el siglo XV.
+The thief was caught by the police yesterday. | Ayer la policía atrapó al ladrón.
+My bike was stolen last night! | ¡Anoche me robaron la bicicleta!
+The windows are cleaned every week. | Las ventanas se limpian todas las semanas.
+This book was written by Gabriel García Márquez. | Este libro fue escrito por Gabriel García Márquez.
+Were the letters sent yesterday? | ¿Las cartas se enviaron ayer?
+Coffee is grown in Peru. | En el Perú se cultiva café.
+The party was canceled because of the rain. | La fiesta se canceló por la lluvia.
+The museum is closed on Mondays. | El museo está cerrado los lunes.
+The rooms were cleaned this morning. | Los cuartos se limpiaron esta mañana.
+English is spoken in Canada. | En Canadá se habla inglés.
+The pyramids were built thousands of years ago. | Las pirámides se construyeron hace miles de años.
+Our car was repaired last week. | Nuestro carro fue reparado la semana pasada.
+Breakfast is served from 7 to 10. | El desayuno se sirve de 7 a 10.
+The winners were announced yesterday. | Los ganadores se anunciaron ayer.
+The phone isn't made in Peru. | El celular no se fabrica en el Perú.
+When was this church built? | ¿Cuándo se construyó esta iglesia?
+The emails were sent this morning. | Los correos se enviaron esta mañana.
+This song was written by a famous singer. | Esta canción fue escrita por un cantante famoso.
+Credit cards are accepted here. | Aquí se aceptan tarjetas de crédito.
+English is spoken all over the world. | El inglés se habla en todo el mundo.
+The bridge was built in 1990. | El puente se construyó en 1990.
+These cars are made in Japan. | Estos carros se fabrican en Japón.
+The book was written by a Peruvian author. | El libro fue escrito por un autor peruano.
+When was the museum opened? | ¿Cuándo se inauguró el museo?
+Spanish is spoken in Mexico. | En México se habla español.
+My wallet was stolen. | Me robaron la billetera.
+This picture was painted by Picasso. | Este cuadro fue pintado por Picasso.
+These bags are made by hand. | Estas bolsas se hacen a mano.
+When was the bridge built? | ¿Cuándo se construyó el puente?
+The car wasn't repaired. | El carro no fue reparado.
+Spanish is spoken in Peru. | En el Perú se habla español.
+The house was built in 1950. | La casa se construyó en 1950.
+These phones are made in China. | Estos celulares se fabrican en China.
+My bag was stolen yesterday. | Ayer me robaron la bolsa.
+The book was written by Vargas Llosa. | El libro fue escrito por Vargas Llosa.
+Rice is grown in many parts of Asia. | El arroz se cultiva en muchas partes de Asia.
+The pictures were painted by a famous artist. | Los cuadros fueron pintados por un artista famoso.
+My wallet was stolen on the bus. | Me robaron la billetera en el bus.
+Portuguese is spoken in Brazil. | En Brasil se habla portugués.
+The house was sold last month. | La casa se vendió el mes pasado.
+These T-shirts are made in Peru. | Estos polos se fabrican en el Perú.
+The museum was built in 1920. | El museo se construyó en 1920.
+The windows are cleaned every day. | Las ventanas se limpian todos los días.
+This song was sung by a famous singer. | Esta canción fue cantada por un cantante famoso.
+The window was broken. | La ventana fue rota.
+When was the castle built? | ¿Cuándo se construyó el castillo?
+In this hotel, dinner is served at 8 p.m. | En este hotel, la cena se sirve a las 8 p. m.
+# g28
+The woman who lives next door is a nurse. | La mujer que vive al lado es enfermera.
+This is the phone which I bought yesterday. | Este es el celular que compré ayer.
+That's the restaurant where we had our first date. | Ese es el restaurante donde tuvimos nuestra primera cita.
+I have a friend who speaks four languages. | Tengo un amigo que habla cuatro idiomas.
+The bus that goes to the airport leaves at 6. | El bus que va al aeropuerto sale a las 6.
+That's the man whose car was stolen. | Ese es el hombre a quien le robaron el carro.
+The city where I was born is very small. | La ciudad donde nací es muy pequeña.
+Do you know anyone who can fix my computer? | ¿Conoces a alguien que pueda arreglar mi computadora?
+The movie that we saw last night was boring. | La película que vimos anoche fue aburrida.
+She's the teacher whose students always pass. | Ella es la profesora cuyos alumnos siempre aprueban.
+This is the park where I play soccer on Sundays. | Este es el parque donde juego fútbol los domingos.
+The cake which my mom made was delicious. | El pastel que hizo mi mamá estuvo delicioso.
+The man who helped me was very kind. | El hombre que me ayudó fue muy amable.
+I lost the bag which my sister gave me. | Perdí la bolsa que me regaló mi hermana.
+This is the hotel where we stayed last year. | Este es el hotel donde nos alojamos el año pasado.
+She is the girl whose brother plays in my team. | Ella es la chica cuyo hermano juega en mi equipo.
+A doctor is a person who helps sick people. | Un médico es una persona que ayuda a los enfermos.
+A fridge is a machine which keeps food cold. | Una refrigeradora es una máquina que mantiene la comida fría.
+The beach where we went was beautiful. | La playa a la que fuimos era hermosa.
+The students who passed the exam were happy. | Los alumnos que aprobaron el examen estaban felices.
+That's the shop which sells cheap shoes. | Esa es la tienda que vende zapatos baratos.
+I met a woman whose husband is from Japan. | Conocí a una mujer cuyo esposo es de Japón.
+The woman who lives next door is a doctor. | La mujer que vive al lado es médica.
+This is the book which I told you about. | Este es el libro del que te hablé.
+That is the restaurant where we met. | Ese es el restaurante donde nos conocimos.
+I have a friend whose father is a pilot. | Tengo un amigo cuyo papá es piloto.
+The phone that I lost was new. | El celular que perdí era nuevo.
+A teacher is someone who helps people learn. | Un profesor es alguien que ayuda a la gente a aprender.
+I have a friend who lives in Canada. | Tengo un amigo que vive en Canadá.
+I bought a jacket which was very cheap. | Compré una casaca que era muy barata.
+This is the school where I studied. | Este es el colegio donde estudié.
+That's the girl whose cat is lost. | Esa es la chica cuyo gato está perdido.
+A waiter is a person who serves food in a restaurant. | Un mozo es una persona que sirve comida en un restaurante.
+The movie we saw last night was great. | La película que vimos anoche fue genial.
+The man who called you is my uncle. | El hombre que te llamó es mi tío.
+The book which is on the table is mine. | El libro que está en la mesa es mío.
+This is the city where I was born. | Esta es la ciudad donde nací.
+The woman who lives here is nice. | La mujer que vive aquí es amable.
+That's the boy whose dog is lost. | Ese es el chico cuyo perro está perdido.
+This is the house where I live. | Esta es la casa donde vivo.
+The man who sold me the car was very friendly. | El hombre que me vendió el carro fue muy amable.
+I like songs that make me dance. | Me gustan las canciones que me hacen bailar.
+This is the café where I study every afternoon. | Esta es la cafetería donde estudio todas las tardes.
+She's the woman whose son is my best friend. | Ella es la mujer cuyo hijo es mi mejor amigo.
+A chef is a person who cooks in a restaurant. | Un chef es una persona que cocina en un restaurante.
+The movie which we saw was too long. | La película que vimos fue demasiado larga.
+The girl who won the race is my cousin. | La chica que ganó la carrera es mi prima.
+That's the park where we play soccer. | Ese es el parque donde jugamos fútbol.
+The teacher who helped me is great. | El profesor que me ayudó es genial.
+I have a cousin who lives in Spain. | Tengo una prima que vive en España.
+This is the hospital where I was born. | Este es el hospital donde nací.
+The jacket which I bought was on sale. | La casaca que compré estaba en oferta.
+# g32
+"I am hungry." → She said she was hungry. | "Tengo hambre." → Ella dijo que tenía hambre.
+"I like soccer." → He said he liked soccer. | "Me gusta el fútbol." → Él dijo que le gustaba el fútbol.
+"I will help you." → She said she would help me. | "Te ayudaré." → Ella dijo que me ayudaría.
+She told me she was busy. | Ella me dijo que estaba ocupada.
+He said that he was tired. | Él dijo que estaba cansado.
+"Where do you live?" → She asked me where I lived. | "¿Dónde vives?" → Ella me preguntó dónde vivía.
+"Can you swim?" → He asked me if I could swim. | "¿Sabes nadar?" → Él me preguntó si sabía nadar.
+"Close the door." → My mom told me to close the door. | "Cierra la puerta." → Mi mamá me dijo que cerrara la puerta.
+"I can drive." → She said she could drive. | "Sé manejar." → Ella dijo que sabía manejar.
+"We are leaving." → They said they were leaving. | "Nos vamos." → Dijeron que se iban.
+"Don't be late." → The teacher told us not to be late. | "No lleguen tarde." → El profesor nos dijo que no llegáramos tarde.
+"What time is it?" → He asked me what time it was. | "¿Qué hora es?" → Me preguntó qué hora era.
+"I'm tired." → She said she was tired. | "Estoy cansada." → Ella dijo que estaba cansada.
+"I live in Lima." → He said he lived in Lima. | "Vivo en Lima." → Él dijo que vivía en Lima.
+"I'll call you." → She said she would call me. | "Te llamaré." → Ella dijo que me llamaría.
+He told me he would be late. | Me dijo que llegaría tarde.
+She said that she liked the movie. | Ella dijo que le gustó la película.
+"Are you OK?" → He asked me if I was OK. | "¿Estás bien?" → Me preguntó si estaba bien.
+"Please sit down." → The doctor asked me to sit down. | "Siéntese, por favor." → El médico me pidió que me sentara.
+"I can't come." → She said she couldn't come. | "No puedo ir." → Ella dijo que no podía ir.
+"Where is the station?" → A tourist asked me where the station was. | "¿Dónde está la estación?" → Un turista me preguntó dónde estaba la estación.
+"Don't touch it." → He told me not to touch it. | "No lo toques." → Me dijo que no lo tocara.
+She said that she was tired. | Ella dijo que estaba cansada.
+He told me he would call later. | Me dijo que llamaría más tarde.
+She asked me where I lived. | Me preguntó dónde vivía.
+He asked if I could help him. | Preguntó si podía ayudarlo.
+My mom told me to clean my room. | Mi mamá me dijo que limpiara mi cuarto.
+The teacher told us not to talk. | El profesor nos dijo que no habláramos.
+She said she was happy. | Ella dijo que estaba feliz.
+He told me he would come tomorrow. | Me dijo que vendría mañana.
+She asked me where I worked. | Me preguntó dónde trabajaba.
+He asked me if I liked coffee. | Me preguntó si me gustaba el café.
+She told me to wait here. | Me dijo que esperara aquí.
+They said they couldn't come. | Dijeron que no podían venir.
+She told me she was tired. | Me dijo que estaba cansada.
+He said that he was busy. | Dijo que estaba ocupado.
+He asked me if I could swim. | Me preguntó si sabía nadar.
+"I'm cold." → She said she was cold. | "Tengo frío." → Ella dijo que tenía frío.
+"I will be there." → He said he would be there. | "Estaré allí." → Él dijo que estaría allí.
+She told us the story. | Ella nos contó la historia.
+"I work in a bank." → He said he worked in a bank. | "Trabajo en un banco." → Dijo que trabajaba en un banco.
+"Can you help me?" → She asked me if I could help her. | "¿Me puedes ayudar?" → Me preguntó si podía ayudarla.
+"Turn off your phones." → The teacher told us to turn off our phones. | "Apaguen sus celulares." → El profesor nos dijo que apagáramos los celulares.
+He told me that he was sick. | Me dijo que estaba enfermo.
+She asked me what my name was. | Me preguntó cómo me llamaba.
+They told us not to run. | Nos dijeron que no corriéramos.
+She said she didn't like horror movies. | Ella dijo que no le gustaban las películas de terror.
+He asked me how old I was. | Me preguntó cuántos años tenía.
+"Do you speak English?" → He asked me if I spoke English. | "¿Hablas inglés?" → Me preguntó si hablaba inglés.
+# g31
+Take an umbrella. It might rain later. | Lleva un paraguas. Quizás llueva más tarde.
+She has worked twelve hours. She must be very tired. | Ha trabajado doce horas. Debe estar muy cansada.
+He just had lunch. He can't be hungry. | Acaba de almorzar. No puede tener hambre.
+I'm not sure. I may go to the party. | No estoy seguro. Quizás vaya a la fiesta.
+Ana isn't answering. She might be asleep. | Ana no contesta. Quizás esté dormida.
+That can't be Pedro. He's in Spain right now. | Ese no puede ser Pedro. Está en España ahora.
+The lights are on. They must be at home. | Las luces están prendidas. Deben estar en casa.
+We might not have time to visit the museum. | Quizás no tengamos tiempo de visitar el museo.
+He may come tomorrow, but he isn't sure. | Quizás venga mañana, pero no está seguro.
+You've been walking all day. Your feet must hurt. | Has caminado todo el día. Te deben doler los pies.
+This can't be the right address. There's no house here! | Esta no puede ser la dirección correcta. ¡Aquí no hay ninguna casa!
+She could be at the gym. She usually goes on Mondays. | Podría estar en el gimnasio. Normalmente va los lunes.
+It's cloudy. It might rain this afternoon. | Está nublado. Quizás llueva esta tarde.
+They have three cars. They must be rich. | Tienen tres carros. Deben ser ricos.
+That can't be true! It's impossible. | ¡Eso no puede ser cierto! Es imposible.
+I might not come to class tomorrow. I'm sick. | Quizás no venga a clase mañana. Estoy enfermo.
+You must be Ana's sister. You look just like her! | Tú debes ser la hermana de Ana. ¡Eres igualita a ella!
+Don't wait for me. I might be late. | No me esperes. Quizás llegue tarde.
+He can't be at work. It's Sunday and the office is closed. | No puede estar en el trabajo. Es domingo y la oficina está cerrada.
+The baby is crying. She must be hungry. | La bebé está llorando. Debe tener hambre.
+We might go to Cusco in July, but we haven't decided. | Quizás vayamos a Cusco en julio, pero no lo hemos decidido.
+You must be tired after that long trip. | Debes estar cansado después de ese viaje tan largo.
+It might rain this afternoon. | Quizás llueva esta tarde.
+She must be at home now. | Ella debe estar en casa ahora.
+He can't be hungry. He just ate. | No puede tener hambre. Acaba de comer.
+I may not go to the party. | Quizás no vaya a la fiesta.
+They could be in the park. | Podrían estar en el parque.
+You must be very tired. | Debes estar muy cansado.
+It might snow tomorrow. | Quizás nieve mañana.
+She must be at home. | Ella debe estar en casa.
+He can't be Peruvian. | No puede ser peruano.
+I may not come tomorrow. | Quizás no venga mañana.
+You must be tired. | Debes estar cansado.
+We might not have time. | Quizás no tengamos tiempo.
+It might rain. | Quizás llueva.
+She must be tired. | Ella debe estar cansada.
+He can't be at home. | No puede estar en casa.
+I might not come. | Quizás no venga.
+They must be in the park. | Deben estar en el parque.
+She may go to the party. | Quizás ella vaya a la fiesta.
+Take a jacket. It might get cold tonight. | Lleva una casaca. Quizás haga frío esta noche.
+You've just come back from holiday. You must feel relaxed. | Acabas de volver de vacaciones. Debes sentirte relajado.
+That can't be your bag. Yours is blue. | Esa no puede ser tu bolsa. La tuya es azul.
+I'm not sure, but she might be at the library. | No estoy seguro, pero quizás esté en la biblioteca.
+They've been running for an hour. They must be thirsty. | Han estado corriendo una hora. Deben tener sed.
+He can't be the teacher. He's too young! | No puede ser el profesor. ¡Es demasiado joven!
+She might come later. | Quizás venga más tarde.
+He must be at home. | Debe estar en casa.
+I may not go. | Quizás no vaya.
+We might go to the beach. | Quizás vayamos a la playa.
+It can't be true. | No puede ser cierto.
+Ana must be at work. Her car is in the parking lot. | Ana debe estar en el trabajo. Su carro está en el estacionamiento.
 `
