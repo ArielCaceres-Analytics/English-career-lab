@@ -1,16 +1,16 @@
 // Role-plays: "@ contexto", "> lo que dice la otra persona", "= respuesta modelo"
 export const speakingSrc = `
 ## s01 | Introduce yourself | Preséntate | A1
-@ Es tu primer día. Una compañera se presenta y te hace preguntas.
+@ Es tu primer día en una clase de inglés. Una compañera se presenta y te hace preguntas.
 > Hi! I'm Anna. What's your name?
 = Hi, Anna. I'm Ariel. Nice to meet you.
 > Nice to meet you too. Where are you from?
 = I'm from Lima, Peru.
 > What do you do?
-= I'm a data analyst. I work with Excel and SQL.
+= I'm a data analyst. I'm learning English for my job.
 
 ## s02 | Spell your name and email | Deletrea tu nombre y correo | A1
-@ Recursos Humanos necesita tus datos por teléfono.
+@ En el gimnasio necesitan tus datos para inscribirte.
 > What's your full name?
 = My name is Ariel Cáceres.
 > How do you spell your last name?
@@ -20,12 +20,12 @@ export const speakingSrc = `
 > And your phone number?
 = It's 51 987 654 321.
 
-## s03 | Talk about your team | Habla de tu equipo | A1
-@ Un nuevo compañero pregunta por el equipo.
-> Who is your manager?
-= My manager is Mark. He's from Texas.
-> How many people are on your team?
-= There are six people on my team.
+## s03 | Talk about your family | Habla de tu familia | A1
+@ Una amiga nueva pregunta por tu familia.
+> Who do you live with?
+= I live with my parents and my sister.
+> How many people are in your family?
+= There are five people in my family.
 > Are they nice?
 = Yes, they are. They're very friendly.
 
@@ -38,14 +38,14 @@ export const speakingSrc = `
 > What do you do after work?
 = I usually go to the gym and cook dinner.
 
-## s05 | What do you do at work? | ¿Qué haces en el trabajo? | A1
-@ Alguien de otra área quiere entender tu trabajo.
-> So, what do you do exactly?
-= I'm a data analyst. I clean and analyze sales data.
-> What tools do you use?
-= I use Excel, SQL and Power BI.
-> Who do you work with?
-= I work with the sales team. They send me questions and I find answers in the data.
+## s05 | Your home | Tu casa | A1
+@ Un amigo nuevo te pregunta dónde vives.
+> Where do you live?
+= I live in an apartment in Lima.
+> What is your apartment like?
+= It's small but nice. It has two bedrooms.
+> Is there a park near your home?
+= Yes, there is. There's a big park next to my building.
 
 ## s06 | Asking for help | Pedir ayuda | A1
 @ Tienes un problema con un archivo y le pides ayuda a un compañero.
@@ -83,23 +83,23 @@ export const speakingSrc = `
 > Anything else?
 = No, thank you. Can I have the bill, please?
 
-## s10 | What are you working on? | ¿En qué estás trabajando? | A1
-@ Tu jefe pasa por tu escritorio (o te escribe por chat).
+## s10 | What are you doing right now? | ¿Qué estás haciendo ahora? | A1
+@ Un amigo te llama por teléfono.
 > Hi, are you busy?
-= A little. I'm working on the monthly sales report.
-> What are you doing right now?
-= I'm cleaning the data. Then I'm going to make the charts.
-> When will it be ready?
-= It will be ready tomorrow morning.
+= A little. I'm cooking dinner.
+> What are you cooking?
+= I'm making pasta, and my sister is helping me.
+> Can I come to your house?
+= Yes, of course. Dinner is at eight.
 
 ## s11 | Your skills | Tus habilidades | A1
-@ Una reclutadora pregunta qué sabes hacer.
-> What can you do with Excel?
-= I can make pivot tables, use VLOOKUP and create charts.
-> Can you write SQL?
-= Yes, I can. I can write joins and group by queries.
-> Can you code in Python?
-= Not yet, but I'm learning. I can read basic code.
+@ Una amiga nueva pregunta qué sabes hacer.
+> Can you cook?
+= Yes, I can. I can make rice with chicken.
+> Can you swim?
+= Yes, I can, but I can't swim very well.
+> Can you play an instrument?
+= Not yet, but I'm learning the guitar.
 
 ## s12 | Free time and weather | Tiempo libre y clima | A1
 @ Conversación casual antes de una reunión.

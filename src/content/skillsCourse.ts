@@ -9,14 +9,14 @@ export const listeningCourse: MediaTopicSrc[] = [
   {
     id: 'l01', level: 'A1', title: 'First contact', titleEs: 'Presentaciones y primer contacto',
     dialogues: L('d01, d02, d04, d07, d18'),
-    porque: 'Los primeros minutos con un equipo nuevo son los más difíciles de entender: nombres, deletreos, correos. Si entrenas el oído con estas conversaciones, el primer día no te toma por sorpresa.',
+    porque: 'Los primeros minutos con alguien nuevo (un vecino, el gimnasio, un hotel) son los más difíciles de entender: nombres, deletreos, correos y números. Si entrenas el oído con estas conversaciones, no te toman por sorpresa.',
     antes: ['Entender saludos y presentaciones a velocidad normal.', 'Escribir un nombre o un correo que te deletrean.', 'Captar de dónde es alguien y qué hace.'],
     pista: 'Escucha primero sin leer. Fíjate en las palabras con acento: el nombre, el país y la profesión.',
     fichas: [
       { grupo: 'Cómo escuchar', titulo: 'Escucha en 3 pasos', resumen: 'Primero la idea general, luego los detalles, luego la transcripción.', para: 'Entrenar el oído sin frustrarte.', estructura: '1. Escucha sin leer: ¿quiénes hablan y de qué?\n2. Escucha otra vez buscando datos: nombres, números, lugares.\n3. Abre la transcripción y repite las frases que no entendiste (shadowing).', ojo: 'No traduzcas palabra por palabra mientras escuchas: busca las palabras clave.', ejemplos: ['Nice to meet you. — Mucho gusto.', 'How do you spell that? — ¿Cómo se deletrea?'] },
       { grupo: 'Lo que vas a oír', titulo: 'Deletrear y dar el correo', resumen: 'Las letras y los símbolos del correo se dicen en inglés.', para: 'Anotar datos por teléfono o en una videollamada.', estructura: 'A (ei) · E (i) · I (ai) · J (yei) · G (yi) · R (ar) · Y (uái)\n@ = **at** · . = **dot** · _ = **underscore** · - = **dash**', ojo: 'La E inglesa suena "i" y la I suena "ai": son las letras que más se confunden.', ejemplos: ['It\'s ariel dot caceres at gmail dot com.'] },
     ],
-    ejemplo: { enunciado: 'Escuchas: "Hi, I\'m Kate, from the finance team. My email is kate dot lee at brightmart dot com."', pasos: ['Idea general: alguien se presenta y da su correo.', 'Datos: nombre **Kate**, equipo **finance**.', 'Correo: dot = punto, at = @.'], resultado: 'Kate, del equipo de finanzas: **kate.lee@brightmart.com**', porque: 'Primero la idea general y después los datos concretos, traduciendo at y dot.' },
+    ejemplo: { enunciado: 'Escuchas: "Hi, I\'m Kate, from the English school. My email is kate dot lee at gmail dot com."', pasos: ['Idea general: alguien se presenta y da su correo.', 'Datos: nombre **Kate**, lugar **the English school**.', 'Correo: dot = punto, at = @.'], resultado: 'Kate, de la escuela de inglés: **kate.lee@gmail.com**', porque: 'Primero la idea general y después los datos concretos, traduciendo at y dot.' },
   },
   {
     id: 'l02', level: 'A1', title: 'Around the office', titleEs: 'En la oficina',
@@ -156,26 +156,26 @@ export const speakingCourse: MediaTopicSrc[] = [
   {
     id: 'sp01', level: 'A1', title: 'Introducing yourself', titleEs: 'Presentarte y dar tus datos',
     speaking: L('s01, s02, s03'),
-    porque: 'Vas a presentarte cientos de veces: en entrevistas, en equipos nuevos y con clientes. Una presentación fluida da confianza desde el primer minuto.',
-    antes: ['Presentarte en 3 frases sin leer.', 'Deletrear tu nombre y tu correo.', 'Hablar de tu equipo.'],
+    porque: 'Vas a presentarte cientos de veces: en una clase, en el gimnasio, con vecinos y amigos nuevos. Una presentación fluida da confianza desde el primer minuto.',
+    antes: ['Presentarte en 3 frases sin leer.', 'Deletrear tu nombre y tu correo.', 'Hablar de tu familia.'],
     pista: 'Responde corto y completo: I\'m Ariel. I\'m from Lima. I\'m a data analyst.',
     fichas: [
       { grupo: 'Cómo practicar', titulo: 'Shadowing y grabación', resumen: 'Escucha, repite al mismo ritmo y grábate.', para: 'Ganar fluidez sin profesor.', estructura: '1. Escucha la respuesta modelo.\n2. Repítela en voz alta al mismo ritmo (shadowing).\n3. Respóndela tú sin mirar y grábate.\n4. Compara con el modelo.', ojo: 'La transcripción del navegador ayuda, pero no evalúa tu pronunciación: escúchate.', ejemplos: ['Hi, I\'m Ariel. Nice to meet you.'] },
-      { grupo: 'Las frases', titulo: 'Presentación y datos', resumen: 'Frases fijas de la primera conversación.', para: 'Tu primer día o una entrevista.', estructura: 'Hi, I\'m… / Nice to meet you.\nI\'m from… / I\'m a data analyst.\nIt\'s A-R-I-E-L. / It\'s … at gmail dot com.', ojo: 'Al deletrear, practica las vocales: A (ei), E (i), I (ai).', ejemplos: ['How do you spell your last name? — C-A-C-E-R-E-S.'] },
+      { grupo: 'Las frases', titulo: 'Presentación y datos', resumen: 'Frases fijas de la primera conversación.', para: 'Conocer a alguien o inscribirte en un lugar.', estructura: 'Hi, I\'m… / Nice to meet you.\nI\'m from… / I\'m a data analyst.\nIt\'s A-R-I-E-L. / It\'s … at gmail dot com.', ojo: 'Al deletrear, practica las vocales: A (ei), E (i), I (ai).', ejemplos: ['How do you spell your last name? — C-A-C-E-R-E-S.'] },
     ],
-    ejemplo: { enunciado: 'Te preguntan: "What do you do?"', pasos: ['Profesión con a: I\'m **a** data analyst.', 'Agrega herramientas: I work with Excel and SQL.', 'Dilo en voz alta dos veces.'], resultado: 'I\'m a data analyst. I work with Excel and SQL.', porque: 'Una respuesta corta y completa suena más segura que una larga con errores.' },
+    ejemplo: { enunciado: 'Te preguntan: "Who do you live with?"', pasos: ['Verbo live en presente: I **live with**…', 'Agrega a quién: my parents and my sister.', 'Dilo en voz alta dos veces.'], resultado: 'I live with my parents and my sister.', porque: 'Una respuesta corta y completa suena más segura que una larga con errores.' },
   },
   {
-    id: 'sp02', level: 'A1', title: 'Your day and your work', titleEs: 'Tu día y tu trabajo',
+    id: 'sp02', level: 'A1', title: 'Your day and your home', titleEs: 'Tu día y tu casa',
     speaking: L('s04, s05, s10, s11'),
-    porque: 'Explicar tu rutina, qué haces en el trabajo, en qué estás trabajando y qué sabes hacer: son las preguntas de cada entrevista y cada standup.',
-    antes: ['Describir tu rutina en presente simple.', 'Decir en qué estás trabajando (presente continuo).', 'Hablar de tus habilidades con can.'],
-    pista: 'Rutina → presente simple. Ahora → am working. Habilidad → I can + verbo.',
+    porque: 'Tu rutina, dónde vives, qué estás haciendo ahora y qué sabes hacer: son las preguntas de cualquier conversación con un amigo nuevo.',
+    antes: ['Describir tu rutina en presente simple.', 'Describir tu casa con there is / there are.', 'Decir qué estás haciendo ahora (presente continuo).', 'Hablar de tus habilidades con can.'],
+    pista: 'Rutina → presente simple. Ahora → I\'m cooking. Habilidad → I can + verbo.',
     fichas: [
-      { grupo: 'Las frases', titulo: 'Rutina y trabajo', resumen: 'Presente simple para lo habitual.', para: 'Responder What do you do?', estructura: 'I usually start at 8. I check the dashboard every morning.\nI write SQL queries and build reports.', ojo: 'Con he/she el verbo lleva -s: My manager checks…', ejemplos: ['Every morning I check the dashboard.'] },
-      { grupo: 'Las frases', titulo: 'En qué estás trabajando y qué sabes hacer', resumen: 'Presente continuo y can.', para: 'Standups y entrevistas.', estructura: 'I\'m working on a sales report this week.\nI can write SQL queries. I can\'t use Python yet.', ojo: 'Yet al final = todavía: I can\'t use Python yet.', ejemplos: ['I\'m working on the dashboard.'] },
+      { grupo: 'Las frases', titulo: 'Rutina y casa', resumen: 'Presente simple para lo habitual; there is / there are para tu casa.', para: 'Responder What do you do every day? y Where do you live?', estructura: 'I get up at six. I usually go to the gym after work.\nI live in an apartment. It has two bedrooms.\nThere\'s a big park next to my building.', ojo: 'Con he/she el verbo lleva -s: My sister lives…', ejemplos: ['I get up at six o\'clock.'] },
+      { grupo: 'Las frases', titulo: 'Qué estás haciendo y qué sabes hacer', resumen: 'Presente continuo y can.', para: 'Una llamada o una charla con amigos.', estructura: 'I\'m cooking dinner. My sister is helping me.\nI can cook. I can\'t swim very well.\nNot yet, but I\'m learning the guitar.', ojo: 'Not yet = todavía no.', ejemplos: ['I\'m making pasta.'] },
     ],
-    ejemplo: { enunciado: 'Te preguntan: "What are you working on?"', pasos: ['Algo en curso → I\'m working on…', 'Agrega el objetivo: for the sales team.', 'Opcional: cuándo terminas.'], resultado: 'I\'m working on a dashboard for the sales team. I\'ll finish it on Friday.', porque: 'Presente continuo para lo actual y will para el compromiso.' },
+    ejemplo: { enunciado: 'Un amigo te llama: "What are you doing?"', pasos: ['Algo en curso → I\'m cooking…', 'Agrega quién te ayuda: my sister is helping me.', 'Opcional: a qué hora es la cena (Dinner is at eight).'], resultado: 'I\'m cooking dinner, and my sister is helping me. Dinner is at eight.', porque: 'Presente continuo para lo que pasa ahora y presente simple para el horario.' },
   },
   {
     id: 'sp03', level: 'A1', title: 'Asking for help', titleEs: 'Pedir ayuda y aclarar',
@@ -279,14 +279,14 @@ export const readWriteCourse: MediaTopicSrc[] = [
   {
     id: 'rw01', level: 'A1', title: 'About you and your routine', titleEs: 'Presentarte y tu rutina',
     readings: L('r01, r03, r09, r13'), writing: L('w01, w02, w03, w04'),
-    porque: 'Leer y escribir sobre ti es el primer paso: tu perfil de LinkedIn, tu mensaje de bienvenida a un equipo y tu rutina.',
+    porque: 'Leer y escribir sobre ti es el primer paso: tu perfil, tu mensaje de saludo a un grupo nuevo y tu rutina.',
     antes: ['Entender un texto corto sobre una persona.', 'Escribir 4 o 5 oraciones sobre ti.', 'Describir una rutina con adverbios de frecuencia.'],
     pista: 'Lee la pregunta primero y luego busca la respuesta en el texto: nombres, números y lugares.',
     fichas: [
       { grupo: 'Cómo leer', titulo: 'Lee con un objetivo', resumen: 'Primero las preguntas, después el texto.', para: 'Entender rápido sin traducir todo.', estructura: '1. Lee las preguntas.\n2. Lee el texto buscando esas respuestas.\n3. Subraya las palabras que no conoces y búscalas al final.', ojo: 'No necesitas entender cada palabra para responder.', ejemplos: ['Where is Ariel from? → busca "from".'] },
-      { grupo: 'Cómo escribir', titulo: 'Oraciones cortas y completas', resumen: 'Sujeto + verbo + complemento.', para: 'Escribir sin errores.', estructura: 'I\'m a data analyst. I work with Excel and SQL.\nI usually start work at eight.\nMy manager checks the reports every Monday.', ojo: 'Mejor 5 oraciones cortas correctas que 2 largas con errores.', ejemplos: ['Hi! My name is Ariel. I\'m from Lima, Peru.'] },
+      { grupo: 'Cómo escribir', titulo: 'Oraciones cortas y completas', resumen: 'Sujeto + verbo + complemento.', para: 'Escribir sin errores.', estructura: 'I\'m a data analyst. I live with my parents.\nI usually start work at eight.\nMy sister checks her phone every morning.', ojo: 'Mejor 5 oraciones cortas correctas que 2 largas con errores.', ejemplos: ['Hi! My name is Ariel. I\'m from Lima, Peru.'] },
     ],
-    ejemplo: { enunciado: 'Escribe tu mensaje de bienvenida a un equipo nuevo.', pasos: ['Saludo: Hi everyone!', 'Quién eres: I\'m Ariel, the new data analyst.', 'Frase amable: I\'m happy to join the team.'], resultado: 'Hi everyone! I\'m Ariel, the new data analyst. I\'m from Peru. I\'m happy to join the team!', porque: 'Saludo, presentación y frase amable: tres oraciones cortas bastan.' },
+    ejemplo: { enunciado: 'Escribe tu mensaje de saludo al grupo de tu nueva clase de inglés.', pasos: ['Saludo: Hi everyone!', 'Quién eres: I\'m Ariel, the new student.', 'Frase amable: I\'m happy to join the class.'], resultado: 'Hi everyone! I\'m Ariel, the new student. I\'m from Peru. I\'m happy to join the class!', porque: 'Saludo, presentación y frase amable: tres oraciones cortas bastan.' },
   },
   {
     id: 'rw02', level: 'A2', title: 'Work emails and messages', titleEs: 'Correos y mensajes de trabajo',

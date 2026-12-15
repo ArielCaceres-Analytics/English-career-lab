@@ -1251,4 +1251,79 @@ Who did Ariel call? => The landlord | ¿A quién llamó Ariel? → Al dueño del
 Who did he ask about the wallet? => An old woman selling fruit | ¿A quién le preguntó por la billetera? → A una señora mayor que vendía fruta.
 Who is going to pay? => The landlord | ¿Quién va a pagar? → El dueño.
 Who started the recycling program? => The neighbors | ¿Quién empezó el programa de reciclaje? → Los vecinos.
+Hi! I'm Anna. I'm your new neighbor. | ¡Hola! Soy Anna. Soy tu nueva vecina.
+Anna: Nice to meet you too. Are you a student? | Anna: Mucho gusto también. ¿Eres estudiante?
+Nice to meet you too. Are you a student? | Mucho gusto también. ¿Eres estudiante?
+I'm from Peru. I'm from Lima. | Soy de Perú. Soy de Lima.
+Welcome to the building, Anna. | Bienvenida al edificio, Anna.
+Is Ariel a student? => No, he isn't. | ¿Ariel es estudiante? → No, no lo es.
+Hello, welcome to the gym. What's your full name? | Hola, bienvenido al gimnasio. ¿Cuál es tu nombre completo?
+Where is Tom? => At the gym | ¿Dónde está Tom? → En el gimnasio.
+Hi, this is the front desk. Is the Wi-Fi working? | Hola, le habla la recepción. ¿Funciona el wifi?
+What's your room number? | ¿Cuál es su número de habitación?
+It's room two oh five. | Es la habitación doscientos cinco.
+The new password is on a card in your room. | La nueva contraseña está en una tarjeta en su habitación.
+Okay. The new password is on a card in your room. | Bien. La nueva contraseña está en una tarjeta en su habitación.
+Sorry, I'm not in my room. I'm at the restaurant. | Perdón, no estoy en mi habitación. Estoy en el restaurante.
+No problem. I'll send it to your phone. | No hay problema. Se la envío a su teléfono.
+Who calls Ariel? => The front desk | ¿Quién llama a Ariel? → La recepción.
+What is the problem? => The password isn't correct. | ¿Cuál es el problema? → La contraseña no es correcta.
+Where will Sam send the password? => To his phone | ¿A dónde enviará Sam la contraseña? → A su teléfono.
+Do you know the new neighbor? | ¿Conoces al vecino nuevo?
+He's a doctor. He works at the hospital. | Es médico. Trabaja en el hospital.
+Does he live alone? | ¿Vive solo?
+No, he doesn't. He lives with his wife and two children. | No. Vive con su esposa y sus dos hijos.
+What does Raj do? => He's a doctor. | ¿A qué se dedica Raj? → Es médico.
+Who does Raj live with? => His wife and two children | ¿Con quién vive Raj? → Con su esposa y sus dos hijos.
+I'm a data analyst. I'm learning English for my job. | Soy analista de datos. Estoy aprendiendo inglés para mi trabajo.
+Who do you live with? | ¿Con quién vives?
+I live with my parents and my sister. | Vivo con mis padres y mi hermana.
+How many people are in your family? | ¿Cuántas personas hay en tu familia?
+There are five people in my family. | Hay cinco personas en mi familia.
+Where do you live? | ¿Dónde vives?
+I live in an apartment in Lima. | Vivo en un departamento en Lima.
+What is your apartment like? | ¿Cómo es tu departamento?
+It's small but nice. It has two bedrooms. | Es pequeño pero bonito. Tiene dos dormitorios.
+Is there a park near your home? | ¿Hay un parque cerca de tu casa?
+Yes, there is. There's a big park next to my building. | Sí, hay. Hay un parque grande al lado de mi edificio.
+A little. I'm cooking dinner. | Un poco. Estoy cocinando la cena.
+What are you cooking? | ¿Qué estás cocinando?
+I'm making pasta, and my sister is helping me. | Estoy haciendo pasta y mi hermana me está ayudando.
+Can I come to your house? | ¿Puedo ir a tu casa?
+Yes, of course. Dinner is at eight. | Sí, claro. La cena es a las ocho.
+Can you cook? | ¿Sabes cocinar?
+Yes, I can. I can make rice with chicken. | Sí. Sé hacer arroz con pollo.
+Can you swim? | ¿Sabes nadar?
+Yes, I can, but I can't swim very well. | Sí, pero no nado muy bien.
+Can you play an instrument? | ¿Sabes tocar algún instrumento?
+Not yet, but I'm learning the guitar. | Todavía no, pero estoy aprendiendo guitarra.
+I live with my parents and my dog. | Vivo con mis padres y mi perro.
+My goal is to travel to the United States. | Mi meta es viajar a Estados Unidos.
+In my free time, I play soccer and watch movies. | En mi tiempo libre juego fútbol y veo películas.
+What is Ariel's goal? => To travel to the United States | ¿Cuál es la meta de Ariel? → Viajar a Estados Unidos.
+What does he do in his free time? => Plays soccer and watches movies | ¿Qué hace en su tiempo libre? → Juega fútbol y ve películas.
+I take the bus, and I usually listen to music. | Tomo el bus y normalmente escucho música.
+At 11 a.m. I have a short break with my friends. | A las 11 a.m. tomo un descanso corto con mis amigos.
+I have a short break with my friends. | Tomo un descanso corto con mis amigos.
+We call it a "coffee break". | Lo llamamos "coffee break" (pausa para el café).
+In the afternoon, I usually work at my desk. | En la tarde normalmente trabajo en mi escritorio.
+What is a "coffee break"? => A short break with friends | ¿Qué es un "coffee break"? → Un descanso corto con amigos.
+What does he do on the bus? => Listens to music | ¿Qué hace en el bus? → Escucha música.
+On Monday I am having dinner with my parents. | El lunes voy a cenar con mis padres.
+On Tuesday and Wednesday I am painting my bedroom. | El martes y el miércoles voy a pintar mi dormitorio.
+On Thursday I am singing at my cousin's birthday party. | El jueves voy a cantar en la fiesta de cumpleaños de mi primo.
+I am a little nervous about the song, but I am practicing every night. | Estoy un poco nervioso por la canción, pero estoy practicando todas las noches.
+My friend Kim is helping me with the English words. | Mi amiga Kim me está ayudando con las palabras en inglés.
+But on Saturday I am staying at home and watching a movie. | Pero el sábado me quedo en casa a ver una película.
+What is Ariel doing on Tuesday and Wednesday? => Painting his bedroom | ¿Qué hace Ariel el martes y el miércoles? → Pinta su dormitorio.
+When is the birthday party? => Thursday | ¿Cuándo es la fiesta de cumpleaños? → El jueves.
+Who is helping him with English? => Kim | ¿Quién lo ayuda con el inglés? → Kim.
+What is he doing on Saturday? => Staying at home and watching a movie | ¿Qué hace el sábado? → Se queda en casa y ve una película.
+Hi everyone! I'm Ariel, the new student. I'm from Peru. I'm very happy to join the class. Nice to meet you all! | ¡Hola a todos! Soy Ariel, el estudiante nuevo. Soy de Perú. Estoy muy contento de unirme a la clase. ¡Mucho gusto a todos!
+I'm Ariel, the new student. | Soy Ariel, el estudiante nuevo.
+I'm very happy to join the class. | Estoy muy contento de unirme a la clase.
+I often cook dinner in the evening. | A menudo cocino la cena en la noche.
+My sister starts work at nine. | Mi hermana empieza a trabajar a las nueve.
+She checks her phone every morning. | Ella revisa su teléfono todas las mañanas.
+She has lunch with her friends. | Ella almuerza con sus amigas.
 `
