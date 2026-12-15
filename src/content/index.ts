@@ -58,6 +58,8 @@ export interface DiagItem {
   level: Level
   audio?: string
   textId?: string
+  /** Unidad A1 de la Ruta que evalúa la pregunta (solo preguntas A1). */
+  unit?: string
   exercise: Exercise
 }
 function diag(src: string, skill: Skill, prefix: string): DiagItem[] {
@@ -66,12 +68,14 @@ function diag(src: string, skill: Skill, prefix: string): DiagItem[] {
     .map((l) => l.trim())
     .filter(Boolean)
     .map((l, i) => {
-      const [level, extra, prompt, opts] = l.split('|').map((s) => s.trim())
+      const [tag, extra, prompt, opts] = l.split('|').map((s) => s.trim())
+      const [level, unit] = tag.split(/\s+/)
       const id = `${prefix}${i + 1}`
       return {
         id,
         skill,
         level: level as Level,
+        unit,
         audio: skill === 'listening' ? extra : undefined,
         textId: skill === 'reading' ? extra : undefined,
         exercise: parseExercise(`C:${prompt} | ${opts} | `, id),

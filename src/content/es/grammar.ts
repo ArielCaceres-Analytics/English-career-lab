@@ -31,10 +31,11 @@ Is the class at ten? | ¿La clase es a las diez?
 We are not ready yet. | Todavía no estamos listos.
 I am not a teacher. | No soy profesor.
 She is not from Mexico. | Ella no es de México.
-Are you a data analyst? | ¿Eres analista de datos?
+Are you a nurse? | ¿Eres enfermera?
 Is the bus late? | ¿El bus está retrasado?
 They are not in the kitchen. | Ellos no están en la cocina.
 I'm happy. | Estoy feliz.
+I am a teacher. | Soy profesor.
 She is my sister. | Ella es mi hermana.
 I am 30 years old. | Tengo 30 años.
 They are in Lima. | Ellos están en Lima.
@@ -88,13 +89,13 @@ She is from Cusco. | Ella es de Cusco.
 It is cold. | Está frío.
 She is my sister. Her name is Linda. | Ella es mi hermana. Se llama Linda.
 They are happy with their house. | Están contentos con su casa.
-The app is fast. Its design is simple. | La app es rápida. Su diseño es simple.
+The dog is happy. Its tail is long. | El perro está feliz. Su cola es larga.
 My name is Carlos. | Mi nombre es Carlos.
 Is your email correct? | ¿Tu correo es correcto?
 He is my friend. | Él es mi amigo.
 Pedro is my brother. His room is next to my room. | Pedro es mi hermano. Su cuarto está al lado de mi cuarto.
 Ana and Luis are my friends. Their house is in Lima. | Ana y Luis son mis amigos. Su casa está en Lima.
-The app is great. Its interface is simple. | La app es genial. Su interfaz es simple.
+The hotel is great. Its pool is big. | El hotel es genial. Su piscina es grande.
 This is my new phone. | Este es mi teléfono nuevo.
 I love my city. | Me encanta mi ciudad.
 We love our house. | Nos encanta nuestra casa.
@@ -137,8 +138,9 @@ These are books. | Estos son libros.
 Those are big cities. | Esas son ciudades grandes.
 This is my key. | Esta es mi llave.
 They are men. | Ellos son hombres.
-I am an analyst. | Soy analista.
+I am an engineer. | Soy ingeniero.
 These are boxes. | Estas son cajas.
+I am a teacher. | Soy profesor.
 These shoes are new. | Estos zapatos son nuevos.
 I have three children. | Tengo tres hijos.
 That is my car. | Ese es mi carro.
@@ -166,7 +168,7 @@ We live in the same city. | Vivimos en la misma ciudad.
 My brother goes to the gym after work. | Mi hermano va al gimnasio después del trabajo.
 The class starts at 9 a.m. | La clase empieza a las 9 a. m.
 You learn very fast. | Aprendes muy rápido.
-She fixes the bugs in the code. | Ella corrige los errores del código.
+She washes the dishes after dinner. | Ella lava los platos después de la cena.
 She works from home on Fridays. | Ella trabaja desde casa los viernes.
 I clean my room on Saturdays. | Limpio mi cuarto los sábados.
 He has a big family. | Él tiene una familia grande.
@@ -175,7 +177,7 @@ We use the bus every day. | Usamos el bus todos los días.
 My grandmother watches TV at night. | Mi abuela ve televisión en la noche.
 Laura does her homework after school. | Laura hace su tarea después del colegio.
 They live in Lima. | Ellos viven en Lima.
-The app updates every night. | La app se actualiza todas las noches.
+The shop opens at nine every day. | La tienda abre a las nueve todos los días.
 Carlos studies English every day. | Carlos estudia inglés todos los días.
 I work with Excel every day. | Trabajo con Excel todos los días.
 She reads the news every morning. | Ella lee las noticias todas las mañanas.
@@ -190,7 +192,7 @@ It leaves at six. | Sale a las seis.
 Ana fixes the errors. | Ana corrige los errores.
 She works in a big hospital. | Ella trabaja en un hospital grande.
 He has two monitors. | Él tiene dos monitores.
-I work with data. | Trabajo con datos.
+I work in a hospital. | Trabajo en un hospital.
 The train leaves every hour. | El tren sale cada hora.
 My brother studies medicine. | Mi hermano estudia medicina.
 They go to the park. | Ellos van al parque.
@@ -199,7 +201,7 @@ We take the bus every day. | Tomamos el bus todos los días.
 The tool has a lot of features. | La herramienta tiene muchas funciones.
 Luis studies English at night. | Luis estudia inglés en las noches.
 She watches the news every night. | Ella ve las noticias todas las noches.
-The app fixes the format automatically. | La app corrige el formato automáticamente.
+My dad fixes cars in his garage. | Mi papá arregla carros en su garaje.
 They live near the beach. | Ellos viven cerca de la playa.
 He works in a bank | Él trabaja en un banco.
 My parents live in Cusco | Mis padres viven en Cusco.
@@ -545,12 +547,12 @@ Do you have any questions? | ¿Tienes alguna pregunta?
 We don't have any time today. | Hoy no tenemos nada de tiempo.
 How many eggs do you need? | ¿Cuántos huevos necesitas?
 How much time do we have? | ¿Cuánto tiempo tenemos?
-I need some information about the project. | Necesito algo de información sobre el proyecto.
+I need some information about the trip. | Necesito información sobre el viaje.
 Can you give me some advice? | ¿Me puedes dar algún consejo?
 There is a lot of data in this table. | Hay muchos datos en esta tabla.
 Would you like some coffee? | ¿Te gustaría un poco de café?
 We don't have many friends in Chile. | No tenemos muchos amigos en Chile.
-I received some feedback from my manager. | Recibí algunos comentarios de mi jefe.
+My mom gave me some advice. | Mi mamá me dio un consejo.
 The company uses three types of software. | La empresa usa tres tipos de software.
 There are some apples in the kitchen. | Hay algunas manzanas en la cocina.
 Are there any duplicates? | ¿Hay duplicados?
@@ -567,7 +569,7 @@ Do you have any feedback? | ¿Tienes algún comentario?
 How many brothers do you have? | ¿Cuántos hermanos tienes?
 How much time do you need? | ¿Cuánto tiempo necesitas?
 We don't have any duplicates. | No tenemos duplicados.
-There is a lot of data. | Hay muchos datos.
+There is a lot of traffic. | Hay mucho tráfico.
 I don't have any questions. | No tengo preguntas.
 How many chairs are there? | ¿Cuántas sillas hay?
 How much does it cost? | ¿Cuánto cuesta?
@@ -644,7 +646,7 @@ He is reading a new book this week. | Esta semana está leyendo un libro nuevo.
 We study English every day. | Estudiamos inglés todos los días.
 She is having coffee now. Call her later. | Ella está tomando café ahora. Llámala más tarde.
 I need more time to finish. | Necesito más tiempo para terminar.
-Is he testing the code? | ¿Él está probando el código?
+Is he playing the piano? | ¿Él está tocando el piano?
 The lights aren't working right now. | Las luces no funcionan ahora mismo.
 I am writing a message now. | Estoy escribiendo un mensaje ahora.
 She is cleaning the kitchen at the moment. | Ella está limpiando la cocina en este momento.

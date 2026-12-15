@@ -134,12 +134,12 @@ C: Do you have ___ questions? | some ~ *any ~ a | Pregunta → any.
 C: We don't have ___ time today. | some ~ *any ~ many | Negativo → any.
 C: How ___ eggs do you need? | much ~ *many ~ any | "Eggs" es contable → many.
 C: How ___ time do we have? | many ~ *much ~ any | "Time" es incontable → much.
-C: I need some ___ about the project. | informations ~ *information ~ an information | "Information" es incontable: sin -s.
+C: I need some ___ about the trip. | informations ~ *information ~ an information | "Information" es incontable: sin -s.
 C: Can you give me some ___? | advices ~ *advice ~ an advice | "Advice" es incontable.
 C: There is ___ data in this table. | many ~ *a lot of ~ a | "A lot of" sirve con incontables.
 C: Would you like ___ coffee? | any ~ *some ~ many | Para ofrecer se usa "some".
 C: We don't have ___ friends in Chile. | much ~ *many ~ some | Contable plural en negativo → many.
-C: I received ___ feedback from my manager. | a ~ *some ~ many | "Feedback" es incontable → some.
+C: My mom gave me ___ advice. | a ~ *some ~ many | "Advice" es incontable → some.
 C: The company uses three types of ___. | softwares ~ *software ~ a software | "Software" no tiene plural.
 F: There are ___ apples in the kitchen. (algunas) | some | Afirmativo → some.
 F: Are there ___ duplicates? | any | Pregunta → any.
@@ -156,7 +156,7 @@ O: Do you have any feedback? | any en preguntas.
 O: How many brothers do you have? | How many + contable.
 O: How much time do you need? | How much + incontable.
 O: We don't have any duplicates. | any en negativo.
-O: There is a lot of data. | a lot of + incontable.
+O: There is a lot of traffic. | a lot of + incontable.
 T: Escribe en negativo | I have some questions. | I don't have any questions. ~ I do not have any questions. | Negativo: some → any.
 T: Escribe la pregunta | You have some feedback. | Do you have any feedback? | Pregunta: some → any.
 T: Haz la pregunta con How many | There are 30 chairs. | How many chairs are there? | Contable → How many.
@@ -195,7 +195,7 @@ C: He ___ a new book this week. | read ~ *is reading ~ reading | This week (temp
 C: We ___ English every day. | are studying ~ *study ~ studying | Every day → presente simple.
 C: She ___ coffee now. Call her later. | drinks ~ *is having ~ have | Ahora → continuo.
 C: I ___ more time to finish. | am needing ~ *need ~ needing | "Need" no se usa en continuo.
-C: Is he ___ the code? | test ~ *testing ~ tests | Continuo: is + verbo-ing.
+C: Is he ___ the piano? | play ~ *playing ~ plays | Continuo: is + verbo-ing.
 C: The lights ___ right now. | doesn't work ~ *aren't working ~ not working | Ahora + plural → aren't working.
 F: I ___ (write) a message now. | am writing ~ 'm writing | am + writing (write pierde la e).
 F: She ___ (clean) the kitchen at the moment. | is cleaning ~ 's cleaning | is + cleaning.

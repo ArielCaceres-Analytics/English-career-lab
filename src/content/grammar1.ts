@@ -44,11 +44,11 @@ O: Is the class at ten? | Pregunta: Is + sujeto + resto.
 O: We are not ready yet. | Negativo: are not.
 T: Escribe en negativo | I am a teacher. | I am not a teacher. ~ I'm not a teacher. | Agrega "not" después de "am".
 T: Escribe en negativo | She is from Mexico. | She is not from Mexico. ~ She isn't from Mexico. ~ She's not from Mexico. | Agrega "not" después de "is".
-T: Escribe la pregunta | You are a data analyst. | Are you a data analyst? | Invierte: Are + you.
+T: Escribe la pregunta | You are a nurse. | Are you a nurse? | Invierte: Are + you.
 T: Escribe la pregunta | The bus is late. | Is the bus late? | Invierte: Is + the bus.
 T: Escribe en negativo | They are in the kitchen. | They are not in the kitchen. ~ They aren't in the kitchen. ~ They're not in the kitchen. | are + not.
 T: Escribe con contracción | I am happy. | I'm happy. | I am = I'm.
-E: I is a data analyst. | I am a data analyst. ~ I'm a data analyst. | Con "I" siempre "am", nunca "is".
+E: I is a teacher. | I am a teacher. ~ I'm a teacher. | Con "I" siempre "am", nunca "is".
 E: She are my sister. | She is my sister. ~ She's my sister. | Con "she" se usa "is".
 E: I have 30 years. | I am 30 years old. ~ I'm 30 years old. ~ I am 30. ~ I'm 30. | La edad se dice con "to be": I am 30 (years old).
 E: They is in Lima. | They are in Lima. ~ They're in Lima. | Con "they" se usa "are".
@@ -113,7 +113,7 @@ T: Reemplaza "Maria" por un pronombre | Maria is from Cusco. | She is from Cusco
 T: Reemplaza "The coffee" por un pronombre | The coffee is cold. | It is cold. ~ It's cold. | The coffee → it.
 E: She is my sister. His name is Linda. | She is my sister. Her name is Linda. | Linda es mujer → her, no his.
 E: They are happy with they house. | They are happy with their house. | Posesivo de they → their.
-E: The app is fast. It's design is simple. | The app is fast. Its design is simple. | "It's" significa "it is". El posesivo es "its".
+E: The dog is happy. It's tail is long. | The dog is happy. Its tail is long. | "It's" significa "it is". El posesivo es "its".
 E: Me name is Carlos. | My name is Carlos. | "Me" no es posesivo. Se dice "my".
 E: Is you're email correct? | Is your email correct? | "You're" = you are. Posesivo: your.
 E: Him is my friend. | He is my friend. ~ He's my friend. | Como sujeto se usa "he", no "him".`,
@@ -165,9 +165,9 @@ T: Escribe en plural | This is a book. | These are books. | This → these, is �
 T: Escribe en plural | That is a big city. | Those are big cities. | That → those, city → cities.
 T: Escribe en singular | These are my keys. | This is my key. | These → this, are → is.
 T: Escribe en plural | He is a man. | They are men. | He → they, man → men.
-T: Completa con a o an | I am ___ analyst. | I am an analyst. ~ I'm an analyst. | analyst empieza con vocal.
+T: Completa con a o an | I am ___ engineer. | I am an engineer. ~ I'm an engineer. | engineer empieza con vocal.
 T: Escribe en plural | This is a box. | These are boxes. | box → boxes.
-E: I am data analyst. | I am a data analyst. ~ I'm a data analyst. | La profesión lleva artículo: a data analyst.
+E: I am teacher. | I am a teacher. ~ I'm a teacher. | La profesión lleva artículo: a teacher.
 E: She is a engineer. | She is an engineer. ~ She's an engineer. | "engineer" empieza con vocal → an.
 E: This shoes are new. | These shoes are new. | Plural → these.
 E: I have three childs. | I have three children. | Plural irregular: children.
@@ -200,7 +200,7 @@ C: We ___ in the same city. | lives ~ *live ~ is live | Con "we" el verbo no cam
 C: My brother ___ to the gym after work. | go ~ *goes ~ gos | go → goes.
 C: The class ___ at 9 a.m. | start ~ *starts ~ is start | "The class" = it → starts.
 C: You ___ very fast. | learns ~ *learn ~ learning | Con "you" el verbo no cambia.
-C: She ___ the bugs in the code. | fixs ~ *fixes ~ fix | Termina en x → + es.
+C: She ___ the dishes after dinner. | washs ~ *washes ~ wash | Termina en sh → + es.
 F: She ___ (work) from home on Fridays. | works | he/she/it + s.
 F: I ___ (clean) my room on Saturdays. | clean | Con "I" no cambia.
 F: He ___ (have) a big family. | has | have → has.
@@ -209,7 +209,7 @@ F: We ___ (use) the bus every day. | use | Con "we" no cambia.
 F: My grandmother ___ (watch) TV at night. | watches | Termina en ch → + es.
 F: Laura ___ (do) her homework after school. | does | do → does.
 F: They ___ (live) in Lima. | live | Con "they" no cambia.
-F: The app ___ (update) every night. | updates | it → updates.
+F: The shop ___ (open) at nine every day. | opens | it → opens.
 F: Carlos ___ (study) English every day. | studies | Consonante + y → ies.
 O: I work with Excel every day. | Sujeto + verbo + complemento + frecuencia.
 O: She reads the news every morning. | she + reads.
@@ -225,7 +225,7 @@ T: Cambia el sujeto a "It" | The buses leave at six. | It leaves at six. | it �
 T: Cambia el sujeto a "Ana" | I fix the errors. | Ana fixes the errors. | fix → fixes.
 E: She work in a big hospital. | She works in a big hospital. | Con she el verbo lleva -s.
 E: He have two monitors. | He has two monitors. | have → has.
-E: I works with data. | I work with data. | Con "I" el verbo no lleva -s.
+E: I works in a hospital. | I work in a hospital. | Con "I" el verbo no lleva -s.
 E: The train leave every hour. | The train leaves every hour. | it → leaves.
 E: My brother studys medicine. | My brother studies medicine. | study → studies.
 E: They goes to the park. | They go to the park. | Con they el verbo no cambia.`,

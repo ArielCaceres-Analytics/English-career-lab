@@ -1,0 +1,78 @@
+import { describe, expect, it } from 'vitest'
+import { ROUTE } from '../src/content/route'
+import { MODULES, modulesOf, topicByIdCourse } from '../src/lib/course'
+import { scoreDiagnostic } from '../src/lib/diagnostic'
+import { buildMock, buildUnitEval, currentUnit, missingPrereqs, MOCK, mockVerdict, UNIT_EVAL, unitSummary } from '../src/lib/route'
+import type { Profile } from '../src/types'
+
+const profile = (topics: Profile['topics'] = {}): Profile => ({ startDate: '2026-12-01', newWordsPerDay: 15, rate: 0.9, lessons: {}, weekends: {}, introducedWords: 0, topics })
+const pass = { tests: [{ date: '2026-12-10', ts: 1, ok: 9, total: 10, passed: true }], confirmations: [] }
+
+describe('Ruta de aprendizaje A1', () => {
+  it('tiene 6 unidades A1 que solo enlazan temas existentes de General English A1', () => {
+    expect(ROUTE.filter((u) => u.level === 'A1')).toHaveLength(6)
+    for (const u of ROUTE)
+      for (const id of u.topics) {
+        const t = topicByIdCourse(id)
+        expect(t, `${u.id} ${id}`).toBeTruthy()
+        expect(MODULES.find((m) => m.id === t!.moduleId)!.track, id).toBe('general')
+        expect(t!.level, id).toBe(u.level)
+      }
+  })
+
+  it('cada tema A1 de General English está en una sola unidad (como tema o como extra)', () => {
+    const where = new Map<string, string[]>()
+    for (const u of ROUTE) for (const id of [...u.topics, ...(u.extra ?? [])]) where.set(id, [...(where.get(id) ?? []), u.id])
+    for (const t of modulesOf('general').flatMap((m) => m.topics).filter((t) => t.level === 'A1')) expect(where.get(t.id), t.id).toHaveLength(1)
+  })
+
+  it('los requisitos son temas de Grammar de unidades anteriores', () => {
+    ROUTE.forEach((u, i) => {
+      const before = new Set(ROUTE.slice(0, i).flatMap((x) => x.topics))
+      for (const id of u.requires ?? []) {
+        expect(id.startsWith('g'), id).toBe(true)
+        expect(before.has(id), `${u.id} requiere ${id}`).toBe(true)
+      }
+    })
+  })
+
+  it('la unidad actual es la primera sin terminar y el aviso de requisitos nunca incluye lo dominado', () => {
+    expect(currentUnit(profile(), []).id).toBe('a1-1')
+    const done = Object.fromEntries(ROUTE[0].topics.map((id) => [id, pass]))
+    expect(currentUnit(profile(done), []).id).toBe('a1-2')
+    expect(unitSummary(ROUTE[0], profile(done), []).complete).toBe(true)
+    expect(missingPrereqs('g04', profile(), []).map((t) => t.id)).toEqual(['g01'])
+    expect(missingPrereqs('g04', profile({ g01: pass }), [])).toEqual([])
+    expect(missingPrereqs('g01', profile(), [])).toEqual([])
+  })
+
+  it('la evaluación de unidad saca 20 preguntas distintas de las pruebas de sus temas', () => {
+    for (const u of ROUTE) {
+      const q = buildUnitEval(u)
+      expect(q.length, u.id).toBe(UNIT_EVAL.size)
+      expect(new Set(q.map((x) => x.exercise.id)).size, u.id).toBe(q.length)
+      for (const x of q) expect(u.topics.includes(x.topic.id), x.exercise.id).toBe(true)
+      // Todos los temas de la unidad aparecen.
+      expect(new Set(q.map((x) => x.topic.id)).size, u.id).toBe(u.topics.length)
+    }
+  })
+
+  it('el simulacro A1 respeta las cuotas por habilidad y el veredicto exige total y cada habilidad', () => {
+    const q = buildMock()
+    for (const [s, n] of Object.entries(MOCK.quota)) expect(q.filter((x) => x.skill === s).length, s).toBe(n)
+    expect(new Set(q.map((x) => x.exercise.id)).size).toBe(q.length)
+    const all = mockVerdict(q, q.map(() => true))
+    expect(all.ready).toBe(true)
+    // 100 % en todo menos audio (0 %): el total pasa el 70 %, pero una habilidad no llega al 60 %.
+    const noListening = mockVerdict(q, q.map((x) => x.skill !== 'listening'))
+    expect(noListening.ok / noListening.total).toBeGreaterThanOrEqual(MOCK.pass)
+    expect(noListening.ready).toBe(false)
+  })
+
+  it('el diagnóstico recomienda la primera unidad A1 con errores', () => {
+    const units = ROUTE.map((u) => u.id)
+    const a = (unit: string, correct: boolean) => ({ level: 'A1' as const, skill: 'grammar' as const, correct, unit })
+    expect(scoreDiagnostic([a('a1-1', true), a('a1-2', true), a('a1-3', false), a('a1-5', false)], units).startUnit).toBe('a1-3')
+    expect(scoreDiagnostic([a('a1-1', true), a('a1-6', true)], units).startUnit).toBe('a2')
+  })
+})

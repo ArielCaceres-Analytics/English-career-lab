@@ -556,3 +556,12 @@ table.mini th { font-size: 0.78rem; color: var(--muted); text-transform: upperca
 .ruta-item-wrap { display: flex; flex-direction: column; gap: 0.5rem; }
 .block-title { margin: 0.8rem 0 0.1rem; font-size: 1.1rem; }
 .track-bars .bar-row span:first-child { min-width: 9rem; }
+
+/* Ruta de aprendizaje */
+.unit { display: flex; flex-direction: column; gap: 0.6rem; }
+.unit-current { border-color: var(--brand); }
+.unit-head { display: flex; gap: 0.8rem; align-items: center; text-align: left; background: none; border: 0; padding: 0; color: inherit; font: inherit; cursor: pointer; width: 100%; }
+.unit-head .grow { display: flex; flex-direction: column; gap: 0.15rem; flex: 1; }
+.unit-title { font-size: 1.1rem; }
+.unit .list { display: flex; flex-direction: column; gap: 0.4rem; }
+.prereq a { font-weight: 600; }

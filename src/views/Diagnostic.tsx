@@ -4,6 +4,8 @@ import { VoiceTry } from '../components/Listening'
 import { Card, Header, pct, Progress, Speak } from '../components/ui'
 import { LEVELS, scoreDiagnostic } from '../lib/diagnostic'
 import { useStore, useStudyTimer } from '../store'
+import { ROUTE, unitById } from '../content/route'
+import { unitLabel } from '../lib/route'
 import { SKILL_ES, type Skill } from '../types'
 
 const SECTION_ES: Record<string, string> = { grammar: 'Gramática', vocabulary: 'Vocabulario', listening: 'Escucha', reading: 'Lectura' }
@@ -19,7 +21,7 @@ export function DiagnosticView() {
   const result = profile.diagnostic
 
   const finishTest = async (all: boolean[]) => {
-    const r = scoreDiagnostic(items.map((it, k) => ({ level: it.level, skill: it.skill, correct: all[k] })))
+    const r = scoreDiagnostic(items.map((it, k) => ({ level: it.level, skill: it.skill, correct: all[k], unit: it.unit })), ROUTE.map((u) => u.id))
     await updateProfile((p) => ({ ...p, diagnostic: r }))
   }
 
@@ -28,7 +30,7 @@ export function DiagnosticView() {
       <div>
         <Header title="Prueba diagnóstica" subtitle="60 preguntas + 5 tareas de habla · 30–40 minutos" back="#/" />
         <Card>
-          <p>Evalúa gramática (20), vocabulario (15), comprensión auditiva (15) y lectura (10), desde A1 hasta B2. Al final verás tu nivel estimado y tus habilidades más débiles.</p>
+          <p>Evalúa tu inglés general (vida diaria, sin vocabulario técnico): gramática (20), vocabulario (15), comprensión auditiva (15) y lectura (10), desde A1 hasta B2. Al final verás tu nivel estimado, tus habilidades más débiles y en qué unidad de la Ruta te conviene empezar.</p>
           <p className="warn-box">
             Esta prueba es una <b>estimación orientativa</b> para organizar tu estudio. <b>No equivale a una certificación oficial</b> (como Cambridge, TOEFL o IELTS). Para una referencia externa gratuita puedes usar EF SET.
           </p>
@@ -162,12 +164,10 @@ function DiagnosticResultView({ result, onRetake }: { result: ReturnType<typeof 
         </p>
       </Card>
       <Card>
-        <p>
-          El plan empieza por la lección 1 aunque tengas buen nivel: las primeras lecciones son rápidas y construyen tu vocabulario de Data Analyst. Si sientes que una lección es demasiado fácil, complétala rápido y avanza.
-        </p>
+        <StartUnit result={result} />
         <div className="row">
-          <a className="btn primary" href="#/">
-            Ir a mi plan de hoy
+          <a className="btn primary" href="#/ruta">
+            Ir a la Ruta
           </a>
           <button className="btn" onClick={onRetake}>
             Repetir diagnóstico
@@ -175,5 +175,21 @@ function DiagnosticResultView({ result, onRetake }: { result: ReturnType<typeof 
         </div>
       </Card>
     </div>
+  )
+}
+
+/** Recomendación de la unidad de la Ruta en la que empezar. */
+function StartUnit({ result }: { result: NonNullable<ReturnType<typeof useStore>['profile']['diagnostic']> }) {
+  const u = result.startUnit ? unitById(result.startUnit) : undefined
+  if (!result.startUnit)
+    return <p>Este resultado es de la versión anterior del diagnóstico. Repítelo para saber en qué unidad de la Ruta empezar.</p>
+  return u ? (
+    <p>
+      📍 Te recomendamos empezar en la <b>{unitLabel(u)}</b> ({u.titleEs}): ahí fallaste las primeras preguntas de nivel A1. Las unidades anteriores puedes repasarlas rápido o saltarlas; nada se bloquea.
+    </p>
+  ) : (
+    <p>
+      📍 Respondiste bien todas las preguntas A1. Haz el <a href="#/ruta/simulacro">simulacro A1</a> para confirmarlo; si lo apruebas, tu siguiente paso es A2 (las unidades A2 se agregan en la próxima etapa).
+    </p>
   )
 }

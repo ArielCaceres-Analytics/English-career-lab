@@ -115,7 +115,7 @@ C: "Are you ready?" — "Yes, ___." | *I am ~ I'm ~ I is | En la respuesta corta
     prueba: `
 C: Pedro is my brother. ___ room is next to my room. | *His ~ Her ~ Their | El dueño es Pedro (un hombre) → his.
 C: Ana and Luis are my friends. ___ house is in Lima. | His ~ *Their ~ Our | Varios dueños → their.
-C: The app is great. ___ interface is simple. | *Its ~ It's ~ His | De una cosa → its (sin apóstrofo).
+C: The hotel is great. ___ pool is big. | *Its ~ It's ~ His | De una cosa → its (sin apóstrofo).
 C: ___ is my new phone. | It ~ *This ~ Its | Para presentar algo cercano: This is…
 F: I love ___ city. (mi) | my | "Mi" = my.
 F: We love ___ house. (nuestra) | our | "Nuestra" = our.
@@ -231,7 +231,7 @@ C: We ___ the bus every day. | *take ~ takes ~ taking | Con "we" el verbo no cam
 C: The tool ___ a lot of features. | have ~ *has ~ haves | Con it, have → has.
 F: Luis ___ (study) English at night. | studies | Consonante + y → ies.
 F: She ___ (watch) the news every night. | watches | Termina en ch → es.
-F: The app ___ (fix) the format automatically. | fixes | Termina en x → es.
+F: My dad ___ (fix) cars in his garage. | fixes | Termina en x → es.
 F: They ___ (live) near the beach. | live | Con they no hay -s.
 E: He work in a bank. | He works in a bank | Con he el verbo lleva -s.
 E: My parents lives in Cusco. | My parents live in Cusco | "My parents" es plural: sin -s.

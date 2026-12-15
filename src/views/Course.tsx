@@ -9,7 +9,6 @@ import {
   errorsByCourseTopic,
   LEVELS,
   levelOf,
-  moduleById,
   MODULES,
   modulesOf,
   moduleSummary,
@@ -31,6 +30,8 @@ import { shuffle } from '../lib/normalize'
 import { useStore, useStudyTimer } from '../store'
 import type { Exercise, Ficha } from '../types'
 import { displayWord, grammarWords, groupOf, posEs, spoken, WORD_GROUPS } from '../lib/words'
+import { missingPrereqs, todayUnit, unitLabel } from '../lib/route'
+import { unitOfTopic } from '../content/route'
 
 // ------------------------------------------------------------ piezas comunes
 
@@ -72,7 +73,8 @@ export function HomeView() {
   const { profile, attempts, cards } = useStore()
   const last = profile.lastTopic ? topicByIdCourse(profile.lastTopic) : undefined
   const active = MODULES.filter((m) => m.topics.length)
-  const firstNext = active.map((m) => moduleSummary(m, profile, attempts).next).find(Boolean)
+  const today = todayUnit(profile, attempts)
+  const firstNext = today.s.next ?? active.map((m) => moduleSummary(m, profile, attempts).next).find(Boolean)
   const cont = last ?? firstNext
   const due = dueCards(cards)
   const conf = pendingConfirmations(profile, attempts)
@@ -100,7 +102,9 @@ export function HomeView() {
             <h3>🗓️ Sesión de hoy</h3>
             <p className="muted">
               {due.length ? `Empieza con tus ${due.length} tarjetas de repaso (vocabulario y errores, unos 10 minutos). ` : 'No tienes tarjetas pendientes de repaso. '}
-              {firstNext ? `Luego sigue con el tema ${firstNext.n} de ${moduleById(firstNext.moduleId)!.name}.` : ''}
+              {today.s.next
+                ? `Luego sigue la Ruta: ${today.label} (${today.s.mastered}/${today.s.total} temas dominados), tema de ${today.moduleName}.`
+                : `Terminaste los temas de la ${today.label}: haz su evaluación o el simulacro A1.`}
             </p>
           </div>
           <div className="row wrap">
@@ -109,11 +113,18 @@ export function HomeView() {
                 Repasar {due.length}
               </a>
             )}
-            {firstNext && (
-              <a className="btn primary" href={topicHref(firstNext)}>
-                {firstNext.titleEs} →
+            {today.s.next ? (
+              <a className="btn primary" href={topicHref(today.s.next)}>
+                {today.s.next.titleEs} →
+              </a>
+            ) : (
+              <a className="btn primary" href={`#/ruta/${today.u.id}/evaluacion`}>
+                Evaluación de la unidad →
               </a>
             )}
+            <a className="btn" href="#/ruta">
+              Ver la Ruta
+            </a>
           </div>
         </div>
       </section>
@@ -178,7 +189,7 @@ export function HomeView() {
       </section>
       {!profile.diagnostic && (
         <p className="muted small center">
-          ¿Primera vez? Haz el <a href="#/diagnostic">diagnóstico de nivel</a> (20 minutos) para saber por dónde empezar.
+          ¿Primera vez? Haz el <a href="#/diagnostic">diagnóstico de nivel</a> (30 minutos) para saber en qué unidad de la Ruta empezar.
         </p>
       )}
     </div>
@@ -793,6 +804,39 @@ function MasteryTest({ t }: { t: Topic }) {
   )
 }
 
+/** Unidad de la Ruta del tema y aviso suave si conviene repasar algo antes (nunca bloquea). */
+function PrereqNote({ t }: { t: Topic }) {
+  const { profile, attempts } = useStore()
+  const [hide, setHide] = useState(false)
+  const u = unitOfTopic(t.id)
+  if (!u) return null
+  const missing = missingPrereqs(t.id, profile, attempts)
+  return (
+    <>
+      <p className="small muted">
+        En la Ruta: <a href="#/ruta">{unitLabel(u)}</a>
+      </p>
+      {missing.length > 0 && !hide && (
+        <div className="msg info prereq">
+          <span>
+            💡 Te conviene dominar antes:{' '}
+            {missing.map((x, i) => (
+              <span key={x.id}>
+                {i > 0 && ', '}
+                <a href={topicHref(x)}>{x.titleEs}</a>
+              </span>
+            ))}
+            . Puedes seguir igual.
+          </span>
+          <button className="btn" onClick={() => setHide(true)}>
+            Entrar igual
+          </button>
+        </div>
+      )}
+    </>
+  )
+}
+
 export function TopicView({ m, t, sec }: { m: Module; t: Topic; sec?: string }) {
   const { profile, attempts, updateProfile } = useStore()
   useStudyTimer()
@@ -855,6 +899,7 @@ export function TopicView({ m, t, sec }: { m: Module; t: Topic; sec?: string }) 
           </div>
           <h1>{t.titleEs}</h1>
           <p className="muted en">{t.title}</p>
+          <PrereqNote t={t} />
           <div className="row wrap">
             <a className="btn" target="_blank" rel="noopener" href={videoSearchUrl(t)}>
               🎥 Buscar videos de este tema

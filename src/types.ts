@@ -132,6 +132,8 @@ export interface DiagnosticResult {
   byLevel: Record<Level, { correct: number; total: number }>
   bySkill: Record<string, { correct: number; total: number }>
   weak: Skill[]
+  /** Unidad de la Ruta en la que conviene empezar ('a1-1' … 'a1-6', o 'a2' si las A1 salieron bien). */
+  startUnit?: string
 }
 
 export type StepKey = 'review' | 'grammar' | 'listening' | 'output' | 'da'
@@ -184,6 +186,8 @@ export interface TestResult {
   ok: number
   total: number
   passed: boolean
+  /** Aciertos por habilidad (simulacros de nivel). */
+  bySkill?: Record<string, { ok: number; total: number }>
 }
 
 export interface TopicRecord {

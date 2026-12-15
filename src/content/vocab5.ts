@@ -244,4 +244,6 @@ liter | n. | litro | A liter of milk.
 meter | n. | metro | The pool is 25 meters long.
 kilometer | n. | kilómetro | My house is two kilometers from here.
 centimeter | n. | centímetro | I am 170 centimeters tall.
+tail | n. | cola | The dog is happy. Its tail is long.
+garage | n. | garaje; taller | My dad fixes cars in his garage.
 `
