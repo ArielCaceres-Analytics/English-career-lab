@@ -7,6 +7,7 @@ import { InterviewBlock, ReadingBlock, RolePlay, Theory, WritingBlock } from '..
 import { dueCards, ReviewSession } from '../components/Review'
 import { Card, Header, Speak } from '../components/ui'
 import { shuffle } from '../lib/normalize'
+import { TOPIC_ORDER } from '../lib/course'
 import { cardState } from '../lib/srs'
 import { errorsByTopic } from '../lib/stats'
 import { useStore, useStudyTimer } from '../store'
@@ -64,9 +65,9 @@ export function GrammarList() {
   const stats = errorsByTopic(attempts)
   return (
     <div>
-      <Header title="Grammar Lab" subtitle="14 temas de la fase 1 · 40 ejercicios por tema" back="#/practice" />
+      <Header title="Grammar Lab" subtitle="20 temas A1–A2 · 40 ejercicios por tema" back="#/practice" />
       <div className="list">
-        {grammarTopics.map((t) => {
+        {TOPIC_ORDER.grammar.map((id) => topicById[id]).map((t) => {
           const s = stats.get(t.id)
           const open = unlocked.has(t.id)
           return (

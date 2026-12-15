@@ -9,9 +9,13 @@ const profile = (topics: Profile['topics'] = {}): Profile => ({ startDate: '2026
 const att = (itemId: string, correct: boolean): Attempt => ({ ts: 1, date: '2026-12-10', skill: 'grammar', itemId, correct, source: 'practice' })
 
 describe('módulo Grammar', () => {
-  it('tiene 14 temas numerados del 1 al 14, en el orden del sílabo (g01 → g14)', () => {
-    expect(grammar.topics.map((t) => t.n)).toEqual(Array.from({ length: 14 }, (_, i) => i + 1))
-    expect(grammar.topics.map((t) => t.id)).toEqual(Array.from({ length: 14 }, (_, i) => `g${String(i + 1).padStart(2, '0')}`))
+  it('tiene 20 temas numerados del 1 al 20: primero A1 (can en el 6.º lugar), luego A2', () => {
+    expect(grammar.topics.map((t) => t.n)).toEqual(Array.from({ length: 20 }, (_, i) => i + 1))
+    expect(grammar.topics.map((t) => t.id)).toEqual(TOPIC_ORDER.grammar)
+    expect(grammar.topics[5].id).toBe('g11')
+    const levels = grammar.topics.map((t) => t.level)
+    expect(levels.lastIndexOf('A1')).toBeLessThan(levels.indexOf('A2'))
+    expect(new Set(grammar.topics.map((t) => t.id)).size).toBe(20)
   })
 
   it('cada tema tiene por qué importa, lista de «podrás», fichas completas, ejemplo y pista', () => {
@@ -163,7 +167,7 @@ describe('General English y Professional English', () => {
     }
     const ids = MODULES.flatMap((m) => m.topics.map((t) => t.id))
     expect(new Set(ids).size).toBe(ids.length)
-    expect(ids.length).toBe(57)
+    expect(ids.length).toBe(63)
   })
 
   it('ningún tema tiene material de un nivel más alto que el del tema', () => {
@@ -176,6 +180,6 @@ describe('General English y Professional English', () => {
     const p = profile({ d03: { tests: [{ ts: 5, date: '2026-12-10', ok: 9, total: 10, passed: true }], confirmations: [] } })
     expect(trackSummary('general', p, []).mastered).toBe(0)
     expect(trackSummary('professional', p, []).mastered).toBe(1)
-    expect(trackSummary('general', p, []).topics + trackSummary('professional', p, []).topics).toBe(57)
+    expect(trackSummary('general', p, []).topics + trackSummary('professional', p, []).topics).toBe(63)
   })
 })

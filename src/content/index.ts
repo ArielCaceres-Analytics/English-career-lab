@@ -3,6 +3,7 @@ import { parseDialogues, parseExercise, parseExercises, parseLines, parseReading
 import { grammar1 } from './grammar1'
 import { grammar2 } from './grammar2'
 import { grammar3 } from './grammar3'
+import { grammar4 } from './grammar4'
 import { vocab1 } from './vocab1'
 import { vocab2 } from './vocab2'
 import { vocab3 } from './vocab3'
@@ -17,7 +18,7 @@ import { interviewSrc, speakingSrc } from './speaking'
 import { diagGrammar, diagListening, diagReading, diagReadingTexts, diagSpeaking, diagVocab } from './diagnostic'
 export { writingTasks } from './writing'
 
-export const grammarTopics: GrammarTopic[] = [...grammar1, ...grammar2, ...grammar3].map((t) => ({
+export const grammarTopics: GrammarTopic[] = [...grammar1, ...grammar2, ...grammar3, ...grammar4].map((t) => ({
   id: t.id,
   level: t.level as Level,
   title: t.title,

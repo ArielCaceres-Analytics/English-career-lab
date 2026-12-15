@@ -1,6 +1,7 @@
 // Traducciones al español de los ejemplos de English for Data Analysts (se muestran después de responder).
 // Formato: oración en inglés | traducción. Escritas a mano por Claude (no es traducción automática).
 export const esDa = `
+Can you share your screen? | ¿Puedes compartir tu pantalla?
 I am a data analyst. | Soy analista de datos.
 I love data analysis. | Me encanta el análisis de datos.
 My data portfolio. | Mi portafolio de datos.

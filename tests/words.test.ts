@@ -1,12 +1,13 @@
 import { describe, expect, test } from 'vitest'
-import { MODULES } from '../src/lib/course'
+import { MODULES, TOPIC_ORDER } from '../src/lib/course'
 import { findWords, grammarWords, lemma, tokens } from '../src/lib/words'
 import { splitPrompt } from '../src/components/WordHelp'
 
 describe('palabras del tema', () => {
   test('cada tema de Grammar tiene su lista y todas las palabras tienen significado', () => {
     const g = grammarWords()
-    expect(Object.keys(g)).toHaveLength(14)
+    // En el orden del módulo: las palabras nuevas aparecen en el primer tema (según TOPIC_ORDER) que las usa.
+    expect(Object.keys(g)).toEqual(TOPIC_ORDER.grammar)
     for (const [id, t] of Object.entries(g)) {
       expect(t.unknown, `${id}: palabras sin significado (agrégalas en src/content/vocab5.ts)`).toEqual([])
       expect(t.fresh.length, id).toBeGreaterThan(0)

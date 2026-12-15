@@ -4,8 +4,8 @@ import { checkWriting } from '../src/lib/writingCheck'
 import { matches } from '../src/lib/normalize'
 
 describe('contenido de la fase 1', () => {
-  it('tiene 14 temas de gramática con 40 ejercicios válidos cada uno', () => {
-    expect(grammarTopics).toHaveLength(14)
+  it('tiene 20 temas de gramática con 40 ejercicios válidos cada uno', () => {
+    expect(grammarTopics).toHaveLength(20)
     for (const t of grammarTopics) {
       expect(t.exercises, t.id).toHaveLength(40)
       for (const e of t.exercises) {

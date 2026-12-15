@@ -626,6 +626,7 @@ Yes, I like soccer, but I don't like running. | Sí, me gusta el fútbol, pero n
 What do you do on Sundays? | ¿Qué haces los domingos?
 I usually visit my family and watch a movie. | Normalmente visito a mi familia y veo una película.
 # rw01
+She checks the dashboard every morning. | Ella revisa el dashboard todas las mañanas.
 Where is Ariel from? => Lima, Peru | ¿De dónde es Ariel? → De Lima, Perú.
 What is Lucía's job? => Nurse | ¿Cuál es el trabajo de Lucía? → Enfermera.
 Is Ariel married? => No | ¿Ariel está casado? → No.

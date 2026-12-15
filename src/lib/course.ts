@@ -6,6 +6,7 @@ import { daCourse } from '../content/daCourse'
 import { vocabCourse } from '../content/vocabCourse'
 import { grammarCourse1 } from '../content/grammarCourse1'
 import { grammarCourse2 } from '../content/grammarCourse2'
+import { grammarCourse3 } from '../content/grammarCourse3'
 import type { Attempt, DaPhrase, Exercise, ExerciseMedia, Ficha, GrammarCourse, Level, Profile, Skill, TestResult, TopicRecord, MediaTopicSrc, VocabWord, WordTopicSrc } from '../types'
 import type { IconName } from '../components/icons'
 import { buildMediaTopic, buildWordTopic, type MediaItem } from './generate'
@@ -78,14 +79,15 @@ export interface Module {
   soon?: { note: string; links: { href: string; label: string }[] }
 }
 
-const courses: Record<string, GrammarCourse> = Object.fromEntries([...grammarCourse1, ...grammarCourse2].map((c) => [c.id, c]))
+const courses: Record<string, GrammarCourse> = Object.fromEntries([...grammarCourse1, ...grammarCourse2, ...grammarCourse3].map((c) => [c.id, c]))
 
 /**
  * Orden de los temas en cada módulo, por id. El número de tema (n) sale de este orden.
  * Los ids nunca cambian: el progreso guardado (intentos, pruebas, tarjetas) se guarda por id.
  */
 export const TOPIC_ORDER: Record<string, string[]> = {
-  grammar: ['g01', 'g02', 'g03', 'g04', 'g05', 'g06', 'g07', 'g08', 'g09', 'g10', 'g11', 'g12', 'g13', 'g14'],
+  // A1 primero (can sube al 6.º lugar; temas nuevos g17–g20 intercalados), luego A2 (pasado y futuro).
+  grammar: ['g01', 'g02', 'g03', 'g04', 'g05', 'g11', 'g06', 'g19', 'g17', 'g07', 'g08', 'g09', 'g18', 'g10', 'g20', 'g12', 'g13', 'g14', 'g15', 'g16'],
   vocabulary: ['v01', 'v02', 'v03', 'v04', 'v11', 'v08', 'v09', 'v10', 'v07'],
   listening: ['l01', 'l02', 'l03', 'l04', 'l05', 'l06', 'l07', 'l08'],
   speaking: ['sp01', 'sp02', 'sp03', 'sp04', 'sp05', 'sp06'],
@@ -149,7 +151,7 @@ export const MODULES: Module[] = [
     icon: 'grammar',
     sk: 'grammar',
     intro:
-      'Catorce temas de gramática de nivel A1 a A2, en el orden en que se necesitan: primero to be y el presente, luego cantidades y lugares, y al final el pasado y el futuro. Cada tema tiene fichas de teoría en español, un ejemplo resuelto, 40 ejercicios en 3 niveles y una prueba de dominio sin pistas (8 de 10).',
+      'Veinte temas de gramática con ejemplos de la vida diaria, en el orden en que se necesitan: primero los 15 temas A1 (to be, presente, can, preguntas, cantidades, lugares, gustos, imperativo) y luego 5 temas A2 (pasado y futuro). Cada tema tiene fichas de teoría en español, un ejemplo resuelto, 40 ejercicios en 3 niveles y una prueba de dominio sin pistas (8 de 10).',
     topics: grammar,
   },
   {
