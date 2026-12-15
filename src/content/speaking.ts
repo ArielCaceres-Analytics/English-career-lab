@@ -183,6 +183,149 @@ export const speakingSrc = `
 = I analyzed sales data and built weekly dashboards for the sales and finance teams.
 > What are you going to focus on this week?
 = This week I'm going to learn your data model and meet the team.
+
+## s21 | What do you like? | ¿Qué te gusta? | A1
+@ Conoces a alguien en una reunión de amigos y hablan de sus gustos.
+> Do you like music?
+= Yes, I love music. I listen to music every day.
+> What kind of food do you like?
+= I like Peruvian food. My favorite dish is ceviche.
+> Do you like sports?
+= Yes, I like soccer, but I don't like running.
+> What do you do on Sundays?
+= I usually visit my family and watch a movie.
+
+## s22 | Check in at a hotel | Regístrate en un hotel | A2
+@ Llegas a un hotel en Cusco. Hablas con la recepcionista.
+> Good evening. How can I help you?
+= Hi. I have a reservation for three nights. My name is Ariel Cáceres.
+> Yes, here it is. Can I see your passport or ID?
+= Sure, here you are. What time is breakfast?
+> From seven to ten. Do you need anything else?
+= Yes, what's the wifi password? And can I have an extra towel, please?
+> Of course. Check out is at noon. Enjoy your stay!
+= Thank you very much.
+
+## s23 | Order at a restaurant | Pide en un restaurante | A2
+@ Estás en un restaurante con un amigo. El mozo te atiende.
+> Hello. Are you ready to order?
+= Yes. What do you recommend?
+> The chicken with rice is very popular.
+= OK, I'd like the chicken with rice, please. Is it spicy?
+> Just a little. And to drink?
+= An orange juice, please.
+> Would you like a dessert?
+= No, thanks. Can I have the bill, please?
+
+## s24 | At the doctor | En el médico | A2
+@ No te sientes bien y vas al médico. Explica tus síntomas.
+> Good morning. What's the problem?
+= I don't feel well. I have a fever and a bad cough.
+> When did it start?
+= It started three days ago.
+> Does anything hurt?
+= Yes, my throat hurts, and I have a headache.
+> You should rest and drink a lot of water. Take this medicine twice a day.
+= OK. Should I stay home tomorrow?
+
+## s25 | Invitations | Invitar, aceptar y rechazar | A2
+@ Un amigo te llama para invitarte a varios planes.
+> Are you free on Friday night? Would you like to go to the cinema?
+= I'd love to! What time does the movie start?
+> At nine. And on Sunday we're having lunch at my parents' house. Can you come?
+= I'm sorry, I can't. I'm visiting my grandmother on Sunday.
+> No problem. Maybe next time.
+= Sure. Why don't we have lunch together next week?
+> Great idea!
+= See you on Friday, then.
+
+## s26 | Tell a friend about a trip | Cuenta un viaje | A2
+@ Una amiga te pregunta por tu último viaje. Usa el pasado y el present perfect.
+> Where did you go on your last vacation?
+= I went to Arequipa with my family.
+> How was it?
+= It was great. The weather was sunny and the food was delicious.
+> What did you do there?
+= We visited the Santa Catalina Monastery and we tried rocoto relleno.
+> Have you ever been to Cusco?
+= Yes, I have. I went there in 2022. It's colder than Arequipa!
+
+## s27 | Buy a bus ticket | Compra un pasaje de bus | A2
+@ Estás en el terminal y quieres viajar a Trujillo.
+> Hello. Where are you going?
+= Hi. I'd like a ticket to Trujillo, please.
+> For today or tomorrow?
+= For tomorrow morning. What time does the first bus leave?
+> At 7 a.m. The trip is about nine hours.
+= How much is it?
+> It's 70 soles.
+= OK, one ticket, please. Can I pay by card?
+
+## s28 | Make a complaint | Haz un reclamo | B1
+@ Compraste unos audífonos por internet y llegaron malogrados. Llamas a atención al cliente.
+> Customer service, how can I help you?
+= Hi. I'm calling because I ordered some headphones, and they arrived broken.
+> I'm sorry about that. When did you buy them?
+= I bought them last Monday, and they arrived yesterday.
+> Would you like a new pair or a refund?
+= I'd prefer a refund, please. I don't want to wait again.
+> No problem. Is there anything else?
+= Yes. Could you send me an email to confirm the refund?
+
+## s29 | Give your opinion | Da tu opinión | B1
+@ En una conversación te preguntan tu opinión sobre la vida en la ciudad y el medio ambiente.
+> Do you think it's better to live in a big city or in a small town?
+= In my opinion, small towns are better because they are quieter and cleaner.
+> But there are more jobs in big cities, right?
+= That's true. However, the traffic and the pollution are terrible.
+> What could the government do about pollution?
+= I think they should build more bike lanes and improve public transport.
+> Do you recycle at home?
+= Yes, I do. We recycle plastic and paper, and we try not to waste water.
+
+## s30 | Ask for advice | Pide y da consejos | B1
+@ Un amigo tiene un problema y te pide consejo. Usa el condicional 2 y should.
+> I want to learn English faster, but I don't have much time. What should I do?
+= If I were you, I would study for twenty minutes every day.
+> Only twenty minutes?
+= Yes. It's better to study a little every day than a lot once a week.
+> What else would you do?
+= I would watch series in English with subtitles. That really helps.
+> Thanks! And what if I get bored?
+= If you get bored, you should change the activity. Try music or podcasts.
+
+## s31 | Talk about your life | Habla de tu vida | B1
+@ En una entrevista de ubicación te piden hablar de tu vida. Usa used to, present perfect y pasado.
+> Can you tell me a little about yourself?
+= Sure. I was born in Puno, but I've lived in Lima for fifteen years.
+> What did you use to do when you were a child?
+= I used to play soccer in the street with my friends every afternoon.
+> Have you ever lived in another country?
+= No, I haven't. But I'd love to live abroad for a year.
+> What has been your biggest achievement so far?
+= I think my biggest achievement was finishing university while I was working.
+
+## s32 | Tell a friend what someone said | Cuenta lo que dijo alguien | B1
+@ Fuiste al médico y tu familia te pregunta qué te dijo. Usa el estilo indirecto.
+> So, what did the doctor say?
+= She said it was just a bad cold.
+> Did she give you any medicine?
+= Yes. She told me to take these pills three times a day.
+> Can you go to work tomorrow?
+= She said I should rest for two days.
+> Did she ask about your allergies?
+= Yes, she asked me if I was allergic to anything.
+
+## s33 | Describe a change | Describe un cambio | B1
+@ Te preguntan cómo ha cambiado tu barrio. Usa used to, pasiva y comparativos.
+> How has your neighborhood changed in the last ten years?
+= It has changed a lot. There used to be a big park, but now there's a mall.
+> Is that good or bad?
+= Both. The mall is useful, but the neighborhood is noisier than before.
+> What else is different?
+= A lot of new buildings were built, and the rent has risen sharply.
+> Would you move to another neighborhood?
+= If I could afford it, I would move somewhere quieter.
 `
 // Preguntas de entrevista: pregunta | español | modelo A2 | modelo B1 | consejo
 export const interviewSrc = `

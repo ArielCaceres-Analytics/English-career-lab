@@ -1,53 +1,53 @@
 export const vocab2 = `
-monday | n. | lunes | The meeting is on Monday.
-tuesday | n. | martes | I work from home on Tuesday.
+monday | n. | lunes | The class is on Monday.
+tuesday | n. | martes | I go to the gym on Tuesday.
 wednesday | n. | miércoles | See you on Wednesday.
-thursday | n. | jueves | The report is due on Thursday.
+thursday | n. | jueves | My birthday is on Thursday.
 friday | n. | viernes | Happy Friday!
 saturday | n. | sábado | I study on Saturday morning.
 sunday | n. | domingo | I rest on Sunday.
 weekend | n. | fin de semana | Have a nice weekend.
 morning | n. | mañana (parte del día) | Good morning!
-afternoon | n. | tarde | I have a call this afternoon.
+afternoon | n. | tarde | I study in the afternoon.
 evening | n. | noche (temprano), tarde-noche | Good evening.
 tomorrow | adv. | mañana | See you tomorrow.
 yesterday | adv. | ayer | I finished it yesterday.
 minute | n. | minuto | Give me a minute.
 date | n. | fecha; cita | What is the date today?
-january | n. | enero | I started in January.
+january | n. | enero | It's hot in January in Lima.
 february | n. | febrero | February is a short month.
-march | n. | marzo | Sales peaked in March.
-april | n. | abril | Sales dropped in April.
+march | n. | marzo | School starts in March.
+april | n. | abril | We travel to Cusco in April.
 May (month) | n. | mayo | My birthday is in May.
-june | n. | junio | The project ends in June.
+june | n. | junio | My sister's birthday is in June.
 july | n. | julio | July is a holiday month in Peru.
 august | n. | agosto | I travel in August.
 september | n. | septiembre | The course starts in September.
-october | n. | octubre | Q4 starts in October.
-november | n. | noviembre | The report is for November.
-december | n. | diciembre | December is busy.
-zero | num. | cero | There are zero errors.
-two | num. | dos | Two files are missing.
-three | num. | tres | I have three monitors.
-four | num. | cuatro | Four people work here.
+october | n. | octubre | Halloween is in October.
+november | n. | noviembre | My dad's birthday is in November.
+december | n. | diciembre | Christmas is in December.
+zero | num. | cero | My phone number starts with zero.
+two | num. | dos | I have two cats.
+three | num. | tres | We have three bedrooms.
+four | num. | cuatro | Four people live here.
 five | num. | cinco | Five minutes, please.
-six | num. | seis | I leave at six.
+six | num. | seis | I get up at six.
 seven | num. | siete | Seven days a week.
-eight | num. | ocho | I start at eight.
-nine | num. | nueve | The meeting is at nine.
-ten | num. | diez | Ten percent more.
-eleven | num. | once | Eleven rows are empty.
+eight | num. | ocho | Breakfast is at eight.
+nine | num. | nueve | The class is at nine.
+ten | num. | diez | My son is ten years old.
+eleven | num. | once | A soccer team has eleven players.
 twelve | num. | doce | Twelve months a year.
 thirteen | num. | trece | Thirteen (13), not thirty.
 fifteen | num. | quince | Fifteen (15), not fifty.
 twenty | num. | veinte | Twenty dollars.
 thirty | num. | treinta | Thirty (30) days.
-fifty | num. | cincuenta | Fifty (50) percent.
-hundred | num. | cien | One hundred customers.
-thousand | num. | mil | Two thousand rows.
-million | num. | millón | One million dollars.
-percent | n. | por ciento | Sales grew 15 percent.
-half | n. | mitad | Half of the data is missing.
+fifty | num. | cincuenta | Fifty (50) soles.
+hundred | num. | cien | My grandmother is one hundred years old!
+thousand | num. | mil | The bike costs two thousand soles.
+million | num. | millón | Lima has about ten million people.
+percent | n. | por ciento | The shoes are 20 percent cheaper.
+half | n. | mitad | Half of my family lives in Lima.
 dollar | n. | dólar | It costs ten dollars.
 mother | n. | madre | My mother is a teacher.
 father | n. | padre | My father is retired.
@@ -69,7 +69,7 @@ eat | v. | comer | I eat lunch at one.
 drink | v. | beber, tomar | I drink a lot of water.
 cook | v. | cocinar | I cook on weekends.
 kitchen | n. | cocina | The kitchen is clean.
-table | n. | mesa; tabla | Join the two tables.
+table | n. | mesa; tabla | The keys are on the table.
 chair | n. | silla | Take a chair.
 door | n. | puerta | Close the door, please.
 window | n. | ventana | Open the window.
@@ -83,10 +83,10 @@ taxi | n. | taxi | Let's take a taxi.
 airport | n. | aeropuerto | I'm at the airport.
 travel | v. | viajar | I want to travel to the US.
 ticket | n. | boleto, ticket | I need a plane ticket.
-hotel | n. | hotel | The hotel is near the office.
-shop | n./v. | tienda; comprar | I shop online.
-store | n./v. | tienda; almacenar | We store the data in the cloud.
-sell | v. | vender | They sell software.
+hotel | n. | hotel | The hotel is near the beach.
+shop | n./v. | tienda; comprar | Let's shop for clothes on Saturday.
+store | n./v. | tienda; almacenar | The store opens at ten.
+sell | v. | vender | They sell fruit at the market.
 cheap | adj. | barato | It is cheap.
 expensive | adj. | caro | Rent is expensive in New York.
 health | n. | salud | Health is important.
@@ -102,25 +102,25 @@ free | adj. | libre; gratis | Are you free tomorrow? It is free.
 music | n. | música | I listen to music.
 movie | n. | película | Let's watch a movie.
 sport | n. | deporte | Soccer is my favorite sport.
-game | n. | juego, partido | Did you watch the game?
+game | n. | juego, partido | Let's play a game!
 walk | v./n. | caminar; paseo | I walk to work.
 sleep | v. | dormir | I sleep seven hours.
 wake up | v. | despertarse | I wake up at six.
 get up | v. | levantarse | I get up early.
-finish | v. | terminar | I finished the report.
+finish | v. | terminar | I finish work at five.
 watch | v. | mirar, ver | I watch videos in English.
 listen | v. | escuchar | Listen and repeat.
 repeat | v. | repetir | Could you repeat that?
 answer | v./n. | responder; respuesta | That is the right answer.
 send | v. | enviar | Please send me the file.
 receive | v. | recibir | Did you receive my email?
-email | n./v. | correo; enviar un correo | I'll email you the link.
+email | n./v. | correo; enviar un correo | I'll email you the photos.
 phone | n. | teléfono | My phone is dead.
 computer | n. | computadora | My computer is slow.
 laptop | n. | laptop | I work on my laptop.
 screen | n. | pantalla | Share your screen, please.
 internet | n. | internet | The internet is slow today.
-website | n. | sitio web | Check our website.
+website | n. | sitio web | The museum website has the prices.
 app | n. | aplicación | This app is useful.
 file | n. | archivo | Save the file.
 folder | n. | carpeta | It is in the Sales folder.
@@ -149,15 +149,15 @@ busy | adj. | ocupado | I am busy right now.
 ready | adj. | listo | Are you ready?
 easy | adj. | fácil | It is easy.
 difficult | adj. | difícil | It is a difficult question.
-fast | adj./adv. | rápido | This query is fast.
-slow | adj. | lento | The dashboard is slow.
-happy | adj. | feliz, contento | I am happy with the results.
+fast | adj./adv. | rápido | My brother is very fast.
+slow | adj. | lento | The bus is slow.
+happy | adj. | feliz, contento | I am happy today.
 tired | adj. | cansado | I am tired.
 nice | adj. | agradable, amable | Nice to meet you.
 beautiful | adj. | hermoso | Cusco is beautiful.
 real | adj. | real | It is a real problem.
 true | adj. | verdadero, cierto | That is true.
-wrong | adj. | equivocado, incorrecto | The number is wrong.
+wrong | adj. | equivocado, incorrecto | That's the wrong bus.
 correct | adj./v. | correcto; corregir | Is this correct?
 clear | adj. | claro | Is that clear?
 simple | adj. | simple, sencillo | Keep it simple.
@@ -171,7 +171,7 @@ worse | adj. | peor | The results are worse.
 special | adj. | especial | Today is a special day.
 public holiday | n. | feriado | Monday is a public holiday.
 favorite | adj. | favorito | My favorite tool is SQL.
-probably | adv. | probablemente | It is probably a bug.
+probably | adv. | probablemente | It will probably rain tomorrow.
 maybe | adv. | quizás | Maybe tomorrow.
 usually | adv. | normalmente | I usually start at nine.
 sometimes | adv. | a veces | Sometimes I work late.
@@ -183,10 +183,10 @@ exactly | adv. | exactamente | That is exactly right.
 please | adv. | por favor | Please wait.
 sorry | adj. | perdón, lo siento | Sorry, I'm late.
 excuse | v. | disculpar | Excuse me, where is the exit?
-welcome | adj./v. | bienvenido; dar la bienvenida | Welcome to the team!
+welcome | adj./v. | bienvenido; dar la bienvenida | Welcome to my house!
 hello | interj. | hola | Hello, everyone.
 goodbye | interj. | adiós | Goodbye, see you tomorrow.
-okay | adj. | de acuerdo, bien | Okay, let's start.
+okay | adj. | de acuerdo, bien | Okay, let's go.
 agree | v. | estar de acuerdo | I agree with you.
 decide | v. | decidir | We need to decide today.
 choose | v. | elegir | Choose one option.
@@ -204,7 +204,7 @@ delete | v. | borrar | Don't delete the file.
 save | v. | guardar; ahorrar | Save your work.
 share | v. | compartir | Can you share the file?
 wait | v. | esperar | Please wait a moment.
-stay | v. | quedarse | Stay safe.
+stay | v. | quedarse, alojarse | We stayed at a small hotel in Cusco.
 return | v. | regresar, devolver | I return on Monday.
 arrive | v. | llegar | The package arrived today.
 visit | v. | visitar | Visit our website.
@@ -215,7 +215,7 @@ lose | v. | perder | We lost a client.
 win | v. | ganar | We won the project.
 break | n./v. | descanso; romper | Let's take a break.
 fix | v. | arreglar | I fixed the error.
-test | n./v. | prueba; probar | Test the query first.
+test | n./v. | prueba, examen; probar | We have a math test on Friday.
 practice | n./v. | práctica; practicar | Practice makes perfect.
 prepare | v. | preparar | I prepare for the interview.
 apply | v. | postular, aplicar | I applied for the job.
@@ -238,12 +238,12 @@ error | n. | error | There is an error in the formula.
 note | n. | nota | Take notes during the meeting.
 list | n. | lista | Make a list of tasks.
 type | v./n. | escribir (teclear); tipo | Type your name.
-key | n./adj. | llave, tecla; clave | This is a key metric.
+key | n./adj. | llave, tecla; clave | I can't find my key.
 total | n./adj. | total | The total is 500.
 average | n./adj. | promedio | The average is 20.
-rate | n. | tasa | The growth rate is 5%.
-amount | n. | cantidad (incontable) | A large amount of data.
-size | n. | tamaño | What is the file size?
+rate | n. | tasa | The unemployment rate is 7 percent.
+amount | n. | cantidad (incontable) | A large amount of money.
+size | n. | tamaño | What size are these shoes?
 part-time | adj. | medio tiempo | It is a part-time job.
 full-time | adj. | tiempo completo | I want a full-time job.
 position | n. | puesto | I applied for the analyst position.
@@ -252,8 +252,8 @@ department | n. | departamento, área | I work in the finance department.
 finance | n. | finanzas | She works in finance.
 sales | n. | ventas | Sales went up in Q2.
 marketing | n. | marketing | The marketing team needs data.
-bank | n. | banco | I work for a bank.
-account | n. | cuenta | Log in to your account.
+bank | n. | banco | The bank opens at nine.
+account | n. | cuenta | I have an account on this app.
 card | n. | tarjeta | Pay with a card.
 cash | n. | efectivo | Do you accept cash?
 bill | n. | cuenta, factura | Can I have the bill, please?

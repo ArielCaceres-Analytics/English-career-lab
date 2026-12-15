@@ -4,24 +4,24 @@ develop | v. | desarrollar | We develop new reports.
 expect | v. | esperar (prever) | We expect more sales.
 reach | v. | alcanzar, contactar | We reached our goal.
 require | v. | requerir | The job requires English.
-suggest | v. | sugerir | I suggest a new approach.
+suggest | v. | sugerir | I suggest a different restaurant.
 produce | v. | producir | The factory produces cars.
 continue | v. | continuar | Let's continue tomorrow.
 appear | v. | aparecer | An error appears on the screen.
 serve | v. | servir | We serve 500 clients.
 send out | v. | enviar (a varios) | We send out a newsletter.
-pass | v. | pasar, aprobar | I passed the exam.
+pass | v. | pasar, aprobar | Did you pass your driving test?
 sit | v. | sentarse | Please sit down.
 stand | v. | estar de pie, soportar | I can't stand the noise.
 lie | v. | mentir; estar acostado | Don't lie to me.
-fall | v. | caer, bajar | Prices fell in May.
-rise | v./n. | subir; subida | Costs rose by 3%.
+fall | v. | caer, bajar | The temperature fell to 5 degrees.
+rise | v./n. | subir; subida | Prices rose by 3 percent last year.
 drop | v./n. | caer; caída | There was a drop in sales.
 reach out | v. | contactar | Feel free to reach out.
 cut | v. | cortar, recortar | They cut the budget.
 pick | v. | escoger, recoger | Pick a date.
 carry | v. | llevar, cargar | I carry my laptop every day.
-draw | v. | dibujar; sacar (conclusión) | Draw a conclusion from the data.
+draw | v. | dibujar; sacar (conclusión) | My daughter loves to draw.
 drive | v. | manejar | I drive to work.
 fly | v. | volar | I fly to Miami next week.
 join | v. | unirse; unir | Join the call. Join the tables.
@@ -32,7 +32,7 @@ pull | v. | jalar, extraer | Pull the data from the database.
 push | v. | empujar | Push the changes.
 raise | v. | levantar, aumentar | Raise your hand. Raise prices.
 realize | v. | darse cuenta | I realized the mistake.
-reply | v./n. | responder; respuesta | Please reply to my email.
+reply | v./n. | responder; respuesta | Please reply to my message.
 report on | v. | informar sobre | I report on sales every week.
 set up | v. | configurar | Can you set up the meeting?
 shut down | v. | apagar, cerrar | Shut down the computer.
@@ -42,10 +42,10 @@ spend time | v. | pasar tiempo | I spend time with my family.
 suppose | v. | suponer | I suppose you are right.
 teach | v. | enseñar | She teaches English.
 touch | v. | tocar | Don't touch the server.
-wear | v. | usar (ropa) | I wear a shirt to interviews.
+wear | v. | usar (ropa) | I wear a uniform at school.
 wish | v./n. | desear; deseo | Best wishes.
 worry | v. | preocuparse | Don't worry.
-accept | v. | aceptar | I accept the offer.
+accept | v. | aceptar | I accept your invitation. Thank you!
 add up | v. | sumar, cuadrar | The numbers don't add up.
 attend | v. | asistir | I attended the meeting.
 avoid | v. | evitar | Avoid duplicate rows.
@@ -61,9 +61,9 @@ count | v. | contar | Count the customers.
 cover | v. | cubrir | The report covers Q1 and Q2.
 deal | n./v. | trato; lidiar | It's a deal. I deal with clients.
 deliver | v. | entregar | We deliver on time.
-depend | v. | depender | It depends on the data.
+depend | v. | depender | It depends on the weather.
 design | v./n. | diseñar; diseño | I designed the dashboard.
-discuss | v. | discutir, conversar | Let's discuss it tomorrow.
+discuss | v. | conversar sobre | Let's discuss it at dinner.
 enjoy | v. | disfrutar | I enjoy working with data.
 enter | v. | entrar, ingresar | Enter your password.
 estimate | v./n. | estimar; estimación | We estimate 20% growth.
@@ -74,18 +74,18 @@ imagine | v. | imaginar | Imagine a world without Excel.
 inform | v. | informar | Please inform the team.
 involve | v. | involucrar | The project involves three teams.
 measure | v./n. | medir; medida | We measure customer satisfaction.
-mention | v. | mencionar | You mentioned a problem.
+mention | v. | mencionar | You mentioned a party on Saturday.
 miss out | v. | perderse algo | Don't miss out.
 note down | v. | anotar | Note down the numbers.
 obtain | v. | obtener | We obtained the data from the API.
 perform | v. | desempeñar, ejecutar | The model performs well.
-prefer | v. | preferir | I prefer remote work.
-protect | v. | proteger | Protect your password.
+prefer | v. | preferir | I prefer tea to coffee.
+protect | v. | proteger | Sunscreen protects your skin.
 prove | v. | demostrar | The data proves it.
 publish | v. | publicar | We publish the report monthly.
-recommend | v. | recomendar | I recommend this course.
+recommend | v. | recomendar | I recommend the fish. It is very good.
 refer | v. | referirse | I refer to the last report.
-replace | v. | reemplazar | Replace the null values.
+replace | v. | reemplazar | They replaced my broken phone.
 respond | v. | responder | Please respond by Friday.
 review | v./n. | revisar; revisión | Review the numbers.
 save time | v. | ahorrar tiempo | Automation saves time.
@@ -98,8 +98,8 @@ track | v. | seguir, rastrear | We track sales daily.
 update | v./n. | actualizar; actualización | Update the dashboard.
 upload | v. | subir (archivo) | Upload the file.
 download | v. | descargar | Download the report.
-log in | v. | iniciar sesión | Log in to the system.
-quick | adj. | rápido | Quick question.
+log in | v. | iniciar sesión | Log in with your email and password.
+quick | adj. | rápido | A quick lunch.
 slowly | adv. | despacio | Please speak slowly.
 quickly | adv. | rápidamente | I learn quickly.
 carefully | adv. | con cuidado | Read it carefully.
@@ -118,7 +118,7 @@ along | prep. | a lo largo de | Along the way.
 behind | prep. | detrás de | We are behind schedule.
 below | prep. | debajo de, por debajo | Below average.
 above | prep. | encima de, por encima | Above average.
-near | prep. | cerca de | Near the office.
+near | prep. | cerca de | My school is near my house.
 outside | adv. | afuera | It's cold outside.
 inside | adv. | adentro | Stay inside.
 toward | prep. | hacia | A step toward my goal.
@@ -136,7 +136,7 @@ air | n. | aire | Fresh air.
 animal | n. | animal | My favorite animal is the dog.
 dog | n. | perro | I have a dog.
 art | n. | arte | I like modern art.
-bag | n. | bolsa, mochila | My laptop is in my bag.
+bag | n. | bolsa, mochila | My keys are in my bag.
 bed | n. | cama | I go to bed at eleven.
 bit | n. | poco (a bit) | I'm a bit tired.
 blood | n. | sangre | Blood test.
@@ -156,8 +156,8 @@ education | n. | educación | Education is important.
 effect | n. | efecto | The effect was positive.
 effort | n. | esfuerzo | It takes effort.
 energy | n. | energía | I have a lot of energy.
-event | n. | evento | It is an online event.
-eye | n. | ojo | Keep an eye on the numbers.
+event | n. | evento | The concert was a big event.
+eye | n. | ojo | She has big brown eyes.
 field | n. | campo | Fill in this field.
 figure | n. | cifra, figura | The figures look good.
 future | n. | futuro | In the future, I want to live abroad.
@@ -165,7 +165,7 @@ girl | n. | chica | The girl is my niece.
 boy | n. | chico | The boy is my nephew.
 ground | n. | suelo | On the ground floor.
 growth | n. | crecimiento | Strong growth this year.
-history | n. | historia | Purchase history.
+history | n. | historia | I like history and art.
 industry | n. | industria | The tech industry.
 land | n. | tierra, terreno | They bought land.
 law | n. | ley | It's the law.
@@ -190,13 +190,13 @@ pressure | n. | presión | I work well under pressure.
 quality | n. | calidad | Data quality is key.
 range | n. | rango | Select a range of cells.
 record | n./v. | registro; grabar, registrar | Each record is a sale.
-relationship | n. | relación | Customer relationship.
+relationship | n. | relación | They have a good relationship.
 research | n. | investigación | Market research.
 risk | n. | riesgo | There is a risk.
 road | n. | camino, carretera | On the road.
 rule | n. | regla | Follow the rules.
-science | n. | ciencia | Data science.
-season | n. | temporada, estación | High season.
+science | n. | ciencia | We have science on Mondays.
+season | n. | estación, temporada | Summer is my favorite season.
 section | n. | sección | Go to section 3.
 security | n. | seguridad | Data security.
 sense | n. | sentido | It makes sense.
@@ -209,14 +209,14 @@ step | n. | paso | Step by step.
 story | n. | historia, relato | Tell me a story.
 structure | n. | estructura | Table structure.
 success | n. | éxito | The project was a success.
-subject | n. | tema, asunto | Email subject.
+subject | n. | materia, curso; tema | What is your favorite subject at school?
 technology | n. | tecnología | I love technology.
 theory | n. | teoría | In theory it works.
 thought | n. | pensamiento | Any thoughts?
 top | n./adj. | parte superior; principal | Top 10 products.
 town | n. | pueblo, ciudad pequeña | A small town.
 trade | n. | comercio | International trade.
-trip | n. | viaje | A business trip.
+trip | n. | viaje | A trip to Cusco.
 trouble | n. | problema | I have trouble with the formula.
 truth | n. | verdad | Tell me the truth.
 unit | n. | unidad | Units sold.
@@ -230,7 +230,7 @@ north | n. | norte | North region.
 south | n. | sur | South America.
 yard | n. | patio; yarda | A big yard.
 able to | adj. | capaz de | I'm able to start next week.
-available | adj. | disponible | Are you available on Monday?
+available | adj. | disponible | Is this table available?
 basic | adj. | básico | Basic English.
 certain | adj. | cierto, seguro | I'm certain.
 common | adj. | común | A common mistake.
@@ -247,7 +247,7 @@ fine | adj. | bien | I'm fine, thanks.
 foreign | adj. | extranjero | A foreign company.
 general | adj. | general | General information.
 global | adj. | global | A global company.
-huge | adj. | enorme | A huge dataset.
+huge | adj. | enorme | Their house is huge.
 human | adj. | humano | Human error.
 international | adj. | internacional | International clients.
 key point | n. | punto clave | That is the key point.
@@ -265,9 +265,9 @@ negative | adj. | negativo | Negative growth.
 previous | adj. | anterior | The previous month.
 private | adj. | privado | Private data.
 recent | adj. | reciente | Recent changes.
-short | adj. | corto | A short meeting.
+short | adj. | corto | She has short hair.
 similar | adj. | similar | Similar results.
-single | adj. | único, soltero | A single file.
+single | adj. | soltero; individual | He's single. He doesn't have a girlfriend.
 social | adj. | social | Social media.
 specific | adj. | específico | Be specific.
 strong | adj. | fuerte | Strong skills.

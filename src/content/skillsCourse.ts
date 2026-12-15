@@ -8,7 +8,7 @@ const L = (s: string) => s.split(',').map((x) => x.trim())
 export const listeningCourse: MediaTopicSrc[] = [
   {
     id: 'l01', level: 'A1', title: 'First contact', titleEs: 'Presentaciones y primer contacto',
-    dialogues: L('d01, d02, d04, d07, d18, d61, d62'),
+    dialogues: L('d01, d02, d04, d07, d18'),
     porque: 'Los primeros minutos con un equipo nuevo son los más difíciles de entender: nombres, deletreos, correos. Si entrenas el oído con estas conversaciones, el primer día no te toma por sorpresa.',
     antes: ['Entender saludos y presentaciones a velocidad normal.', 'Escribir un nombre o un correo que te deletrean.', 'Captar de dónde es alguien y qué hace.'],
     pista: 'Escucha primero sin leer. Fíjate en las palabras con acento: el nombre, el país y la profesión.',
@@ -56,9 +56,9 @@ export const listeningCourse: MediaTopicSrc[] = [
   },
   {
     id: 'l05', level: 'A1', title: 'Asking for help and calls', titleEs: 'Pedir ayuda y llamadas',
-    dialogues: L('d09, d30, d36, d37, d38, d57, d59'),
+    dialogues: L('d09, d30, d36, d37, d38'),
     porque: 'Las llamadas y videollamadas son lo más difícil de entender: no ves los labios y a veces el audio se corta. Aquí entrenas justo eso.',
-    antes: ['Entender instrucciones paso a paso.', 'Seguir una llamada corta (con un reclutador o un compañero).', 'Reconocer cuándo te piden algo (Can you…? Could you…?).'],
+    antes: ['Entender instrucciones paso a paso.', 'Seguir una llamada corta con un compañero.', 'Reconocer cuándo te piden algo (Can you…? Could you…?).'],
     pista: 'Cuando oigas Can you / Could you, viene un pedido: presta atención al verbo que sigue.',
     fichas: [
       { grupo: 'Lo que vas a oír', titulo: 'Pedidos e instrucciones', resumen: 'Can you / Could you + verbo, o imperativo directo.', para: 'Saber qué te están pidiendo.', estructura: '**Could you** send me the file?\n**Can you** share your screen?\n**Click** on Refresh. **Open** the second tab.', ojo: 'Could you suena "cúdyu": se une.', ejemplos: ['Could you check the totals, please?'] },
@@ -68,9 +68,9 @@ export const listeningCourse: MediaTopicSrc[] = [
   },
   {
     id: 'l06', level: 'A1', title: 'Work in progress', titleEs: 'Trabajo en curso y habilidades',
-    dialogues: L('d05, d10, d31, d33, d39, d40, d64'),
-    porque: 'En un standup o en una revisión te preguntan qué estás haciendo y qué sabes hacer. Además, vas a oír números y gráficos explicados en voz alta.',
-    antes: ['Entender el presente continuo (I\'m working on…).', 'Captar números grandes y porcentajes.', 'Seguir la explicación de un gráfico.'],
+    dialogues: L('d05, d10, d31, d33, d39, d40'),
+    porque: 'En un standup o en una revisión te preguntan qué estás haciendo y qué sabes hacer. Además, vas a oír números dichos en voz alta.',
+    antes: ['Entender el presente continuo (I\'m working on…).', 'Captar números grandes y porcentajes.', 'Entender qué sabe hacer alguien (can / can\'t).'],
     pista: 'La terminación -ing indica algo en curso: working on, checking, cleaning.',
     fichas: [
       { grupo: 'Lo que vas a oír', titulo: 'Qué estás haciendo', resumen: 'Am / is / are + -ing.', para: 'Seguir un standup.', estructura: 'What are you working on? — I\'m working on the sales report.\nShe\'s cleaning the data. · They\'re testing the dashboard.', ojo: 'La contracción I\'m / she\'s / they\'re se oye muy corta.', ejemplos: ['I\'m still working on it.'] },
@@ -80,7 +80,7 @@ export const listeningCourse: MediaTopicSrc[] = [
   },
   {
     id: 'l07', level: 'A2', title: 'Telling the past', titleEs: 'Contar el pasado',
-    dialogues: L('d41, d42, d43, d44, d45, d46, d47, d48, d50'),
+    dialogues: L('d41, d42, d43, d44, d45, d46, d47, d48, d50, d61, d62, d64'),
     porque: 'Cuando te cuentan qué pasó (un error, un viaje, un trabajo anterior) tienes que reconocer el pasado al oído, incluida la -ed que casi no suena.',
     antes: ['Reconocer verbos en pasado al oído (-ed e irregulares).', 'Entender preguntas con did.', 'Seguir una historia corta en orden.'],
     pista: 'Busca did, was / were y verbos irregulares (went, had, sent): anuncian pasado.',
@@ -92,7 +92,7 @@ export const listeningCourse: MediaTopicSrc[] = [
   },
   {
     id: 'l08', level: 'A2', title: 'Plans, meetings and advice', titleEs: 'Planes, reuniones y consejos',
-    dialogues: L('d49, d51, d52, d53, d54, d55, d56, d58, d60, d63, d65'),
+    dialogues: L('d49, d51, d52, d53, d54, d55, d56, d57, d58, d59, d60, d63, d65'),
     porque: 'Las reuniones están llenas de planes (going to, will), sugerencias (Why don\'t we…?) y consejos (You should…). Entenderlos te permite participar.',
     antes: ['Reconocer going to y will al oído.', 'Entender sugerencias e invitaciones.', 'Captar un consejo y responder.'],
     pista: 'Gonna = going to. Should = consejo. Why don\'t we / Let\'s = sugerencia.',
@@ -101,6 +101,54 @@ export const listeningCourse: MediaTopicSrc[] = [
       { grupo: 'Lo que vas a oír', titulo: 'Sugerencias y consejos', resumen: 'Frases que proponen algo.', para: 'Responder en una reunión.', estructura: 'Why don\'t we…? · Let\'s… · How about…?\nYou should… · You shouldn\'t…\nWould you like to join…?', ojo: 'Para aceptar: Sounds good! Para rechazar: I\'m sorry, I can\'t.', ejemplos: ['Why don\'t we meet on Monday? — Sounds good!'] },
     ],
     ejemplo: { enunciado: 'Escuchas: "We\'re gonna launch the dashboard next week, so you should test it on Monday."', pasos: ['gonna launch = van a lanzar (plan).', 'next week = la próxima semana.', 'you should test = deberías probar (consejo).'], resultado: 'Lanzan el dashboard la próxima semana; **te aconsejan probarlo el lunes**.', porque: 'Gonna anuncia el plan y should el consejo.' },
+  },
+  {
+    id: 'l09', level: 'A2', title: 'Travel, hotels and restaurants', titleEs: 'Viajes, hoteles y restaurantes',
+    dialogues: L('d66, d67, d70, d71'),
+    porque: 'En un viaje escuchas a recepcionistas, mozos y vendedores que hablan rápido y dan datos: horas, precios, números de habitación. Si los entiendes a la primera, viajas tranquilo.',
+    antes: ['Captar horas, precios y números en una recepción o un terminal.', 'Entender lo que te recomienda un mozo.', 'Entender un pronóstico del clima.'],
+    pista: 'Antes de escuchar, lee las preguntas: te dicen qué dato buscar (una hora, un precio, un lugar).',
+    fichas: [
+      { grupo: 'Lo que vas a oír', titulo: 'Horas, precios y lugares', resumen: 'Los datos que más se piden en un viaje.', para: 'Anotar lo importante sin entender cada palabra.', estructura: 'Breakfast is **from 7 to 10**. · Check out is **at 12 noon**.\nIt\'s **90 soles**. · Your room is **305** (three-oh-five).\nThe elevator is **on the right**. · Platform **6**.', ojo: 'Los números de habitación se leen por partes: 305 = "three-oh-five".', ejemplos: ['What time is check out? — Check out is at 12 noon.'] },
+      { grupo: 'Cómo escuchar', titulo: 'Ofrecimientos y recomendaciones', resumen: 'Frases fijas del personal de servicio.', para: 'Responder rápido a un mozo o recepcionista.', estructura: 'How can I help you? · Are you ready to order?\nThe fish is very good today. · And to drink?\nEnjoy your stay! · Here\'s your ticket.', ojo: 'And to drink? es una pregunta aunque no tenga verbo: responde con lo que quieres tomar.', ejemplos: ['Are you ready to order? — Almost. What do you recommend?'] },
+    ],
+    ejemplo: { enunciado: 'Escuchas en el terminal: "There\'s one at 4 p.m. and another one at 9 p.m. The night bus is cheaper."', pasos: ['Idea general: hay dos buses.', 'Datos: **4 p.m.** y **9 p.m.**', 'Comparativo: **cheaper** = más barato → el de la noche.'], resultado: 'Hay buses a las 4 p. m. y a las 9 p. m.; **el de la noche es más barato**.', porque: 'Primero la idea general y luego los datos; el comparativo te dice cuál conviene.' },
+  },
+  {
+    id: 'l10', level: 'A2', title: 'Health, invitations and weekends', titleEs: 'Salud, invitaciones y fines de semana',
+    dialogues: L('d68, d69, d72, d73'),
+    porque: 'Entender a un médico o farmacéutico, una invitación o lo que te cuenta un amigo de su fin de semana son situaciones reales donde no puedes pedir que te escriban todo.',
+    antes: ['Entender síntomas y consejos de un médico.', 'Captar el día, la hora y el lugar de una invitación.', 'Seguir una historia en pasado (simple y continuo).'],
+    pista: 'En consejos busca should / shouldn\'t; en invitaciones, Would you like…? y la hora; en historias, el orden de los hechos.',
+    fichas: [
+      { grupo: 'Lo que vas a oír', titulo: 'En el médico y la farmacia', resumen: 'Preguntas y consejos de salud.', para: 'Entender qué hacer cuando estás enfermo.', estructura: 'What\'s the problem? · When did it start?\nYou should rest. · You shouldn\'t go to work.\nTake this medicine **three times a day**, **after meals**.', ojo: 'three times a day = tres veces al día; every eight hours = cada ocho horas.', ejemplos: ['You should rest and drink a lot of water.'] },
+      { grupo: 'Cómo escuchar', titulo: 'Historias en pasado', resumen: 'El pasado continuo da el fondo; el pasado simple, lo que pasó.', para: 'Seguir lo que te cuenta un amigo.', estructura: 'On Saturday I **went** to the beach.\nWe **were swimming** when we **saw** some dolphins!\nI **was** sick, so I **slept** all weekend.', ojo: 'Los pasados irregulares suenan muy distintos: saw (see), went (go), slept (sleep).', ejemplos: ['How was your weekend? — It was great!'] },
+    ],
+    ejemplo: { enunciado: 'Escuchas: "It\'s my birthday, and I\'m having a party at my house. Would you like to come? … At eight."', pasos: ['Motivo: **birthday**.', 'Lugar: **at my house**.', 'Hora: **at eight**.'], resultado: 'Fiesta de cumpleaños en su casa, **a las 8**.', porque: 'En una invitación siempre busca motivo, lugar y hora.' },
+  },
+  {
+    id: 'l11', level: 'B1', title: 'Life stories and problems', titleEs: 'Historias de vida y problemas',
+    dialogues: L('d74, d75, d76, d77'),
+    porque: 'En B1 las conversaciones son más largas y no siempre lentas: alguien cuenta su vida, explica un problema o pide consejo. Tienes que seguir la idea general y captar los detalles clave sin entender cada palabra.',
+    antes: ['Seguir una conversación de 10 turnos sobre la vida de alguien.', 'Entender un reclamo y la solución que ofrecen.', 'Captar consejos y lo que otra persona dijo.'],
+    pista: 'Primera escucha: ¿de qué hablan y cómo termina? Segunda escucha: busca los datos de las preguntas. Usa la velocidad lenta solo después.',
+    fichas: [
+      { grupo: 'Cómo escuchar', titulo: 'Escucha a dos velocidades', resumen: 'Primero a velocidad normal, después lento si lo necesitas.', para: 'Acostumbrar el oído al inglés real.', estructura: '1. Escucha a velocidad normal, sin leer.\n2. Responde lo que puedas.\n3. Escucha en lento y abre la transcripción solo para lo que no entendiste.\n4. Repite en voz alta las frases difíciles (shadowing).', ojo: 'En B1 no se trata de entender todo, sino lo esencial y los datos que importan.', ejemplos: ["I've lived here for about fifteen years."] },
+      { grupo: 'Lo que vas a oír', titulo: 'Consejos y estilo indirecto', resumen: 'Frases que anuncian un consejo o una cita.', para: 'Entender quién dijo qué.', estructura: "If I were you, I'd… · You should…\nHe said he would… · She told me not to…\nHe asked me if we could…", ojo: "I'd puede ser I would (consejo) o I had (pasado perfecto): mira el verbo que sigue.", ejemplos: ["He said he would send someone to fix it on Friday."] },
+    ],
+    ejemplo: { enunciado: 'Escuchas: "If I were you, I\'d think about the long term. If you take the job, you\'ll get more experience."', pasos: ['If I were you, I\'d… = yo que tú…: es un consejo.', 'If you take…, you\'ll get… = consecuencia real.', 'Idea: le aconseja aceptar el trabajo por la experiencia.'], resultado: 'Le aconseja **pensar a largo plazo**: si acepta, **ganará experiencia**.', porque: 'Los condicionales te dicen si es consejo o consecuencia.' },
+  },
+  {
+    id: 'l12', level: 'B1', title: 'News, opinions and money', titleEs: 'Noticias, opiniones y dinero',
+    dialogues: L('d78, d79, d80, d81'),
+    porque: 'Hablar de noticias, opinar, dar consejos de dinero y contar una historia sorprendente: son conversaciones típicas entre amigos y en exámenes B1, con acuerdo, desacuerdo y conectores.',
+    antes: ['Entender una noticia contada por otra persona.', 'Distinguir quién está de acuerdo y quién no.', 'Seguir una historia con pasado perfecto.'],
+    pista: 'Busca las palabras de opinión (I think, I\'m not so sure, That\'s a good point) y los conectores (although, however, because).',
+    fichas: [
+      { grupo: 'Lo que vas a oír', titulo: 'Acuerdo y desacuerdo', resumen: 'Cómo se nota quién opina qué.', para: 'Seguir una discusión.', estructura: "I think that's a great idea. (a favor)\nI'm not so sure. (duda)\nThat's a good point. (acepta un argumento)\nYou're right. / Exactly. (de acuerdo)", ojo: "I'm not so sure es una forma educada de no estar de acuerdo.", ejemplos: ["That's a good point."] },
+      { grupo: 'Cómo escuchar', titulo: 'Historias con had', resumen: 'El pasado perfecto marca lo que pasó antes.', para: 'Ordenar los hechos de una historia.', estructura: 'He asked me if I **had lost** my wallet.\nHe **had found** it on the floor of the bakery.', ojo: "En el habla rápida, he had suena \"he'd\".", ejemplos: ['You won\'t believe what happened to me yesterday.'] },
+    ],
+    ejemplo: { enunciado: 'Escuchas: "I\'m not so sure. A lot of small shops might lose customers." — "That\'s a good point."', pasos: ["I'm not so sure → duda de la idea.", 'might lose = quizás pierdan.', "That's a good point → el otro acepta el argumento."], resultado: 'Ella **duda** porque las tiendas **podrían perder clientes**, y él **acepta** el argumento.', porque: 'Las frases de opinión te dicen la postura de cada persona.' },
   },
 ]
 
@@ -143,21 +191,21 @@ export const speakingCourse: MediaTopicSrc[] = [
   },
   {
     id: 'sp04', level: 'A1', title: 'Everyday conversations', titleEs: 'Conversaciones de la vida diaria',
-    speaking: L('s09, s12, s13'),
-    porque: 'Pedir comida, hablar del clima o de tu fin de semana: el small talk crea relación con tu equipo y es buena práctica sin presión.',
-    antes: ['Pedir comida en un restaurante.', 'Hablar de tu tiempo libre y el clima.', 'Contar tu fin de semana en pasado.'],
-    pista: 'Para pedir: I\'d like… Para el fin de semana: verbos en pasado (went, watched, visited).',
+    speaking: L('s09, s12, s21'),
+    porque: 'Pedir comida, hablar del clima o de tu tiempo libre: el small talk crea relación con la gente y es buena práctica sin presión.',
+    antes: ['Pedir comida en un restaurante.', 'Hablar de tu tiempo libre y el clima.', 'Devolver la pregunta para seguir la conversación.'],
+    pista: 'Para pedir: I\'d like… (frase hecha, muy amable). Para tu tiempo libre: presente simple (I play, I watch).',
     fichas: [
       { grupo: 'Las frases', titulo: 'Pedir y ofrecer', resumen: 'I\'d like y Can I have…?', para: 'Restaurantes y tiendas.', estructura: 'I\'d like a coffee, please.\nCan I have the menu?\nFor here, please. / To go, please.', ojo: 'I\'d like es más amable que I want.', ejemplos: ['I\'d like the chicken, please.'] },
-      { grupo: 'Las frases', titulo: 'Small talk', resumen: 'Respuestas cortas con un detalle.', para: 'Antes de una reunión.', estructura: 'How was your weekend? — It was great. I went to the beach.\nWhat do you do in your free time? — I play soccer.\nHow\'s the weather? — It\'s sunny and warm.', ojo: 'Devuelve la pregunta: And you?', ejemplos: ['It was nice, thanks. And you?'] },
+      { grupo: 'Las frases', titulo: 'Small talk', resumen: 'Respuestas cortas con un detalle.', para: 'Antes de una reunión.', estructura: 'What do you do on weekends? — I usually visit my family.\nWhat do you do in your free time? — I play soccer.\nHow\'s the weather? — It\'s sunny and warm.', ojo: 'Devuelve la pregunta: And you?', ejemplos: ['It was nice, thanks. And you?'] },
     ],
-    ejemplo: { enunciado: 'Te preguntan el lunes: "How was your weekend?"', pasos: ['Opinión: It was great.', 'Detalle en pasado: I visited my family.', 'Devuelve: And you?'], resultado: 'It was great, thanks. I visited my family. And you?', porque: 'Opinión + un detalle + pregunta de vuelta es la fórmula del small talk.' },
+    ejemplo: { enunciado: 'Te preguntan: "What do you do in your free time?"', pasos: ['Qué haces: I play soccer.', 'Detalle: I usually play on Saturdays with my friends.', 'Devuelve: And you?'], resultado: 'I play soccer. I usually play on Saturdays with my friends. And you?', porque: 'Respuesta + un detalle + pregunta de vuelta es la fórmula del small talk.' },
   },
   {
     id: 'sp05', level: 'A2', title: 'Talking about your experience', titleEs: 'Contar tu experiencia',
-    speaking: L('s14, s15, s16, s20'),
+    speaking: L('s13, s14, s15, s16, s20'),
     porque: 'Contar lo que hiciste ayer y en tu trabajo anterior es la base del standup y de "Tell me about your last job" en la entrevista.',
-    antes: ['Contar lo que hiciste ayer en el trabajo.', 'Describir tu último trabajo.', 'Dar un standup completo.'],
+    antes: ['Contar tu fin de semana en pasado.', 'Contar lo que hiciste ayer en el trabajo.', 'Describir tu último trabajo.', 'Dar un standup completo.'],
     pista: 'Pasado para lo que hiciste (I built, I analyzed), presente para lo que haces hoy.',
     fichas: [
       { grupo: 'Las frases', titulo: 'Standup', resumen: 'Ayer, hoy y bloqueos.', para: 'La reunión diaria.', estructura: 'Yesterday I finished…\nToday I\'m going to…\nI\'m blocked by… / No blockers.', ojo: 'Usa verbos concretos: finished, fixed, updated.', ejemplos: ['Yesterday I fixed the bug in the report.'] },
@@ -177,6 +225,54 @@ export const speakingCourse: MediaTopicSrc[] = [
     ],
     ejemplo: { enunciado: 'Te invitan a una reunión el martes a las 9, pero no puedes.', pasos: ['Agradece y rechaza: Thanks, but I\'m sorry, I can\'t make it.', 'Propón: How about Wednesday at 9?', 'Cierra: Let me know.'], resultado: 'Thanks for the invitation, but I\'m sorry, I can\'t make it on Tuesday. How about Wednesday at 9? Let me know.', porque: 'Rechazar con una alternativa mantiene la cortesía.' },
   },
+  {
+    id: 'sp07', level: 'A2', title: 'Travel and eating out', titleEs: 'Viajar y comer fuera',
+    speaking: L('s22, s23, s27'),
+    porque: 'Registrarte en un hotel, pedir comida y comprar un pasaje son las conversaciones que sí o sí tendrás en un viaje. Si las practicas en voz alta, el día del viaje te salen solas.',
+    antes: ['Registrarte en un hotel y pedir lo que necesitas.', 'Pedir comida con I\'d like y pedir la cuenta.', 'Comprar un pasaje y preguntar horas y precios.'],
+    pista: 'Para pedir con cortesía: I\'d like… / Can I have…? / Could you…? Evita I want…',
+    fichas: [
+      { grupo: 'Las frases', titulo: 'Pedir con cortesía', resumen: 'I\'d like, Can I have, Could you.', para: 'Hoteles, restaurantes y terminales.', estructura: 'I\'d like a ticket to Trujillo, please.\nCan I have the bill, please?\nCould you call a taxi for me?', ojo: 'I want… suena brusco al pedir un servicio; I\'d like… es lo normal.', ejemplos: ['I\'d like the chicken with rice, please.'] },
+      { grupo: 'Las frases', titulo: 'Preguntar datos', resumen: 'What time…? How much…? How long…?', para: 'Conseguir la información que necesitas.', estructura: 'What time is breakfast? · What time does the bus leave?\nHow much is it? · How long is the trip?\nWhat\'s the wifi password?', ojo: 'What time **does** the bus **leave**? (does + verbo base).', ejemplos: ['How much is it? — It\'s 70 soles.'] },
+    ],
+    ejemplo: { enunciado: 'En la recepción: pide una toalla extra y la contraseña del wifi.', pasos: ['Pedido → **Can I have** an extra towel, please?', 'Dato → **What\'s** the wifi password?', 'Cierra con Thank you.'], resultado: 'Can I have an extra towel, please? And what\'s the wifi password? Thank you!', porque: 'Can I have…? para pedir y What\'s…? para un dato.' },
+  },
+  {
+    id: 'sp08', level: 'A2', title: 'Health, invitations and stories', titleEs: 'Salud, invitaciones e historias',
+    speaking: L('s24, s25, s26'),
+    porque: 'Explicar qué te duele, aceptar o rechazar una invitación sin ser descortés y contar un viaje son conversaciones de todos los días con amigos, familia y en el examen oral.',
+    antes: ['Explicar síntomas al médico.', 'Invitar, aceptar y rechazar con una excusa.', 'Contar un viaje con pasado simple y present perfect.'],
+    pista: 'Rechazar con cortesía: I\'m sorry, I can\'t + excusa. Experiencia sin fecha → I have been…; con fecha → I went…',
+    fichas: [
+      { grupo: 'Las frases', titulo: 'Invitar, aceptar, rechazar', resumen: 'Would you like to…? / I\'d love to! / I\'m sorry, I can\'t.', para: 'Hacer planes con amigos.', estructura: 'Would you like to go to the cinema?\nI\'d love to! / Sounds great!\nI\'m sorry, I can\'t. I\'m visiting my grandmother.\nWhy don\'t we… next week?', ojo: 'Si rechazas, da una excusa y propone otro plan: suena mucho más amable.', ejemplos: ['I\'m sorry, I can\'t. I\'m busy on Sunday.'] },
+      { grupo: 'Las frases', titulo: 'Contar un viaje', resumen: 'Pasado simple para los hechos; present perfect para la experiencia.', para: 'Responder Where did you go? y Have you ever…?', estructura: 'I **went** to Arequipa with my family.\nThe food **was** delicious.\nHave you ever been to Cusco? — Yes, I **have**. I **went** there in 2022.', ojo: 'Con una fecha (in 2022, last year) vuelve al pasado simple.', ejemplos: ['It was great. The weather was sunny.'] },
+    ],
+    ejemplo: { enunciado: 'Te preguntan "Have you ever been to Cusco?" y sí fuiste el año pasado.', pasos: ['Respuesta corta → **Yes, I have.**', 'Con fecha → **I went there last year.**', 'Agrega un detalle con comparativo.'], resultado: 'Yes, I have. I went there last year. It\'s colder than Lima, but it\'s beautiful.', porque: 'Present perfect para la experiencia y pasado simple en cuanto das la fecha.' },
+  },
+  {
+    id: 'sp09', level: 'B1', title: 'Opinions, advice and complaints', titleEs: 'Opiniones, consejos y reclamos',
+    speaking: L('s28, s29, s30'),
+    porque: 'En B1 ya no basta con responder: tienes que opinar y justificar, aconsejar y reclamar con cortesía. Son las tareas que más se usan para medir el nivel intermedio en una conversación.',
+    antes: ['Dar y justificar una opinión con conectores.', 'Aconsejar con If I were you y should.', 'Hacer un reclamo y pedir una solución.'],
+    pista: 'Opinión = idea + razón + ejemplo. Reclamo = qué compraste + qué pasó + qué quieres.',
+    fichas: [
+      { grupo: 'Las frases', titulo: 'Opinar y justificar', resumen: 'Opinión, razón y contraste.', para: 'Responder What do you think about…?', estructura: "In my opinion, … because …\nThat's true. However, …\nI think they should …", ojo: 'Una opinión sin razón suena incompleta: agrega siempre because.', ejemplos: ['In my opinion, small towns are better because they are quieter.'] },
+      { grupo: 'Las frases', titulo: 'Aconsejar y reclamar', resumen: 'If I were you…; I\'m calling because…', para: 'Ayudar a un amigo y resolver problemas.', estructura: "If I were you, I would …\nYou should … / It's better to …\nI'm calling because … · I'd prefer a refund.", ojo: 'Para reclamar, cortesía y datos concretos: fecha, producto, problema.', ejemplos: ['If I were you, I would study for twenty minutes every day.'] },
+    ],
+    ejemplo: { enunciado: 'Te preguntan "Should the city close streets to cars on Sundays?". Opina con una razón y un contraste.', pasos: ['Opinión → **In my opinion**, it\'s a good idea…', 'Razón → **because** it reduces pollution.', 'Contraste → **However**, some shops might lose customers.'], resultado: "In my opinion, it's a good idea **because** it reduces pollution. **However**, some small shops might lose customers.", porque: 'Opinión + razón + contraste: así suena una respuesta B1.' },
+  },
+  {
+    id: 'sp10', level: 'B1', title: 'Your life, changes and what people said', titleEs: 'Tu vida, cambios y lo que dijeron otros',
+    speaking: L('s31, s32, s33'),
+    porque: 'Hablar de ti con detalle (de dónde vienes, qué cambió, qué lograste) y contar lo que dijo otra persona son tareas típicas de una entrevista de ubicación y de un examen oral B1.',
+    antes: ['Hablar de tu vida con used to, present perfect y pasado.', 'Contar lo que dijo otra persona en estilo indirecto.', 'Describir un cambio con comparativos y pasiva.'],
+    pista: 'Antes → used to. Hasta hoy → have + participio (for / since). Lo que dijo otro → said / told + un paso al pasado.',
+    fichas: [
+      { grupo: 'Las frases', titulo: 'Tu vida', resumen: 'Pasado, used to y present perfect juntos.', para: 'Responder Tell me about yourself.', estructura: "I was born in … but I've lived in … for … years.\nWhen I was a child, I used to …\nMy biggest achievement was …", ojo: "No digas *I live here since 2010*: es *I've lived here since 2010*.", ejemplos: ["I was born in Puno, but I've lived in Lima for fifteen years."] },
+      { grupo: 'Las frases', titulo: 'Lo que dijo otra persona', resumen: 'said / told / asked.', para: 'Contar una conversación.', estructura: 'She said it was just a cold.\nShe told me to take these pills.\nShe asked me if I was allergic to anything.', ojo: 'told siempre con persona: *She told me…*', ejemplos: ['She said I should rest for two days.'] },
+    ],
+    ejemplo: { enunciado: 'Describe cómo cambió tu barrio: antes había un parque; ahora hay un centro comercial y más ruido.', pasos: ['Antes → **There used to be** a park.', 'Ahora → now there\'s a mall.', 'Comparativo → It\'s **noisier than** before.'], resultado: "**There used to be** a big park, but now there's a mall. The neighborhood is **noisier than** before.", porque: 'used to para lo de antes y comparativo para el cambio.' },
+  },
 ]
 
 export const readWriteCourse: MediaTopicSrc[] = [
@@ -193,7 +289,7 @@ export const readWriteCourse: MediaTopicSrc[] = [
     ejemplo: { enunciado: 'Escribe tu mensaje de bienvenida a un equipo nuevo.', pasos: ['Saludo: Hi everyone!', 'Quién eres: I\'m Ariel, the new data analyst.', 'Frase amable: I\'m happy to join the team.'], resultado: 'Hi everyone! I\'m Ariel, the new data analyst. I\'m from Peru. I\'m happy to join the team!', porque: 'Saludo, presentación y frase amable: tres oraciones cortas bastan.' },
   },
   {
-    id: 'rw02', level: 'A1', title: 'Work emails and messages', titleEs: 'Correos y mensajes de trabajo',
+    id: 'rw02', level: 'A2', title: 'Work emails and messages', titleEs: 'Correos y mensajes de trabajo',
     readings: L('r04, r14, r25'), writing: L('w05, w07, w14, w15'),
     porque: 'En un trabajo remoto la mayor parte de la comunicación es escrita. Un correo claro y cortés dice mucho de ti.',
     antes: ['Entender un correo de tu jefe o una invitación.', 'Pedir ayuda y reportar un problema por escrito.', 'Aceptar una reunión o pedir cambiarla.'],
@@ -217,7 +313,7 @@ export const readWriteCourse: MediaTopicSrc[] = [
     ejemplo: { enunciado: 'Describe tu espacio de trabajo en 3 oraciones.', pasos: ['Dónde: I work from home.', 'Singular: There is a desk next to the window.', 'Plural: There are two monitors on my desk.'], resultado: 'I work from home. There is a desk next to the window. There are two monitors on my desk.', porque: 'There is / there are + preposición describen cualquier lugar.' },
   },
   {
-    id: 'rw04', level: 'A1', title: 'Data and business', titleEs: 'Datos y negocio',
+    id: 'rw04', level: 'A2', title: 'Data and business', titleEs: 'Datos y negocio',
     readings: L('r06, r08, r15, r16, r21'), writing: L('w17'),
     porque: 'Textos sobre KPIs, clientes, encuestas y hojas de cálculo: es lo que vas a leer en documentación y reportes de tu trabajo.',
     antes: ['Entender textos cortos sobre datos y métricas.', 'Encontrar cifras en un texto.', 'Describir un gráfico por escrito.'],
@@ -229,7 +325,7 @@ export const readWriteCourse: MediaTopicSrc[] = [
     ejemplo: { enunciado: 'Describe un gráfico de ventas mensuales por escrito.', pasos: ['Qué muestra: The chart shows monthly sales.', 'Tendencia: Sales increased by 20% and peaked in July.', 'Conclusión: In conclusion, summer was the best season.'], resultado: 'The chart shows monthly sales in 2025. Sales increased by 20% from January to June and peaked in July. In conclusion, summer was the best season.', porque: 'Qué muestra, qué pasó y qué significa: tres oraciones bastan.' },
   },
   {
-    id: 'rw05', level: 'A1', title: 'Daily life', titleEs: 'Vida diaria',
+    id: 'rw05', level: 'A2', title: 'Daily life', titleEs: 'Vida diaria',
     readings: L('r07, r12, r20'), writing: L('w10'),
     porque: 'Leer y escribir sobre compras, hábitos y viajes te da vocabulario para el small talk y practica el pasado de forma relajada.',
     antes: ['Entender textos sobre compras, hábitos y viajes.', 'Escribir sobre tu fin de semana en pasado.'],
@@ -263,5 +359,53 @@ export const readWriteCourse: MediaTopicSrc[] = [
       { grupo: 'Cómo escribir', titulo: 'Un consejo', resumen: 'Should / shouldn\'t + verbo base.', para: 'Ayudar a un compañero por chat.', estructura: 'You should check the data first.\nYou shouldn\'t share raw files with clients.\nI recommend using a template.', ojo: 'Sin "to" después de should.', ejemplos: ['You should ask questions early.'] },
     ],
     ejemplo: { enunciado: 'Escribe tu plan de la próxima semana en 3 oraciones.', pasos: ['Lunes: On Monday I\'m going to clean the data.', 'Miércoles: On Wednesday I\'m going to build the charts.', 'Viernes: I will present the results on Friday.'], resultado: 'On Monday I\'m going to clean the data. On Wednesday I\'m going to build the charts. I will present the results on Friday.', porque: 'Going to para el plan, will para el compromiso final.' },
+  },
+  {
+    id: 'rw08', level: 'A2', title: 'Travel blogs and hotel information', titleEs: 'Blogs de viaje e información de hoteles',
+    readings: L('r27, r29'), writing: L('w20, w21'),
+    porque: 'Antes de viajar lees blogs, reseñas e información de hoteles; después, escribes tu propia reseña. Es lectura real y útil, y practica comparativos, superlativos y el pasado.',
+    antes: ['Entender un relato de viaje en pasado.', 'Encontrar horarios y reglas en un aviso de hotel.', 'Escribir una reseña corta con comparativos y superlativos.'],
+    pista: 'En un aviso, busca palabras clave (check in, breakfast, wifi) y luego el dato que está al lado.',
+    fichas: [
+      { grupo: 'Cómo leer', titulo: 'Avisos e información práctica', resumen: 'Se leen buscando, no de principio a fin.', para: 'Encontrar rápido el dato que necesitas.', estructura: '1. Lee la pregunta: ¿qué dato buscas?\n2. Busca la palabra clave (check out, breakfast).\n3. Lee solo esa línea con atención.', ojo: 'Should / shouldn\'t en un aviso son recomendaciones importantes.', ejemplos: ['Check out: until 11 a.m. — Salida: hasta las 11 a. m.'] },
+      { grupo: 'Cómo escribir', titulo: 'Una reseña de viaje', resumen: 'Dónde fuiste, cómo fue, qué fue lo mejor.', para: 'Contar tu viaje en un blog o una red social.', estructura: 'Last year I visited Cusco.\nIt is **smaller than** Lima, but **more beautiful**.\n**The best** thing was Machu Picchu.\nI **have never seen** a more amazing place.', ojo: 'Con una fecha usa el pasado simple; para la experiencia en general, present perfect.', ejemplos: ['The food was delicious.'] },
+    ],
+    ejemplo: { enunciado: 'Escribe dos oraciones sobre un viaje a Paracas comparándolo con Lima.', pasos: ['Pasado con fecha → **Last summer I went** to Paracas.', 'Comparativo → **quieter than** Lima.', 'Superlativo → **the best** part.'], resultado: 'Last summer I went to Paracas. It is quieter than Lima, and the best part was the boat tour.', porque: 'Pasado para los hechos, comparativo y superlativo para opinar.' },
+  },
+  {
+    id: 'rw09', level: 'A2', title: 'Personal emails and invitations', titleEs: 'Correos personales e invitaciones',
+    readings: L('r28, r30'), writing: L('w18, w19'),
+    porque: 'Escribir a amigos y familia (contar noticias, invitar, responder) es lo que más escribirás en inglés fuera del trabajo, y es una tarea típica de los exámenes A2.',
+    antes: ['Entender un correo personal con noticias e invitación.', 'Entender un texto de consejos.', 'Escribir un correo informal contando tu fin de semana.', 'Escribir una invitación y su respuesta.'],
+    pista: 'Correo informal: Hi + nombre → pregunta amable → noticias → pregunta o invitación → despedida (See you soon, Love).',
+    fichas: [
+      { grupo: 'Cómo escribir', titulo: 'Correo informal', resumen: 'Saludo, noticias y despedida.', para: 'Escribir a amigos y familia.', estructura: 'Hi Carla,\nHow are you? Sorry I didn\'t reply…\nI have some news: …\nLet me know if you can come.\nLove, / See you soon,', ojo: 'En un correo informal puedes usar contracciones (I\'m, didn\'t) y frases cortas.', ejemplos: ['Sorry I didn\'t reply to your message. — Perdón por no responder tu mensaje.'] },
+      { grupo: 'Cómo escribir', titulo: 'Invitar y responder', resumen: 'Qué, cuándo, dónde y la respuesta.', para: 'Invitar a un cumpleaños o una boda.', estructura: 'It\'s my birthday **on Saturday**. I\'m having a party **at my house at 8 p.m.**\nWould you like to come?\n→ Thanks for the invitation! I\'d love to come.\n→ I\'m sorry, I can\'t. I\'m traveling that weekend.', ojo: 'Día con on, hora con at, lugar con at / in.', ejemplos: ['Would you like to come? — ¿Te gustaría venir?'] },
+    ],
+    ejemplo: { enunciado: 'Responde a la invitación de boda de Lucía (r28): aceptas y preguntas qué regalo les gustaría.', pasos: ['Agradece → **Thanks for the invitation!**', 'Acepta → **I\'d love to come.**', 'Pregunta → **What gift would they like?**'], resultado: 'Hi Lucía! Thanks for the invitation! I\'d love to come. What gift would Pedro and Ana like? Love, Carla', porque: 'Agradecer, responder y preguntar: tres oraciones cortas bastan.' },
+  },
+  {
+    id: 'rw10', level: 'B1', title: 'Opinion articles and formal emails', titleEs: 'Artículos de opinión y correos formales',
+    readings: L('r31, r32'), writing: L('w22, w23'),
+    porque: 'En B1 lees textos con argumentos a favor y en contra, y escribes textos conectados de 120 a 180 palabras: una opinión o un correo formal de reclamo son tareas típicas de examen.',
+    antes: ['Distinguir argumentos a favor, en contra y la opinión del autor.', 'Entender un correo formal de reclamo.', 'Escribir un ensayo de opinión con conectores.', 'Escribir un correo formal con saludo y cierre correctos.'],
+    pista: 'En un artículo, la opinión del autor suele estar al final (In my opinion…). En un correo formal: motivo → detalles → solución → cierre.',
+    fichas: [
+      { grupo: 'Cómo leer', titulo: 'A favor, en contra, opinión', resumen: 'Las palabras que marcan cada parte.', para: 'Entender textos de opinión.', estructura: 'A favor: Supporters say… · One advantage is…\nEn contra: However, … · Some people complain that…\nOpinión: In my opinion, … · I think…', ojo: 'However y although anuncian el otro lado del argumento.', ejemplos: ['However, not everyone agrees.'] },
+      { grupo: 'Cómo escribir', titulo: 'Ensayo y correo formal', resumen: 'Estructura de 4 partes.', para: 'Escribir textos B1 de 120–180 palabras.', estructura: 'Ensayo: introducción → ventaja → desventaja → conclusión (To sum up, …)\nCorreo formal: Dear Customer Service, → I am writing to complain about… → I would like… → I look forward to hearing from you. Yours faithfully,', ojo: 'En un correo formal no uses contracciones (I am, no I\'m).', ejemplos: ['I am writing to complain about an order I made on your website.'] },
+    ],
+    ejemplo: { enunciado: 'Escribe la primera y la última oración de un ensayo sobre "¿Es mejor estudiar en línea o presencial?".', pasos: ['Introducción → Many people… / Nowadays, …', 'Conclusión con To sum up.', 'Da tu opinión clara al final.'], resultado: 'Nowadays, many people study online. … To sum up, I think online courses are better for people who work, **although** classes in person are more motivating.', porque: 'Introducción general, conclusión con opinión y un contraste con although.' },
+  },
+  {
+    id: 'rw11', level: 'B1', title: 'Stories and news', titleEs: 'Historias y noticias',
+    readings: L('r33, r34'), writing: L('w24, w25'),
+    porque: 'Leer historias cortas y noticias adaptadas, y escribir una historia propia o contar lo que dijo alguien, son las tareas de lectura y escritura más comunes en B1.',
+    antes: ['Seguir una historia con pasado simple, continuo y perfecto.', 'Entender una noticia con porcentajes y tendencias.', 'Escribir una historia con conectores de secuencia.', 'Contar lo que dijo otra persona en un mensaje.'],
+    pista: 'En una historia, busca el orden de los hechos (first, when, after that, finally). En una noticia, busca números y verbos de cambio (rise, fall, increase).',
+    fichas: [
+      { grupo: 'Cómo leer', titulo: 'Historias y noticias', resumen: 'Qué buscar en cada tipo de texto.', para: 'Entender lo esencial rápido.', estructura: 'Historia: ¿quién? ¿dónde? ¿qué pasó? ¿cómo terminó?\nNoticia: ¿qué cambió? ¿cuánto? ¿por qué? ¿qué se espera?', ojo: 'had + participio te dice que algo pasó antes que lo demás.', ejemplos: ['He had used it at the market an hour before.'] },
+      { grupo: 'Cómo escribir', titulo: 'Una historia bien conectada', resumen: 'Tres tiempos del pasado y conectores.', para: 'Contar algo que te pasó.', estructura: 'First, I woke up late. Then, … While we were driving, … When I arrived, the check in had already closed. Finally, …', ojo: 'Varía los conectores: first, then, after that, finally, although, so.', ejemplos: ['While we were driving, it started to rain.'] },
+    ],
+    ejemplo: { enunciado: 'Escribe dos oraciones del inicio de una historia: estabas esperando el bus cuando empezó a llover; habías olvidado el paraguas.', pasos: ['Fondo → **I was waiting** for the bus', 'Interrupción → **when** it started to rain.', 'Antes → I **had forgotten** my umbrella.'], resultado: 'I **was waiting** for the bus **when** it started to rain. Of course, I **had forgotten** my umbrella!', porque: 'Pasado continuo para la escena, pasado simple para lo que pasa y pasado perfecto para lo anterior.' },
   },
 ]

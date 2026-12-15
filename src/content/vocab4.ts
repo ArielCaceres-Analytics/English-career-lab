@@ -1,12 +1,12 @@
 export const vocab4 = `
 benefit | n. | beneficio | Health benefits.
-budget | n. | presupuesto | We are over budget.
+budget | n. | presupuesto | We have a small budget for the trip.
 challenge | n. | desafío, reto | It was a big challenge.
 character | n. | carácter, personaje | A strong character.
 conversation | n. | conversación | A short conversation.
-decision | n. | decisión | A data-driven decision.
+decision | n. | decisión | It was a difficult decision.
 demand | n. | demanda | High demand.
-environment | n. | entorno, ambiente | Work environment.
+environment | n. | entorno, ambiente | We need to protect the environment.
 exam | n. | examen | I passed the exam.
 feature | n. | característica, función | A new feature.
 feeling | n. | sentimiento, sensación | I have a good feeling.
@@ -37,10 +37,10 @@ solution | n. | solución | We need a solution.
 stage | n. | etapa | At this stage.
 standard | n./adj. | estándar | Industry standard.
 strategy | n. | estrategia | Business strategy.
-survey | n. | encuesta | Customer survey.
+survey | n. | encuesta | A survey shows that most people like the new park.
 tool | n. | herramienta | Excel is a useful tool.
 topic | n. | tema | What's the topic?
-trend | n. | tendencia | An upward trend.
+trend | n. | tendencia | Online shopping is a growing trend.
 user | n. | usuario | Active users.
 version | n. | versión | The latest version.
 video | n. | video | Watch the video.
@@ -64,30 +64,30 @@ metric | n. | métrica | Track the main metrics.
 goal-oriented | adj. | orientado a metas | I'm goal-oriented.
 detail-oriented | adj. | detallista | I'm detail-oriented.
 reliable | adj. | confiable | Reliable data.
-accurate | adj. | exacto, preciso | Accurate numbers.
+accurate | adj. | exacto, preciso | My watch is accurate.
 efficient | adj. | eficiente | An efficient process.
 flexible | adj. | flexible | Flexible hours.
 friendly | adj. | amable, amigable | A friendly team.
 honest | adj. | honesto | Be honest.
 polite | adj. | educado, cortés | A polite email.
-proud | adj. | orgulloso | I'm proud of my work.
+proud | adj. | orgulloso | I'm proud of my son.
 afraid | adj. | con miedo | Don't be afraid to ask.
-angry | adj. | enojado | The client is angry.
+angry | adj. | enojado | My dad is angry.
 bored | adj. | aburrido (persona) | I'm bored.
 boring | adj. | aburrido (cosa) | The meeting was boring.
-excited | adj. | emocionado | I'm excited about the job.
+excited | adj. | emocionado | I'm excited about the trip.
 interesting | adj. | interesante | An interesting chart.
-interested | adj. | interesado | I'm interested in the position.
-nervous | adj. | nervioso | I'm nervous about the interview.
-worried | adj. | preocupado | I'm worried about the deadline.
-surprised | adj. | sorprendido | I was surprised by the results.
+interested | adj. | interesado | I'm interested in music.
+nervous | adj. | nervioso | I'm nervous about the exam.
+worried | adj. | preocupado | My mom is worried.
+surprised | adj. | sorprendido | She is surprised.
 hungry | adj. | con hambre | I'm hungry.
 thirsty | adj. | con sed | I'm thirsty.
 quiet | adj. | tranquilo, callado | A quiet office.
 loud | adj. | fuerte (sonido) | The music is too loud.
 safe | adj. | seguro | Keep your data safe.
 dangerous | adj. | peligroso | It's dangerous.
-dirty | adj. | sucio | Dirty data.
+dirty | adj. | sucio | The river is very dirty.
 rich | adj. | rico | A rich country.
 poor | adj. | pobre | Poor data quality.
 tall | adj. | alto (persona) | He is tall.
@@ -117,11 +117,11 @@ beach | n. | playa | The beach is near.
 mountain | n. | montaña | The Andes mountains.
 river | n. | río | The Amazon River.
 sea | n. | mar | The sea is cold.
-weather forecast | n. | pronóstico del tiempo | Check the weather forecast.
+weather forecast | n. | pronóstico del tiempo | The weather forecast says it will rain tomorrow.
 cloudy | adj. | nublado | It's cloudy in Lima.
 sunny | adj. | soleado | A sunny day.
 windy | adj. | ventoso | It's windy.
-warm | adj. | cálido | A warm welcome.
+warm | adj. | templado, abrigado | It's warm today. You don't need a jacket.
 summer | n. | verano | Summer in Peru is in January.
 winter | n. | invierno | Winter is gray in Lima.
 spring | n. | primavera | Spring starts in September.
@@ -140,18 +140,18 @@ corner | n. | esquina | On the corner.
 traffic | n. | tráfico | Traffic is terrible in Lima.
 passport | n. | pasaporte | I need my passport.
 visa | n. | visa | A work visa.
-abroad | adv. | en el extranjero | I want to work abroad.
-weekday | n. | día laborable | On weekdays I study 45 minutes.
-daily | adj./adv. | diario | A daily meeting.
-weekly | adj./adv. | semanal | A weekly report.
-monthly | adj./adv. | mensual | Monthly sales.
-yearly | adj./adv. | anual | Yearly growth.
-quarter | n. | trimestre; cuarto | Q1 is the first quarter.
+abroad | adv. | en el extranjero | My cousin lives abroad, in Spain.
+weekday | n. | día laborable | On weekdays I get up at six.
+daily | adj./adv. | diario | A daily walk.
+weekly | adj./adv. | semanal | A weekly class.
+monthly | adj./adv. | mensual | Monthly rent.
+yearly | adj./adv. | anual | A yearly trip.
+quarter | n. | cuarto; trimestre | A quarter of an hour.
 noon | n. | mediodía | At noon.
 midnight | n. | medianoche | At midnight.
 o'clock | adv. | en punto | At three o'clock.
-calendar | n. | calendario | Check my calendar.
-invite | v. | invitar | I'll invite you to the meeting.
+calendar | n. | calendario | Write it on the calendar.
+invite | v. | invitar | I want to invite you to my party.
 invitation | n. | invitación | Thanks for the invitation.
 reschedule | v. | reprogramar | Can we reschedule?
 cancel | v. | cancelar | The meeting was canceled.
@@ -169,8 +169,8 @@ regards | n. | saludos (en correos) | Best regards, Ariel.
 dear | adj. | estimado | Dear Mr. Smith.
 sincerely | adv. | atentamente | Sincerely, Ariel.
 appreciate | v. | agradecer, valorar | I appreciate your help.
-apologize | v. | disculparse | I apologize for the delay.
-delay | n. | retraso | Sorry for the delay.
+apologize | v. | disculparse | I apologize for being late.
+delay | n. | retraso | There was a two-hour delay.
 asap | abbr. | lo antes posible | Please reply ASAP.
 fyi | abbr. | para tu información | FYI, the meeting moved.
 `

@@ -9,8 +9,8 @@ import {
   errorsByCourseTopic,
   LEVELS,
   levelOf,
-  moduleById,
   MODULES,
+  modulesOf,
   moduleSummary,
   pendingConfirmations,
   RULES,
@@ -19,6 +19,7 @@ import {
   topicProgress,
   topicRecord,
   topicState,
+  TRACKS,
   videoSearchUrl,
   type LevelKey,
   type Module,
@@ -29,6 +30,8 @@ import { shuffle } from '../lib/normalize'
 import { useStore, useStudyTimer } from '../store'
 import type { Exercise, Ficha } from '../types'
 import { displayWord, grammarWords, groupOf, posEs, spoken, WORD_GROUPS } from '../lib/words'
+import { missingPrereqs, todayUnit, unitLabel } from '../lib/route'
+import { unitOfTopic } from '../content/route'
 
 // ------------------------------------------------------------ piezas comunes
 
@@ -70,7 +73,8 @@ export function HomeView() {
   const { profile, attempts, cards } = useStore()
   const last = profile.lastTopic ? topicByIdCourse(profile.lastTopic) : undefined
   const active = MODULES.filter((m) => m.topics.length)
-  const firstNext = active.map((m) => moduleSummary(m, profile, attempts).next).find(Boolean)
+  const today = todayUnit(profile, attempts)
+  const firstNext = today.s.next ?? active.map((m) => moduleSummary(m, profile, attempts).next).find(Boolean)
   const cont = last ?? firstNext
   const due = dueCards(cards)
   const conf = pendingConfirmations(profile, attempts)
@@ -98,7 +102,9 @@ export function HomeView() {
             <h3>🗓️ Sesión de hoy</h3>
             <p className="muted">
               {due.length ? `Empieza con tus ${due.length} tarjetas de repaso (vocabulario y errores, unos 10 minutos). ` : 'No tienes tarjetas pendientes de repaso. '}
-              {firstNext ? `Luego sigue con el tema ${firstNext.n} de ${moduleById(firstNext.moduleId)!.name}.` : ''}
+              {today.s.next
+                ? `Luego sigue la Ruta: ${today.label} (${today.s.mastered}/${today.s.total} temas dominados), tema de ${today.moduleName}.`
+                : `Terminaste los temas de la ${today.label}: haz su evaluación o el simulacro ${today.u.level}.`}
             </p>
           </div>
           <div className="row wrap">
@@ -107,11 +113,18 @@ export function HomeView() {
                 Repasar {due.length}
               </a>
             )}
-            {firstNext && (
-              <a className="btn primary" href={topicHref(firstNext)}>
-                {firstNext.titleEs} →
+            {today.s.next ? (
+              <a className="btn primary" href={topicHref(today.s.next)}>
+                {today.s.next.titleEs} →
+              </a>
+            ) : (
+              <a className="btn primary" href={`#/ruta/${today.u.id}/evaluacion`}>
+                Evaluación de la unidad →
               </a>
             )}
+            <a className="btn" href="#/ruta">
+              Ver la Ruta
+            </a>
           </div>
         </div>
       </section>
@@ -176,7 +189,7 @@ export function HomeView() {
       </section>
       {!profile.diagnostic && (
         <p className="muted small center">
-          ¿Primera vez? Haz el <a href="#/diagnostic">diagnóstico de nivel</a> (20 minutos) para saber por dónde empezar.
+          ¿Primera vez? Haz el <a href="#/diagnostic">diagnóstico de nivel</a> (30 minutos) para saber en qué unidad de la Ruta empezar.
         </p>
       )}
     </div>
@@ -184,10 +197,26 @@ export function HomeView() {
 }
 
 function ModuleGrid() {
+  return (
+    <>
+      {TRACKS.map((tr) => (
+        <section key={tr.id} className={`track track-${tr.id}`}>
+          <h2 className="track-title">
+            {tr.name} <span className="es-inline">· {tr.es}</span>
+          </h2>
+          <p className="muted small">{tr.desc}</p>
+          <ModuleCards list={modulesOf(tr.id)} />
+        </section>
+      ))}
+    </>
+  )
+}
+
+function ModuleCards({ list }: { list: Module[] }) {
   const { profile, attempts } = useStore()
   return (
     <div className="mod-grid">
-      {MODULES.map((m) => {
+      {list.map((m) => {
         if (!m.topics.length)
           return (
             <a key={m.id} className={`card mod-card sk-${m.sk}`} href={`#/m/${m.id}`}>
@@ -238,7 +267,7 @@ export function ModulesView() {
     <div>
       <Crumbs items={[['Inicio', '#/'], ['Módulos']]} />
       <h1>Módulos</h1>
-      <p className="muted">Seis módulos. Cada uno tiene su sílabo y sus temas; ninguno bloquea a otro.</p>
+      <p className="muted">General English es el recorrido principal (cinco módulos) y Professional English la especialización. Cada módulo tiene su sílabo y sus temas; ninguno bloquea a otro.</p>
       <ModuleGrid />
     </div>
   )
@@ -282,11 +311,14 @@ export function ModuleView({ m }: { m: Module }) {
         </div>
       )}
       <div className="ruta">
-        {m.topics.map((t) => {
+        {m.topics.map((t, i) => {
           const p = topicProgress(t, attempts)
           const s = topicState(t, profile, attempts)
+          const newBlock = t.block && t.block !== m.topics[i - 1]?.block
           return (
-            <div key={t.id} className="ruta-item">
+            <div key={t.id} className="ruta-item-wrap">
+            {newBlock && <h2 className="block-title">{t.block}</h2>}
+            <div className="ruta-item">
               <Anillo pct={p.pct} label={`${p.done}/${p.total}`} ok={s === 'confirmado'} />
               <a className="card tarjeta" href={topicHref(t)}>
                 <div className="ruta-num">
@@ -307,6 +339,7 @@ export function ModuleView({ m }: { m: Module }) {
                   <span className="lv">🏁 {topicRecord(profile, t.id).tests.length ? `${topicRecord(profile, t.id).tests.length} prueba(s)` : 'Sin prueba'}</span>
                 </div>
               </a>
+            </div>
             </div>
           )
         })}
@@ -412,8 +445,7 @@ function GrammarWords({ t }: { t: Topic }) {
     })
   const knownCount = fresh.filter((w) => known.has(w.base)).length
   const toReview = fresh.filter((w) => !known.has(w.base) && !cards.has(w.entry.id))
-  const vocab = MODULES.find((m) => m.id === 'vocabulary')
-  const related = (vocab?.topics ?? [])
+  const related = MODULES.flatMap((m) => m.topics.filter((v) => v.words?.length))
     .map((v) => ({ v, n: fresh.filter((w) => v.words?.some((x) => x.id === w.entry.id)).length }))
     .filter((x) => x.n >= 3)
     .sort((a, b) => b.n - a.n)
@@ -772,6 +804,39 @@ function MasteryTest({ t }: { t: Topic }) {
   )
 }
 
+/** Unidad de la Ruta del tema y aviso suave si conviene repasar algo antes (nunca bloquea). */
+function PrereqNote({ t }: { t: Topic }) {
+  const { profile, attempts } = useStore()
+  const [hide, setHide] = useState(false)
+  const u = unitOfTopic(t.id)
+  if (!u) return null
+  const missing = missingPrereqs(t.id, profile, attempts)
+  return (
+    <>
+      <p className="small muted">
+        En la Ruta: <a href="#/ruta">{unitLabel(u)}</a>
+      </p>
+      {missing.length > 0 && !hide && (
+        <div className="msg info prereq">
+          <span>
+            💡 Te conviene dominar antes:{' '}
+            {missing.map((x, i) => (
+              <span key={x.id}>
+                {i > 0 && ', '}
+                <a href={topicHref(x)}>{x.titleEs}</a>
+              </span>
+            ))}
+            . Puedes seguir igual.
+          </span>
+          <button className="btn" onClick={() => setHide(true)}>
+            Entrar igual
+          </button>
+        </div>
+      )}
+    </>
+  )
+}
+
 export function TopicView({ m, t, sec }: { m: Module; t: Topic; sec?: string }) {
   const { profile, attempts, updateProfile } = useStore()
   useStudyTimer()
@@ -834,6 +899,7 @@ export function TopicView({ m, t, sec }: { m: Module; t: Topic; sec?: string }) 
           </div>
           <h1>{t.titleEs}</h1>
           <p className="muted en">{t.title}</p>
+          <PrereqNote t={t} />
           <div className="row wrap">
             <a className="btn" target="_blank" rel="noopener" href={videoSearchUrl(t)}>
               🎥 Buscar videos de este tema

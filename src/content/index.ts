@@ -3,6 +3,9 @@ import { parseDialogues, parseExercise, parseExercises, parseLines, parseReading
 import { grammar1 } from './grammar1'
 import { grammar2 } from './grammar2'
 import { grammar3 } from './grammar3'
+import { grammar4 } from './grammar4'
+import { grammar5 } from './grammar5'
+import { grammar6 } from './grammar6'
 import { vocab1 } from './vocab1'
 import { vocab2 } from './vocab2'
 import { vocab3 } from './vocab3'
@@ -12,12 +15,14 @@ import { daPhrases as daPhrasesSrc, daTerms as daTermsSrc } from './da'
 import { dialogues1 } from './dialogues1'
 import { dialogues2 } from './dialogues2'
 import { dialogues3 } from './dialogues3'
+import { dialogues4 } from './dialogues4'
+import { dialogues5 } from './dialogues5'
 import { readingsSrc } from './readings'
 import { interviewSrc, speakingSrc } from './speaking'
 import { diagGrammar, diagListening, diagReading, diagReadingTexts, diagSpeaking, diagVocab } from './diagnostic'
 export { writingTasks } from './writing'
 
-export const grammarTopics: GrammarTopic[] = [...grammar1, ...grammar2, ...grammar3].map((t) => ({
+export const grammarTopics: GrammarTopic[] = [...grammar1, ...grammar2, ...grammar3, ...grammar4, ...grammar5, ...grammar6].map((t) => ({
   id: t.id,
   level: t.level as Level,
   title: t.title,
@@ -46,7 +51,7 @@ export const vocabOrder: VocabWord[] = (() => {
 export const wordById = Object.fromEntries(vocabOrder.map((w) => [w.id, w]))
 
 export const daPhrases: DaPhrase[] = parseLines<DaPhrase>(daPhrasesSrc, ['phrase', 'es', 'context'], 'dp')
-export const dialogues = parseDialogues([dialogues1, dialogues2, dialogues3].join('\n'))
+export const dialogues = parseDialogues([dialogues1, dialogues2, dialogues3, dialogues4, dialogues5].join('\n'))
 export const readings = parseReadings(readingsSrc)
 export const speakingTasks = parseSpeaking(speakingSrc)
 export const interviewQuestions: InterviewQuestion[] = parseLines<InterviewQuestion>(interviewSrc, ['question', 'es', 'modelA2', 'modelB1', 'tip'], 'iq')
@@ -57,6 +62,8 @@ export interface DiagItem {
   level: Level
   audio?: string
   textId?: string
+  /** Unidad A1 de la Ruta que evalúa la pregunta (solo preguntas A1). */
+  unit?: string
   exercise: Exercise
 }
 function diag(src: string, skill: Skill, prefix: string): DiagItem[] {
@@ -65,12 +72,14 @@ function diag(src: string, skill: Skill, prefix: string): DiagItem[] {
     .map((l) => l.trim())
     .filter(Boolean)
     .map((l, i) => {
-      const [level, extra, prompt, opts] = l.split('|').map((s) => s.trim())
+      const [tag, extra, prompt, opts] = l.split('|').map((s) => s.trim())
+      const [level, unit] = tag.split(/\s+/)
       const id = `${prefix}${i + 1}`
       return {
         id,
         skill,
         level: level as Level,
+        unit,
         audio: skill === 'listening' ? extra : undefined,
         textId: skill === 'reading' ? extra : undefined,
         exercise: parseExercise(`C:${prompt} | ${opts} | `, id),

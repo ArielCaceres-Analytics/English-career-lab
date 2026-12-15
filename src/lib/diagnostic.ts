@@ -10,9 +10,10 @@ export const PASS = 0.6
  * - Alcanzas un nivel si aciertas ≥ 60% de sus preguntas y alcanzaste todos los anteriores.
  * - Si no alcanzas A1, el resultado es "A1 inicial".
  * - Habilidades débiles: las que tienen menos de 60% de aciertos (o la más baja si todas pasan).
+ * - Unidad de inicio: la primera unidad A1 de la Ruta con algún error en sus preguntas; si no hay errores, 'a2'.
  * No equivale a una certificación oficial.
  */
-export function scoreDiagnostic(answers: { level: Level; skill: Skill; correct: boolean }[]): DiagnosticResult {
+export function scoreDiagnostic(answers: { level: Level; skill: Skill; correct: boolean; unit?: string }[], units: string[] = []): DiagnosticResult {
   const byLevel = Object.fromEntries(LEVELS.map((l) => [l, { correct: 0, total: 0 }])) as DiagnosticResult['byLevel']
   const bySkill: DiagnosticResult['bySkill'] = {}
   for (const a of answers) {
@@ -39,5 +40,6 @@ export function scoreDiagnostic(answers: { level: Level; skill: Skill; correct: 
     byLevel,
     bySkill,
     weak: weak.sort((a, b) => acc(a) - acc(b)) as Skill[],
+    startUnit: units.find((u) => answers.some((a) => a.unit === u && !a.correct)) ?? 'a2',
   }
 }

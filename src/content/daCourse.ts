@@ -50,7 +50,7 @@ Every morning I check the dashboard.`,
   },
   {
     id: 'd02',
-    level: 'A1',
+    level: 'A2',
     title: 'Data and data cleaning',
     titleEs: 'Datos y limpieza de datos',
     words: 'dataset, raw data, data cleaning, missing values, null, duplicate, outlier, data quality, accuracy, validate, data type, string, integer, date format, data entry, CSV file, data governance',
@@ -220,7 +220,7 @@ We are on track to hit our target.`,
   },
   {
     id: 'd06',
-    level: 'A2',
+    level: 'B1',
     title: 'Basic statistics',
     titleEs: 'Estadística básica',
     words: 'sum, median, mode, minimum, maximum, standard deviation, distribution, correlation, causation, sample size, percentage, percentage point, ratio, hypothesis, statistically significant, A/B test, summary statistics',
@@ -259,7 +259,7 @@ What question are we trying to answer?`,
   },
   {
     id: 'd07',
-    level: 'A2',
+    level: 'B1',
     title: 'Describing charts and trends',
     titleEs: 'Describir gráficos y tendencias',
     words: 'decline, increase by, decrease by, peak, remain stable, fluctuate, seasonality, year over year, month over month, quarter over quarter, year to date, forecast, fiscal year, bar chart, line chart, pie chart, scatter plot, histogram, x-axis, y-axis, label, legend',
@@ -299,7 +299,7 @@ Why did sales drop in April?`,
   },
   {
     id: 'd08',
-    level: 'A2',
+    level: 'B1',
     title: 'Presenting findings',
     titleEs: 'Presentar hallazgos',
     words: 'finding, recommendation, assumption, limitation, key takeaway, breakdown, storytelling, data visualization, stakeholder, requirement',
@@ -431,5 +431,235 @@ Thank you for the opportunity.`,
       porque: 'El orden presente → pasado → futuro hace la respuesta clara y fácil de seguir.',
     },
     links: [{ href: '#/practice/interview', label: '🎤 Simulador de entrevista (20 preguntas con respuesta modelo)' }],
+  },
+  {
+    id: 'd11',
+    level: 'A2',
+    title: 'Asking for data access',
+    titleEs: 'Pedir acceso a los datos',
+    words: 'access, permission, request access, read-only access, login, approve, credentials',
+    phrases: `Could you give me access to the folder?
+I need read-only access to the customer table.
+I don't have permission to open this file.
+Who can approve my access request?
+I sent the request yesterday.
+My login doesn't work. Can you help me?
+What is the source of this data?
+How often is the data updated?
+I only need the sales data for this year.
+Thanks, I can see the files now.`,
+    porque: 'Lo primero que haces en un trabajo nuevo es pedir acceso a carpetas, bases de datos y dashboards. Si lo pides claro y con cortesía, empiezas a trabajar antes.',
+    antes: ['Pedir acceso a una carpeta o tabla con cortesía.', 'Explicar que no tienes permiso o que tu usuario no funciona.', 'Preguntar de dónde vienen los datos y cada cuánto se actualizan.'],
+    pista: 'Pedir: Could you give me access to … ? · Necesitar: I need (read-only) access to … · Problema: I don\'t have permission to …',
+    fichas: [
+      {
+        grupo: 'Pedir acceso',
+        titulo: 'Could you give me access…?',
+        resumen: 'Could you + verbo es la forma cortés de pedir algo.',
+        para: 'Pedir acceso a carpetas, tablas y dashboards.',
+        estructura: 'Pedir: **Could you give me access to** the folder?\nDecir qué necesitas: **I need read-only access to** the customer table.\nPreguntar quién aprueba: **Who can approve** my access request?',
+        ojo: 'Se dice *access to* algo: *access to the folder*, no "access of the folder".',
+        ejemplos: ['Could you give me access to the folder?', 'I need read-only access to the customer table.'],
+      },
+      {
+        grupo: 'Problemas y preguntas',
+        titulo: 'Sin permiso y preguntas sobre los datos',
+        resumen: 'Explica el problema en una frase y pregunta lo que necesitas saber.',
+        para: 'Resolver problemas de acceso y entender los datos.',
+        estructura: 'Sin permiso: **I don\'t have permission to** open this file.\nUsuario: **My login doesn\'t work.** Can you help me?\nSeguimiento: **I sent the request** yesterday.\nFuente: **What is the source of** this data?',
+        ojo: '*permission to* + verbo: *permission to open*, *permission to edit*.',
+        ejemplos: ['I don\'t have permission to open this file.', 'How often is the data updated?'],
+      },
+    ],
+    ejemplo: {
+      enunciado: 'Escribe un mensaje corto: no puedes abrir el archivo de ventas, necesitas acceso de solo lectura y preguntas quién lo aprueba.',
+      pasos: ['Problema → **I don\'t have permission to open** the sales file.', 'Pedido → **I need read-only access to** the sales folder.', 'Pregunta → **Who can approve** my access request?'],
+      resultado: 'Hi Ana, I don\'t have permission to open the sales file. I need read-only access to the sales folder. Who can approve my access request? Thanks!',
+      porque: 'Primero el problema, luego lo que necesitas y al final la pregunta: así la otra persona sabe qué hacer.',
+    },
+  },
+  {
+    id: 'd12',
+    level: 'A2',
+    title: 'Explaining your process step by step',
+    titleEs: 'Explicar tu proceso paso a paso',
+    words: 'step, workflow, script, query, walk through',
+    phrases: `Let me walk you through my process.
+First, I download the data from the system.
+Then, I clean the data in Excel.
+Next, I run a SQL query to join the tables.
+After that, I create the charts in Power BI.
+Finally, I share the report with the team.
+The whole process takes about two hours.
+This script removes the duplicates automatically.
+I check the totals at every step.
+Do you want me to explain any step again?`,
+    porque: 'Tu jefe y tus compañeros te preguntarán "How did you get these numbers?". Con First, Then, Next y Finally puedes explicar cualquier proceso en orden.',
+    antes: ['Ordenar los pasos con First, Then, Next, After that y Finally.', 'Usar el presente simple para un proceso que repites.', 'Decir cuánto demora y cómo controlas la calidad.'],
+    pista: 'Proceso que repites = presente simple: First, I download … Then, I clean … Finally, I share …',
+    fichas: [
+      {
+        grupo: 'El orden',
+        titulo: 'First, Then, Next, Finally',
+        resumen: 'Conectores de secuencia + presente simple.',
+        para: 'Explicar cómo haces un reporte o un análisis.',
+        estructura: 'Empezar: **Let me walk you through** my process.\n**First,** I download the data.\n**Then,** I clean the data.\n**Next,** I run a SQL query.\n**After that,** I create the charts.\n**Finally,** I share the report.',
+        ojo: 'Pon una coma después del conector: *First, I …*',
+        ejemplos: ['First, I download the data from the system.', 'Finally, I share the report with the team.'],
+      },
+      {
+        grupo: 'Detalles',
+        titulo: 'Tiempo, herramientas y control',
+        resumen: 'Frases para completar la explicación.',
+        para: 'Que la otra persona confíe en tu proceso.',
+        estructura: 'Tiempo: **The whole process takes** about two hours.\nAutomatización: **This script** removes the duplicates automatically.\nControl: **I check** the totals **at every step**.\nCierre: **Do you want me to explain any step again?**',
+        ojo: '*take* para el tiempo: *It takes two hours*, no "It lasts two hours of work".',
+        ejemplos: ['The whole process takes about two hours.', 'I check the totals at every step.'],
+      },
+    ],
+    ejemplo: {
+      enunciado: 'Explica en 4 pasos cómo preparas el reporte semanal.',
+      pasos: ['**First,** I download the data from the system.', '**Then,** I clean the data in Excel.', '**Next,** I create the charts in Power BI.', '**Finally,** I share the report with the team.'],
+      resultado: 'Let me walk you through my process. First, I download the data from the system. Then, I clean the data in Excel. Next, I create the charts in Power BI. Finally, I share the report with the team.',
+      porque: 'Los conectores marcan el orden y el presente simple muestra que es un proceso que repites cada semana.',
+    },
+  },
+  {
+    id: 'd13',
+    level: 'B1',
+    title: 'Explaining an error or a delay',
+    titleEs: 'Explicar un error o un retraso',
+    words: 'bug, issue, root cause, workaround, estimate',
+    phrases: `I found an error in last week's report.
+The numbers were wrong because of a duplicate row.
+The root cause was a change in the data source.
+I fixed the bug in the report.
+I'm sorry for the delay.
+We are a little behind schedule.
+We're waiting for the updated data from the finance team.
+As a workaround, I used last month's file.
+To prevent this, I added an automatic check.
+I'll keep you updated.`,
+    porque: 'Todos cometemos errores y todos los proyectos se retrasan. Lo que cuenta es avisar rápido, explicar la causa y decir qué hiciste para arreglarlo.',
+    antes: ['Avisar de un error y explicar la causa (because of …).', 'Decir lo que ya arreglaste (pasado o present perfect).', 'Explicar un retraso y proponer una solución temporal.'],
+    pista: 'Qué pasó (pasado) → por qué (because of / the root cause was) → qué hiciste (I fixed / I added) → qué sigue (I\'ll keep you updated).',
+    fichas: [
+      {
+        grupo: 'Un error',
+        titulo: 'Qué pasó, por qué y qué hiciste',
+        resumen: 'Cuatro frases ordenadas para avisar de un error.',
+        para: 'Corregir un reporte que ya enviaste.',
+        estructura: 'Qué pasó: **I found an error in** last week\'s report.\nPor qué: The numbers were wrong **because of** a duplicate row.\nCausa: **The root cause was** a change in the data source.\nSolución: **I fixed** the bug. **To prevent this, I added** an automatic check.',
+        ojo: '*because of* + sustantivo (because of a duplicate row); *because* + oración (because the file changed).',
+        ejemplos: ['The numbers were wrong because of a duplicate row.', 'To prevent this, I added an automatic check.'],
+      },
+      {
+        grupo: 'Un retraso',
+        titulo: 'Disculparte y proponer',
+        resumen: 'Disculpa corta, causa y alternativa.',
+        para: 'Cuando un entregable no llegará a tiempo.',
+        estructura: 'Disculpa: **I\'m sorry for the delay.**\nEstado: **We are a little behind schedule.**\nCausa: **We\'re waiting for** the updated data from the finance team.\nAlternativa: **As a workaround,** I used last month\'s file.\nCierre: **I\'ll keep you updated.**',
+        ojo: 'Di *sorry for the delay*, no "sorry for the late". En un correo formal: *I apologize for the delay*.',
+        ejemplos: ['I\'m sorry for the delay.', 'As a workaround, I used last month\'s file.'],
+      },
+    ],
+    ejemplo: {
+      enunciado: 'Avisa a tu jefe: el reporte tenía un error por una fila duplicada, ya lo arreglaste y agregaste una validación.',
+      pasos: ['Qué pasó → **I found an error in** last week\'s report.', 'Por qué → The numbers were wrong **because of** a duplicate row.', 'Qué hiciste → **I fixed** it, and **to prevent this, I added** an automatic check.'],
+      resultado: 'I found an error in last week\'s report. The numbers were wrong because of a duplicate row. I fixed it, and to prevent this, I added an automatic check.',
+      porque: 'El jefe sabe qué pasó, por qué y que no volverá a pasar: eso genera confianza aunque haya habido un error.',
+    },
+  },
+  {
+    id: 'd14',
+    level: 'B1',
+    title: 'Negotiating a deadline',
+    titleEs: 'Negociar una fecha límite',
+    words: 'priority, scope, trade-off, negotiate, extension',
+    phrases: `What's the deadline for this report?
+Is Friday a hard deadline?
+I need two more days to finish the analysis.
+Would it be possible to have until Monday?
+I can send a first version on Friday and the final version next week.
+If we reduce the scope, I can finish it by Wednesday.
+Which task is the top priority?
+I'd rather deliver it a day late than deliver it with errors.
+Does Tuesday at 10 a.m. work for you?
+That works for me.`,
+    porque: 'Decir siempre "yes" lleva a entregas tarde o con errores. Negociar con cortesía (Would it be possible…?) es una habilidad muy valorada en equipos remotos.',
+    antes: ['Preguntar si la fecha es fija y pedir más tiempo con cortesía.', 'Proponer alternativas con if (primer condicional).', 'Preguntar prioridades y cerrar un acuerdo.'],
+    pista: 'Pedir con cortesía: Would it be possible to … ? · Proponer: If we …, I can … · Cerrar: That works for me.',
+    fichas: [
+      {
+        grupo: 'Pedir más tiempo',
+        titulo: 'Would it be possible…?',
+        resumen: 'Pregunta primero, luego pide con would.',
+        para: 'Cuando la fecha no es realista.',
+        estructura: 'Preguntar: **Is Friday a hard deadline?**\nExplicar: **I need two more days to** finish the analysis.\nPedir: **Would it be possible to have until** Monday?\nJustificar: **I\'d rather** deliver it a day late **than** deliver it with errors.',
+        ojo: '*until* Monday = hasta el lunes (tiempo que dura); *by* Wednesday = a más tardar el miércoles.',
+        ejemplos: ['Would it be possible to have until Monday?', 'I need two more days to finish the analysis.'],
+      },
+      {
+        grupo: 'Proponer y acordar',
+        titulo: 'If we…, I can…',
+        resumen: 'El primer condicional sirve para ofrecer alternativas.',
+        para: 'Llegar a un acuerdo que funcione para los dos.',
+        estructura: 'Alternativa: **I can send a first version** on Friday **and the final version** next week.\nAlcance: **If we reduce the scope, I can finish it by** Wednesday.\nPrioridad: **Which task is the top priority?**\nAcuerdo: **That works for me.**',
+        ojo: 'Después de *if* va presente: *If we reduce …*, no "If we will reduce …".',
+        ejemplos: ['If we reduce the scope, I can finish it by Wednesday.', 'Which task is the top priority?'],
+      },
+    ],
+    ejemplo: {
+      enunciado: 'Te piden el análisis para el viernes, pero necesitas dos días más. Propón una alternativa.',
+      pasos: ['Explicar → **I need two more days to** finish the analysis.', 'Pedir → **Would it be possible to have until** Tuesday?', 'Alternativa → **I can send a first version on** Friday.'],
+      resultado: 'I need two more days to finish the analysis. Would it be possible to have until Tuesday? I can send a first version on Friday.',
+      porque: 'Explicas el motivo, pides con cortesía y ofreces algo a cambio: es mucho más fácil que te digan que sí.',
+    },
+  },
+  {
+    id: 'd15',
+    level: 'B1',
+    title: 'Presenting your portfolio',
+    titleEs: 'Presentar tu portafolio',
+    words: 'case study, impact, lesson learned, GitHub',
+    phrases: `Let me show you one of my projects.
+This project analyzes sales data from an online store.
+The goal was to find why customers stopped buying.
+I used SQL to clean the data and Power BI for the dashboard.
+The biggest challenge was the missing data.
+I found that most customers left after the second month.
+My recommendation was to send a discount in the first month.
+If I did it again, I would add more data sources.
+You can find the code on my GitHub.
+I'm happy to answer any questions.`,
+    porque: 'En las entrevistas para analista de datos casi siempre te piden "Walk me through one of your projects". Un proyecto bien contado vale más que una lista de herramientas.',
+    antes: ['Presentar un proyecto: objetivo, herramientas, reto, hallazgo y recomendación.', 'Usar el pasado para lo que hiciste y el presente para el proyecto.', 'Decir qué mejorarías con el segundo condicional.'],
+    pista: 'Objetivo (The goal was …) → herramientas (I used …) → reto (The biggest challenge was …) → hallazgo (I found that …) → recomendación.',
+    fichas: [
+      {
+        grupo: 'La historia del proyecto',
+        titulo: 'Objetivo, herramientas y reto',
+        resumen: 'El proyecto en presente; lo que hiciste en pasado.',
+        para: 'La primera parte de la presentación.',
+        estructura: 'Empezar: **Let me show you** one of my projects.\nQué es: **This project analyzes** sales data from an online store.\nObjetivo: **The goal was to** find why customers stopped buying.\nHerramientas: **I used** SQL **to** clean the data **and** Power BI **for** the dashboard.\nReto: **The biggest challenge was** the missing data.',
+        ojo: '*I used SQL to clean* (para + verbo) · *Power BI for the dashboard* (para + sustantivo).',
+        ejemplos: ['The goal was to find why customers stopped buying.', 'The biggest challenge was the missing data.'],
+      },
+      {
+        grupo: 'La historia del proyecto',
+        titulo: 'Hallazgo, recomendación y cierre',
+        resumen: 'Lo que descubriste vale más que la herramienta que usaste.',
+        para: 'Terminar con impacto.',
+        estructura: 'Hallazgo: **I found that** most customers left after the second month.\nRecomendación: **My recommendation was to** send a discount.\nMejora: **If I did it again, I would** add more data sources.\nCierre: **You can find the code on my GitHub.** I\'m happy to answer any questions.',
+        ojo: 'Segundo condicional: *If I did …, I would …* (situación imaginaria).',
+        ejemplos: ['I found that most customers left after the second month.', 'If I did it again, I would add more data sources.'],
+      },
+    ],
+    ejemplo: {
+      enunciado: 'Presenta en 4 frases un proyecto de análisis de ventas.',
+      pasos: ['Objetivo → **The goal was to** find why sales dropped.', 'Herramientas → **I used** SQL and Power BI.', 'Hallazgo → **I found that** most sales came from returning customers.', 'Recomendación → **My recommendation was to** start a loyalty program.'],
+      resultado: 'The goal was to find why sales dropped. I used SQL and Power BI. I found that most sales came from returning customers. My recommendation was to start a loyalty program.',
+      porque: 'Objetivo, método, hallazgo y recomendación: es la estructura que esperan los entrevistadores.',
+    },
   },
 ]

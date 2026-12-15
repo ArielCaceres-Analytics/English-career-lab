@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { LEVELS, levelOf, MODULES, RULES, confirmationAvailable, topicProgress, topicState } from '../src/lib/course'
+import { LEVELS, levelOf, MODULES, RULES, TOPIC_ORDER, TRACKS, confirmationAvailable, modulesOf, topicProgress, topicState, trackSummary } from '../src/lib/course'
 import { matches } from '../src/lib/normalize'
 import { dialogues, readings, speakingTasks, writingTasks } from '../src/content'
 import type { Attempt, Profile } from '../src/types'
@@ -9,9 +9,14 @@ const profile = (topics: Profile['topics'] = {}): Profile => ({ startDate: '2026
 const att = (itemId: string, correct: boolean): Attempt => ({ ts: 1, date: '2026-12-10', skill: 'grammar', itemId, correct, source: 'practice' })
 
 describe('módulo Grammar', () => {
-  it('tiene 14 temas numerados del 1 al 14, en el orden del sílabo (g01 → g14)', () => {
-    expect(grammar.topics.map((t) => t.n)).toEqual(Array.from({ length: 14 }, (_, i) => i + 1))
-    expect(grammar.topics.map((t) => t.id)).toEqual(Array.from({ length: 14 }, (_, i) => `g${String(i + 1).padStart(2, '0')}`))
+  it('tiene 33 temas numerados del 1 al 33: primero A1 (can en el 6.º lugar), luego A2 y B1', () => {
+    expect(grammar.topics.map((t) => t.n)).toEqual(Array.from({ length: 33 }, (_, i) => i + 1))
+    expect(grammar.topics.map((t) => t.id)).toEqual(TOPIC_ORDER.grammar)
+    expect(grammar.topics[5].id).toBe('g11')
+    const levels = grammar.topics.map((t) => t.level)
+    expect(levels.lastIndexOf('A1')).toBeLessThan(levels.indexOf('A2'))
+    expect(levels.lastIndexOf('A2')).toBeLessThan(levels.indexOf('B1'))
+    expect(new Set(grammar.topics.map((t) => t.id)).size).toBe(33)
   })
 
   it('cada tema tiene por qué importa, lista de «podrás», fichas completas, ejemplo y pista', () => {
@@ -70,10 +75,14 @@ describe('estados de dominio', () => {
   })
 })
 
-describe('módulos Vocabulary y Data Analyst English', () => {
+describe('módulos Vocabulary y Professional English', () => {
   const mods = MODULES.filter((m) => m.id === 'vocabulary' || m.id === 'da')
-  it('tienen 12 y 10 temas con contenido de estudio', () => {
-    expect(mods.map((m) => m.topics.length)).toEqual([12, 10])
+  it('Vocabulary tiene 35 temas generales (17 A1, 10 A2 y 8 B1) y Professional English 13 (3 Workplace + 10 Data Analyst)', () => {
+    expect(mods.map((m) => m.topics.length)).toEqual([35, 18])
+    const levels = mods[0].topics.map((t) => t.level)
+    expect(levels.filter((l) => l === 'A1').length).toBe(17)
+    expect(levels.lastIndexOf('A1')).toBeLessThan(levels.indexOf('A2'))
+    expect(levels.lastIndexOf('A2')).toBeLessThan(levels.indexOf('B1'))
     for (const t of mods.flatMap((m) => m.topics)) {
       expect(t.fichas.length, t.id).toBeGreaterThanOrEqual(2)
       expect(t.antes.length, t.id).toBeGreaterThanOrEqual(3)
@@ -105,8 +114,8 @@ describe('módulos Vocabulary y Data Analyst English', () => {
 describe('módulos Listening, Speaking y Reading & Writing', () => {
   const mods = MODULES.filter((m) => ['listening', 'speaking', 'readwrite'].includes(m.id))
   const topics = mods.flatMap((m) => m.topics)
-  it('tienen 8, 6 y 7 temas con fichas, ejemplo y material', () => {
-    expect(mods.map((m) => m.topics.length)).toEqual([8, 6, 7])
+  it('tienen 12, 10 y 11 temas con fichas, ejemplo y material', () => {
+    expect(mods.map((m) => m.topics.length)).toEqual([12, 10, 11])
     for (const t of topics) {
       expect(t.fichas.length, t.id).toBeGreaterThanOrEqual(2)
       expect(t.antes.length, t.id).toBeGreaterThanOrEqual(2)
@@ -135,5 +144,47 @@ describe('módulos Listening, Speaking y Reading & Writing', () => {
       const ids = [...t.exercises, ...t.test].map((e) => e.id)
       expect(new Set(ids).size, t.id).toBe(ids.length)
     }
+  })
+})
+
+describe('General English y Professional English', () => {
+  it('General tiene los 5 módulos de habilidades y Professional el módulo de trabajo y datos', () => {
+    expect(TRACKS.map((t) => t.id)).toEqual(['general', 'professional'])
+    expect(modulesOf('general').map((m) => m.id)).toEqual(['grammar', 'vocabulary', 'listening', 'speaking', 'readwrite'])
+    expect(modulesOf('professional').map((m) => m.id)).toEqual(['da'])
+  })
+
+  it('las palabras de oficina y empleo (v05, v06, v12) están en Professional English, bloque Workplace English', () => {
+    const da = MODULES.find((m) => m.id === 'da')!
+    const vocab = MODULES.find((m) => m.id === 'vocabulary')!
+    for (const id of ['v05', 'v06', 'v12']) {
+      expect(vocab.topics.some((t) => t.id === id), id).toBe(false)
+      expect(da.topics.find((t) => t.id === id)?.block, id).toBe('Workplace English')
+    }
+    expect(da.topics.filter((t) => t.block === 'Data Analyst English').map((t) => t.id)).toEqual(['d01', 'd02', 'd03', 'd04', 'd05', 'd09', 'd10', 'd11', 'd12', 'd06', 'd07', 'd08', 'd13', 'd14', 'd15'])
+  })
+
+  it('el orden de cada módulo sale de TOPIC_ORDER, numerado desde 1, y conserva todos los ids', () => {
+    for (const m of MODULES) {
+      expect(m.topics.map((t) => t.id), m.id).toEqual(TOPIC_ORDER[m.id])
+      expect(m.topics.map((t) => t.n), m.id).toEqual(m.topics.map((_, i) => i + 1))
+      for (const t of m.topics) expect(t.moduleId, t.id).toBe(m.id)
+    }
+    const ids = MODULES.flatMap((m) => m.topics.map((t) => t.id))
+    expect(new Set(ids).size).toBe(ids.length)
+    expect(ids.length).toBe(119)
+  })
+
+  it('ningún tema tiene material de un nivel más alto que el del tema', () => {
+    const rank = { A1: 1, A2: 2, B1: 3, B2: 4 }
+    for (const t of MODULES.flatMap((m) => m.topics))
+      for (const i of t.items ?? []) expect(rank[i.level], `${t.id} (${t.level}) contiene ${i.href} (${i.level})`).toBeLessThanOrEqual(rank[t.level])
+  })
+
+  it('el avance de cada recorrido cuenta solo sus propios temas', () => {
+    const p = profile({ d03: { tests: [{ ts: 5, date: '2026-12-10', ok: 9, total: 10, passed: true }], confirmations: [] } })
+    expect(trackSummary('general', p, []).mastered).toBe(0)
+    expect(trackSummary('professional', p, []).mastered).toBe(1)
+    expect(trackSummary('general', p, []).topics + trackSummary('professional', p, []).topics).toBe(119)
   })
 })

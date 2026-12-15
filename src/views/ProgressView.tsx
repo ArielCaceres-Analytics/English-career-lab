@@ -1,6 +1,6 @@
 import { exerciseById, topicById, vocabOrder } from '../content'
 import { Card, Header, pct, Progress } from '../components/ui'
-import { allTopics, pendingConfirmations, topicRecord, topicState } from '../lib/course'
+import { allTopics, pendingConfirmations, topicRecord, topicState, trackSummary, TRACKS } from '../lib/course'
 import { TopicsTable } from './Course'
 import { accuracyBySkill, errorsByTopic, frequentErrors, minutesSeries, streak, vocabCounts } from '../lib/stats'
 import { useStore } from '../store'
@@ -33,6 +33,39 @@ export function ProgressView() {
   return (
     <div>
       <Header title="My progress" es="Mi progreso" subtitle="Solo datos reales registrados en este dispositivo" />
+      <Card>
+        <h3>Avance por recorrido</h3>
+        <div className="track-bars">
+          {TRACKS.map((tr) => {
+            const s = trackSummary(tr.id, profile, attempts)
+            return (
+              <div key={tr.id}>
+                <div className="bar-row">
+                  <span>
+                    <b>{tr.name}</b>
+                  </span>
+                  <Progress value={s.done} max={s.total || 1} />
+                  <span>
+                    {s.mastered} de {s.topics} temas dominados
+                  </span>
+                </div>
+                {s.levels.map((l) => (
+                  <div key={l.level} className="bar-row small">
+                    <span>· Temas {l.level}</span>
+                    <Progress value={l.mastered} max={l.topics || 1} />
+                    <span>
+                      {l.mastered} de {l.topics}
+                    </span>
+                  </div>
+                ))}
+              </div>
+            )
+          })}
+        </div>
+        <p className="small muted">
+          Tu nivel general se mide solo con General English. Professional English tiene su propia barra: dominar términos de SQL o Power BI no sube tu nivel general. Este avance es de la plataforma; no equivale a un nivel oficial ni garantiza el resultado de una prueba externa.
+        </p>
+      </Card>
       <TopicsTable />
       <div className="stats-grid">
         <Card>

@@ -1,11 +1,12 @@
 import { describe, expect, it } from 'vitest'
-import { daPhrases, daWords, diagnosticItems, dialogues, generalWords, grammarTopics, interviewQuestions, readings, speakingTasks, vocabOrder, writingTasks } from '../src/content'
+import { ROUTE } from '../src/content/route'
+import { daPhrases, daWords, diagnosticItems, diagReadingTexts, dialogues, generalWords, grammarTopics, interviewQuestions, readings, speakingTasks, vocabOrder, writingTasks } from '../src/content'
 import { checkWriting } from '../src/lib/writingCheck'
 import { matches } from '../src/lib/normalize'
 
 describe('contenido de la fase 1', () => {
-  it('tiene 14 temas de gramática con 40 ejercicios válidos cada uno', () => {
-    expect(grammarTopics).toHaveLength(14)
+  it('tiene 33 temas de gramática con 40 ejercicios válidos cada uno', () => {
+    expect(grammarTopics).toHaveLength(33)
     for (const t of grammarTopics) {
       expect(t.exercises, t.id).toHaveLength(40)
       for (const e of t.exercises) {
@@ -36,24 +37,24 @@ describe('contenido de la fase 1', () => {
     }
   })
 
-  it('tiene 65 diálogos (uno por lección) con 3 preguntas', () => {
-    expect(dialogues).toHaveLength(65)
+  it('tiene 81 diálogos con 3 preguntas', () => {
+    expect(dialogues).toHaveLength(81)
     for (const d of dialogues) {
       expect(d.lines.length, d.id).toBeGreaterThanOrEqual(8)
       expect(d.questions, d.id).toHaveLength(3)
       expect(d.lines.every((l) => l.speaker && l.text), d.id).toBe(true)
     }
-    expect(new Set(dialogues.map((d) => d.id)).size).toBe(65)
+    expect(new Set(dialogues.map((d) => d.id)).size).toBe(81)
   })
 
-  it('tiene 26 lecturas con 5 preguntas', () => {
-    expect(readings).toHaveLength(26)
+  it('tiene 34 lecturas con 5 preguntas', () => {
+    expect(readings).toHaveLength(34)
     for (const r of readings) expect(r.questions, r.id).toHaveLength(5)
   })
 
-  it('tiene 90 frases de Data Analyst, 20 role-plays y 20 preguntas de entrevista', () => {
+  it('tiene 90 frases de Data Analyst, 33 role-plays y 20 preguntas de entrevista', () => {
     expect(daPhrases.length).toBeGreaterThanOrEqual(89)
-    expect(speakingTasks).toHaveLength(20)
+    expect(speakingTasks).toHaveLength(33)
     for (const s of speakingTasks) {
       expect(s.turns.length, s.id).toBeGreaterThanOrEqual(3)
       expect(s.turns.every((t) => t.model), s.id).toBe(true)
@@ -73,8 +74,22 @@ describe('contenido de la fase 1', () => {
     expect(diagnosticItems).toHaveLength(60)
     const count = (s: string) => diagnosticItems.filter((i) => i.skill === s).length
     expect([count('grammar'), count('vocabulary'), count('listening'), count('reading')]).toEqual([20, 15, 15, 10])
-    for (const l of ['A1', 'A2', 'B1', 'B2']) expect(diagnosticItems.filter((i) => i.level === l).length).toBeGreaterThanOrEqual(10)
+    // Más preguntas donde está el objetivo (A1–B1); B2 solo para detectar a quien ya está por encima.
+    const lv = (l: string) => diagnosticItems.filter((i) => i.level === l).length
+    expect(lv('A1')).toBeGreaterThanOrEqual(20)
+    for (const l of ['A2', 'B1']) expect(lv(l)).toBeGreaterThanOrEqual(10)
+    expect(lv('B2')).toBeGreaterThanOrEqual(6)
     for (const i of diagnosticItems.filter((i) => i.skill === 'listening')) expect(i.audio).toBeTruthy()
+  })
+
+  it('el diagnóstico es de inglés general y cada unidad A1 de la Ruta tiene al menos 2 preguntas', () => {
+    const office = /\b(office|meeting|report|dashboard|data|client|manager|deadline|stakeholder|email|file|sales|revenue|churn)s?\b/i
+    for (const i of diagnosticItems) {
+      const text = [i.exercise.kind === 'choice' ? i.exercise.prompt : '', i.audio ?? '', i.textId ? diagReadingTexts[i.textId].text : ''].join(' ')
+      expect(office.test(text), `${i.id}: ${text}`).toBe(false)
+    }
+    for (const u of ROUTE.filter((u) => u.level === 'A1')) expect(diagnosticItems.filter((i) => i.unit === u.id).length, u.id).toBeGreaterThanOrEqual(2)
+    for (const i of diagnosticItems.filter((i) => i.unit)) expect(i.level, i.id).toBe('A1')
   })
 })
 

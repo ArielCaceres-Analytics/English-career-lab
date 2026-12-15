@@ -6,6 +6,9 @@ import { daCourse } from '../content/daCourse'
 import { vocabCourse } from '../content/vocabCourse'
 import { grammarCourse1 } from '../content/grammarCourse1'
 import { grammarCourse2 } from '../content/grammarCourse2'
+import { grammarCourse3 } from '../content/grammarCourse3'
+import { grammarCourse4 } from '../content/grammarCourse4'
+import { grammarCourse5 } from '../content/grammarCourse5'
 import type { Attempt, DaPhrase, Exercise, ExerciseMedia, Ficha, GrammarCourse, Level, Profile, Skill, TestResult, TopicRecord, MediaTopicSrc, VocabWord, WordTopicSrc } from '../types'
 import type { IconName } from '../components/icons'
 import { buildMediaTopic, buildWordTopic, type MediaItem } from './generate'
@@ -52,10 +55,20 @@ export interface Topic {
   media?: Record<string, ExerciseMedia>
   /** Diálogos, role-plays, lecturas y escrituras del tema, para trabajarlos completos. */
   items?: MediaItem[]
+  /** Bloque dentro del módulo (Professional English: Workplace English / Data Analyst English). */
+  block?: string
 }
+
+/** General English es el recorrido principal; Professional English, la especialización complementaria. */
+export type Track = 'general' | 'professional'
+export const TRACKS: { id: Track; name: string; es: string; desc: string }[] = [
+  { id: 'general', name: 'General English', es: 'Inglés general', desc: 'El recorrido principal: el inglés de la vida diaria de A1 a B1. Es lo que mide tu nivel y lo que evalúa una prueba de clasificación.' },
+  { id: 'professional', name: 'Professional English', es: 'Inglés profesional', desc: 'La especialización: inglés de oficina y de análisis de datos. Complementa al inglés general y no cuenta para tu nivel general.' },
+]
 
 export interface Module {
   id: string
+  track: Track
   name: string
   es: string
   icon: IconName
@@ -68,57 +81,90 @@ export interface Module {
   soon?: { note: string; links: { href: string; label: string }[] }
 }
 
-const courses: Record<string, GrammarCourse> = Object.fromEntries([...grammarCourse1, ...grammarCourse2].map((c) => [c.id, c]))
+const courses: Record<string, GrammarCourse> = Object.fromEntries([...grammarCourse1, ...grammarCourse2, ...grammarCourse3, ...grammarCourse4, ...grammarCourse5].map((c) => [c.id, c]))
 
-const grammar: Topic[] = [...grammarTopics]
-  .sort((a, b) => a.id.localeCompare(b.id))
-  .map((t, i) => {
+/**
+ * Orden de los temas en cada módulo, por id. El número de tema (n) sale de este orden.
+ * Los ids nunca cambian: el progreso guardado (intentos, pruebas, tarjetas) se guarda por id.
+ */
+export const TOPIC_ORDER: Record<string, string[]> = {
+  // A1 primero (can sube al 6.º lugar; temas nuevos g17–g20 intercalados), luego A2 (pasado y futuro).
+  grammar: ['g01', 'g02', 'g03', 'g04', 'g05', 'g11', 'g06', 'g19', 'g17', 'g07', 'g08', 'g09', 'g18', 'g10', 'g20', 'g12', 'g13', 'g22', 'g21', 'g14', 'g15', 'g16', 'g24', 'g23', 'g25', 'g26', 'g30', 'g27', 'g33', 'g29', 'g28', 'g32', 'g31'],
+  // A1 por situación (17 temas, en el orden de la auditoría), luego A2.
+  vocabulary: ['v13', 'v14', 'v01', 'v15', 'v04', 'v03', 'v02', 'v16', 'v11', 'v17', 'v18', 'v19', 'v10', 'v20', 'v21', 'v08', 'v09', 'v07', 'v22', 'v24', 'v25', 'v26', 'v27', 'v28', 'v29', 'v30', 'v23', 'v31', 'v32', 'v33', 'v34', 'v35', 'v36', 'v37', 'v38'],
+  listening: ['l01', 'l02', 'l03', 'l04', 'l05', 'l06', 'l09', 'l10', 'l07', 'l08', 'l11', 'l12'],
+  speaking: ['sp01', 'sp02', 'sp03', 'sp04', 'sp07', 'sp08', 'sp05', 'sp06', 'sp09', 'sp10'],
+  readwrite: ['rw01', 'rw03', 'rw05', 'rw08', 'rw09', 'rw02', 'rw04', 'rw06', 'rw07', 'rw10', 'rw11'],
+  da: ['v05', 'v06', 'v12', 'd01', 'd02', 'd03', 'd04', 'd05', 'd09', 'd10', 'd11', 'd12', 'd06', 'd07', 'd08', 'd13', 'd14', 'd15'],
+}
+/** Temas de vocabulario de trabajo: viven en Professional English (bloque Workplace English). */
+const WORKPLACE_VOCAB = new Set(['v05', 'v06', 'v12'])
+
+function ordered(moduleId: string, list: Topic[]): Topic[] {
+  const order = TOPIC_ORDER[moduleId]
+  const byId = new Map(list.map((t) => [t.id, t]))
+  if (order.length !== list.length || order.some((id) => !byId.has(id))) throw new Error(`TOPIC_ORDER de ${moduleId} no coincide con sus temas`)
+  return order.map((id, i) => ({ ...byId.get(id)!, n: i + 1, moduleId }))
+}
+
+const grammar: Topic[] = ordered(
+  'grammar',
+  grammarTopics.map((t) => {
     const c = courses[t.id]
-    return { ...t, ...c, id: t.id, n: i + 1, moduleId: 'grammar', skill: 'grammar' as Skill, test: parseExercises(c.prueba, `${t.id}-test`) }
-  })
+    return { ...t, ...c, id: t.id, n: 0, moduleId: 'grammar', skill: 'grammar' as Skill, test: parseExercises(c.prueba, `${t.id}-test`) }
+  }),
+)
 
 const wordLookup = new Map(vocabOrder.map((w) => [w.word.toLowerCase(), w]))
 const phraseLookup = new Map(daPhrases.map((p) => [p.phrase, p]))
-const wordTopics = (list: WordTopicSrc[], moduleId: string, skill: Skill): Topic[] =>
-  list.map((src, i) => {
+const wordTopics = (list: WordTopicSrc[], moduleId: string, skill: Skill, block?: string): Topic[] =>
+  list.map((src) => {
     const { words: _w, phrases: _p, ...meta } = src
-    return { ...meta, ...buildWordTopic(src, wordLookup, phraseLookup), n: i + 1, moduleId, skill }
+    return { ...meta, ...buildWordTopic(src, wordLookup, phraseLookup), n: 0, moduleId, skill, block }
   })
-const vocabulary = wordTopics(vocabCourse, 'vocabulary', 'vocabulary')
-const dataEnglish = wordTopics(daCourse, 'da', 'vocabulary')
+const vocabulary = ordered('vocabulary', wordTopics(vocabCourse.filter((t) => !WORKPLACE_VOCAB.has(t.id)), 'vocabulary', 'vocabulary'))
+const professional = ordered('da', [
+  ...wordTopics(vocabCourse.filter((t) => WORKPLACE_VOCAB.has(t.id)), 'da', 'vocabulary', 'Workplace English'),
+  ...wordTopics(daCourse, 'da', 'vocabulary', 'Data Analyst English'),
+])
 
 const content = { dialogues, readings, speaking: speakingTasks, writing: writingTasks }
 const mediaTopics = (list: MediaTopicSrc[], moduleId: string, skill: Skill): Topic[] =>
-  list.map((src, i) => {
-    const { dialogues: _d, speaking: _s, readings: _r, writing: _w, ...meta } = src
-    return { ...meta, ...buildMediaTopic(src, content), n: i + 1, moduleId, skill }
-  })
+  ordered(
+    moduleId,
+    list.map((src) => {
+      const { dialogues: _d, speaking: _s, readings: _r, writing: _w, ...meta } = src
+      return { ...meta, ...buildMediaTopic(src, content), n: 0, moduleId, skill }
+    }),
+  )
 const listening = mediaTopics(listeningCourse, 'listening', 'listening')
 const speaking = mediaTopics(speakingCourse, 'speaking', 'speaking')
 const readWrite = mediaTopics(readWriteCourse, 'readwrite', 'reading')
 
 // Las preguntas de las pruebas también vuelven como tarjetas de repaso si las fallas.
-for (const t of [...grammar, ...vocabulary, ...dataEnglish, ...listening, ...speaking, ...readWrite])
+for (const t of [...grammar, ...vocabulary, ...professional, ...listening, ...speaking, ...readWrite])
   for (const e of [...t.exercises, ...t.test]) exerciseById[e.id] ??= { exercise: e, skill: t.skill, topicId: t.id }
 
 export const MODULES: Module[] = [
   {
     id: 'grammar',
+    track: 'general',
     name: 'Grammar',
     es: 'Gramática',
     icon: 'grammar',
     sk: 'grammar',
     intro:
-      'Catorce temas de gramática de nivel A1 a A2, en el orden en que se necesitan: primero to be y el presente, luego cantidades y lugares, y al final el pasado y el futuro. Cada tema tiene fichas de teoría en español, un ejemplo resuelto, 40 ejercicios en 3 niveles y una prueba de dominio sin pistas (8 de 10).',
+      'Veinte temas de gramática con ejemplos de la vida diaria, en el orden en que se necesitan: primero los 15 temas A1 (to be, presente, can, preguntas, cantidades, lugares, gustos, imperativo) y luego 5 temas A2 (pasado y futuro). Cada tema tiene fichas de teoría en español, un ejemplo resuelto, 40 ejercicios en 3 niveles y una prueba de dominio sin pistas (8 de 10).',
     topics: grammar,
   },
   {
     id: 'vocabulary',
+    track: 'general',
     name: 'Vocabulary',
     es: 'Vocabulario',
     icon: 'vocabulary',
     sk: 'vocabulary',
-    intro: `Doce temas con las palabras que más vas a usar, agrupadas por situación: números, fechas, oficina, verbos de trabajo, comunicación, empleo y más. Cada tema tiene fichas, ejercicios en 3 niveles, una prueba de dominio y un botón para pasar sus palabras a tu repaso con tarjetas. El resto de las ${vocabOrder.length.toLocaleString('en-US')} palabras sigue en el Vocabulary Trainer.`,
+    intro: `${vocabulary.length} temas con las palabras de la vida diaria, agrupadas por situación: primero 17 temas A1 (saludos, países, números, profesiones, familia, horarios, rutina, comida, ropa, la casa, objetos, la ciudad, compras, pasatiempos, adjetivos y emociones) y luego 3 temas A2 (transporte, números grandes y comunicación). Las palabras de oficina y de empleo están en Professional English. Cada tema tiene fichas, ejercicios en 3 niveles, una prueba de dominio y un botón para pasar sus palabras a tu repaso con tarjetas. El resto de las ${vocabOrder.length.toLocaleString('en-US')} palabras sigue en el Vocabulary Trainer.`,
     topics: vocabulary,
     links: [
       { href: '#/practice/vocab', label: 'Vocabulary Trainer (todas las palabras)' },
@@ -127,6 +173,7 @@ export const MODULES: Module[] = [
   },
   {
     id: 'listening',
+    track: 'general',
     name: 'Listening',
     es: 'Comprensión auditiva y pronunciación',
     icon: 'listening',
@@ -137,6 +184,7 @@ export const MODULES: Module[] = [
   },
   {
     id: 'speaking',
+    track: 'general',
     name: 'Speaking',
     es: 'Conversación',
     icon: 'speaking',
@@ -150,6 +198,7 @@ export const MODULES: Module[] = [
   },
   {
     id: 'readwrite',
+    track: 'general',
     name: 'Reading & Writing',
     es: 'Lectura y escritura',
     icon: 'reading',
@@ -163,12 +212,13 @@ export const MODULES: Module[] = [
   },
   {
     id: 'da',
-    name: 'Data Analyst English',
-    es: 'Inglés para analistas de datos',
+    track: 'professional',
+    name: 'Professional English',
+    es: 'Inglés profesional: trabajo y análisis de datos',
     icon: 'data',
     sk: 'data',
-    intro: 'El inglés de tu profesión en diez temas: presentarte, hablar de datos y limpieza, SQL, Excel y Power BI, métricas, estadística, gráficos, presentar hallazgos, reuniones y la entrevista. Cada tema junta los términos y las frases de trabajo que le corresponden, con fichas, ejercicios en 3 niveles y prueba de dominio.',
-    topics: dataEnglish,
+    intro: 'La especialización, en dos bloques. Workplace English: las palabras de la oficina, del trabajo diario y del empleo. Data Analyst English: presentarte como analista, datos y limpieza, SQL, Excel y Power BI, métricas, estadística, gráficos, presentar hallazgos, reuniones, la entrevista, pedir acceso a datos, explicar tu proceso, explicar errores o retrasos, negociar plazos y presentar tu portafolio. Complementa al inglés general y no cuenta para tu nivel general.',
+    topics: professional,
     links: [
       { href: '#/practice/da', label: 'Todas las frases y términos' },
       { href: '#/practice/interview', label: 'Simulador de entrevista' },
@@ -177,6 +227,8 @@ export const MODULES: Module[] = [
 ]
 
 export const moduleById = (id: string) => MODULES.find((m) => m.id === id)
+export const modulesOf = (track: Track) => MODULES.filter((m) => m.track === track)
+export const trackOf = (t: Topic): Track => moduleById(t.moduleId)?.track ?? 'general'
 export const allTopics = (): Topic[] => MODULES.flatMap((m) => m.topics)
 export const topicByIdCourse = (id: string) => allTopics().find((t) => t.id === id)
 
@@ -237,6 +289,29 @@ export function moduleSummary(m: Module, p: Profile, attempts: Attempt[]) {
   const mastered = states.filter((s) => s === 'dominado' || s === 'confirmado').length
   const next = m.topics.find((_, i) => states[i] !== 'dominado' && states[i] !== 'confirmado')
   return { mastered, topics: m.topics.length, done, total, pct: total ? (100 * done) / total : 0, next }
+}
+
+/** Avance de un recorrido (General o Professional): temas dominados por nivel y ejercicios resueltos. */
+export function trackSummary(track: Track, p: Profile, attempts: Attempt[]) {
+  const topics = modulesOf(track).flatMap((m) => m.topics)
+  const byLevel = new Map<Level, { mastered: number; topics: number }>()
+  let mastered = 0
+  let done = 0
+  let total = 0
+  for (const t of topics) {
+    const st = topicState(t, p, attempts)
+    const ok = st === 'dominado' || st === 'confirmado'
+    const pr = topicProgress(t, attempts)
+    done += pr.done
+    total += pr.total
+    if (ok) mastered++
+    const l = byLevel.get(t.level) ?? { mastered: 0, topics: 0 }
+    l.topics++
+    if (ok) l.mastered++
+    byLevel.set(t.level, l)
+  }
+  const levels = [...byLevel.entries()].sort(([a], [b]) => a.localeCompare(b)).map(([level, v]) => ({ level, ...v }))
+  return { mastered, topics: topics.length, done, total, pct: total ? (100 * done) / total : 0, levels }
 }
 
 /** Errores de los temas de módulo, agrupados por tema y ordenados por cantidad. */

@@ -242,6 +242,7 @@ export function ExerciseRunner({
   onDone,
   doneLabel = 'Terminar',
   skillFor,
+  topicFor,
 }: {
   exercises: Exercise[]
   skill: Skill
@@ -249,9 +250,12 @@ export function ExerciseRunner({
   topicId?: string
   audioFor?: (e: Exercise) => string | undefined
   mediaFor?: (e: Exercise) => ExerciseMedia | undefined
-  onDone?: (correct: number, total: number) => void
+  /** results: acierto o error de cada ejercicio, en orden. */
+  onDone?: (correct: number, total: number, results: boolean[]) => void
   doneLabel?: string
   skillFor?: (e: Exercise) => Skill
+  /** Tema de cada ejercicio cuando la lista mezcla temas (evaluaciones de unidad, simulacros). */
+  topicFor?: (e: Exercise) => string | undefined
 }) {
   const { record } = useStore()
   const [i, setI] = useState(0)
@@ -286,7 +290,7 @@ export function ExerciseRunner({
           <p>¡Perfecto! Sin errores.</p>
         )}
         {onDone && (
-          <button className="btn primary" onClick={() => onDone(correct, exercises.length)}>
+          <button className="btn primary" onClick={() => onDone(correct, exercises.length, results)}>
             {doneLabel}
           </button>
         )}
@@ -311,7 +315,7 @@ export function ExerciseRunner({
         onAnswered={(ok, given) => {
           setAnswered(true)
           setResults((r) => [...r, ok])
-          record([{ skill: skillFor?.(ex) ?? skill, itemId: ex.id, topicId: topicId ?? /^(g\d\d)-/.exec(ex.id)?.[1], correct: ok, given, expected: expectedText(ex), source }])
+          record([{ skill: skillFor?.(ex) ?? skill, itemId: ex.id, topicId: topicId ?? topicFor?.(ex) ?? /^(g\d\d)-/.exec(ex.id)?.[1], correct: ok, given, expected: expectedText(ex), source }])
         }}
       />
       {answered && (
