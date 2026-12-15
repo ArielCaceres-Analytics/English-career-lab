@@ -76,8 +76,9 @@ describe('estados de dominio', () => {
 })
 
 describe('módulos Vocabulary y Professional English', () => {
-  const mods = MODULES.filter((m) => m.id === 'vocabulary' || m.id === 'da')
-  it('Vocabulary tiene 35 temas generales (17 A1, 10 A2 y 8 B1) y Professional English 13 (3 Workplace + 10 Data Analyst)', () => {
+  // Los temas de palabras: Vocabulary y los bloques Workplace English y Data Analyst English de Professional English.
+  const mods = MODULES.filter((m) => m.id === 'vocabulary' || m.id === 'da').map((m) => ({ ...m, topics: m.topics.filter((t) => t.skill === 'vocabulary') }))
+  it('Vocabulary tiene 35 temas generales (17 A1, 10 A2 y 8 B1) y Professional English 18 temas de palabras (3 Workplace + 15 Data Analyst)', () => {
     expect(mods.map((m) => m.topics.length)).toEqual([35, 18])
     const levels = mods[0].topics.map((t) => t.level)
     expect(levels.filter((l) => l === 'A1').length).toBe(17)
@@ -113,9 +114,11 @@ describe('módulos Vocabulary y Professional English', () => {
 
 describe('módulos Listening, Speaking y Reading & Writing', () => {
   const mods = MODULES.filter((m) => ['listening', 'speaking', 'readwrite'].includes(m.id))
-  const topics = mods.flatMap((m) => m.topics)
-  it('tienen 12, 10 y 11 temas con fichas, ejemplo y material', () => {
-    expect(mods.map((m) => m.topics.length)).toEqual([12, 10, 11])
+  const work = MODULES.find((m) => m.id === 'da')!.topics.filter((t) => t.block === 'Work Communication')
+  const topics = [...mods.flatMap((m) => m.topics), ...work]
+  it('tienen 8, 8 y 6 temas generales + 11 de Work Communication en Professional English, con fichas, ejemplo y material', () => {
+    expect(mods.map((m) => m.topics.length)).toEqual([8, 8, 6])
+    expect(work.map((t) => t.id)).toEqual(['l02', 'l06', 'rw03', 'l07', 'l08', 'sp05', 'sp06', 'rw02', 'rw04', 'rw06', 'rw07'])
     for (const t of topics) {
       expect(t.fichas.length, t.id).toBeGreaterThanOrEqual(2)
       expect(t.antes.length, t.id).toBeGreaterThanOrEqual(2)
