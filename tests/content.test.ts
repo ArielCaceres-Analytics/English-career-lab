@@ -82,14 +82,15 @@ describe('contenido de la fase 1', () => {
     for (const i of diagnosticItems.filter((i) => i.skill === 'listening')) expect(i.audio).toBeTruthy()
   })
 
-  it('el diagnóstico es de inglés general y cada unidad A1 de la Ruta tiene al menos 2 preguntas', () => {
+  it('el diagnóstico es de inglés general, cada unidad A1 tiene al menos 2 preguntas y cada unidad A2 y B1 al menos 1', () => {
     const office = /\b(office|meeting|report|dashboard|data|client|manager|deadline|stakeholder|email|file|sales|revenue|churn)s?\b/i
     for (const i of diagnosticItems) {
       const text = [i.exercise.kind === 'choice' ? i.exercise.prompt : '', i.audio ?? '', i.textId ? diagReadingTexts[i.textId].text : ''].join(' ')
       expect(office.test(text), `${i.id}: ${text}`).toBe(false)
     }
     for (const u of ROUTE.filter((u) => u.level === 'A1')) expect(diagnosticItems.filter((i) => i.unit === u.id).length, u.id).toBeGreaterThanOrEqual(2)
-    for (const i of diagnosticItems.filter((i) => i.unit)) expect(i.level, i.id).toBe('A1')
+    for (const u of ROUTE.filter((u) => u.level !== 'A1')) expect(diagnosticItems.filter((i) => i.unit === u.id).length, u.id).toBeGreaterThanOrEqual(1)
+    for (const i of diagnosticItems.filter((i) => i.unit)) expect(i.unit!.slice(0, 2), i.id).toBe(i.level.toLowerCase())
   })
 })
 

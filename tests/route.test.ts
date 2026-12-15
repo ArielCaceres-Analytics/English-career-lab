@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest'
 import { ROUTE } from '../src/content/route'
 import { MODULES, modulesOf, topicByIdCourse } from '../src/lib/course'
 import { scoreDiagnostic } from '../src/lib/diagnostic'
-import { buildMock, buildUnitEval, currentUnit, missingPrereqs, MOCK, mockVerdict, UNIT_EVAL, unitSummary } from '../src/lib/route'
+import { buildMock, buildUnitEval, currentUnit, missingPrereqs, MOCK, mockHref, mockVerdict, PRO_MOCK, UNIT_EVAL, unitSummary } from '../src/lib/route'
 import type { Profile } from '../src/types'
 
 const profile = (topics: Profile['topics'] = {}): Profile => ({ startDate: '2026-12-01', newWordsPerDay: 15, rate: 0.9, lessons: {}, weekends: {}, introducedWords: 0, topics })
@@ -76,10 +76,20 @@ describe('Ruta de aprendizaje A1, A2 y B1', () => {
     expect(noListening.ready).toBe(false)
   })
 
-  it('el diagnóstico recomienda la primera unidad A1 con errores', () => {
+  it('el simulacro de Professional English usa solo temas de Professional English y respeta sus cuotas', () => {
+    const m = buildMock('PRO')
+    for (const [s, n] of Object.entries(PRO_MOCK.quota)) expect(m.filter((x) => x.skill === s).length, s).toBe(n)
+    expect(m.every((x) => x.topic.moduleId === 'da')).toBe(true)
+    expect(new Set(m.map((x) => x.exercise.id)).size).toBe(m.length)
+    expect(mockHref('PRO')).toBe('#/ruta/simulacro/pro')
+  })
+
+  it('el diagnóstico recomienda la primera unidad con errores (A1 → A2 → B1)', () => {
     const units = ROUTE.map((u) => u.id)
     const a = (unit: string, correct: boolean) => ({ level: 'A1' as const, skill: 'grammar' as const, correct, unit })
     expect(scoreDiagnostic([a('a1-1', true), a('a1-2', true), a('a1-3', false), a('a1-5', false)], units).startUnit).toBe('a1-3')
-    expect(scoreDiagnostic([a('a1-1', true), a('a1-6', true)], units).startUnit).toBe('a2')
+    expect(scoreDiagnostic([a('a1-1', true), a('a1-6', true), a('a2-3', false), a('b1-1', false)], units).startUnit).toBe('a2-3')
+    expect(scoreDiagnostic([a('a1-1', true), a('a2-1', true), a('b1-2', false)], units).startUnit).toBe('b1-2')
+    expect(scoreDiagnostic([a('a1-1', true), a('a2-1', true), a('b1-5', true)], units).startUnit).toBe('b2')
   })
 })

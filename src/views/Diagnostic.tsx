@@ -5,7 +5,7 @@ import { Card, Header, pct, Progress, Speak } from '../components/ui'
 import { LEVELS, scoreDiagnostic } from '../lib/diagnostic'
 import { useStore, useStudyTimer } from '../store'
 import { ROUTE, unitById } from '../content/route'
-import { unitLabel } from '../lib/route'
+import { mockHref, unitLabel } from '../lib/route'
 import { SKILL_ES, type Skill } from '../types'
 
 const SECTION_ES: Record<string, string> = { grammar: 'Gramática', vocabulary: 'Vocabulario', listening: 'Escucha', reading: 'Lectura' }
@@ -21,7 +21,7 @@ export function DiagnosticView() {
   const result = profile.diagnostic
 
   const finishTest = async (all: boolean[]) => {
-    const r = scoreDiagnostic(items.map((it, k) => ({ level: it.level, skill: it.skill, correct: all[k], unit: it.unit })), ROUTE.filter((u) => u.level === 'A1').map((u) => u.id))
+    const r = scoreDiagnostic(items.map((it, k) => ({ level: it.level, skill: it.skill, correct: all[k], unit: it.unit })), ROUTE.map((u) => u.id))
     await updateProfile((p) => ({ ...p, diagnostic: r }))
   }
 
@@ -183,13 +183,23 @@ function StartUnit({ result }: { result: NonNullable<ReturnType<typeof useStore>
   const u = result.startUnit ? unitById(result.startUnit) : undefined
   if (!result.startUnit)
     return <p>Este resultado es de la versión anterior del diagnóstico. Repítelo para saber en qué unidad de la Ruta empezar.</p>
-  return u ? (
+  if (!u)
+    return (
+      <p>
+        📍 {result.startUnit === 'a2' ? 'Respondiste bien todas las preguntas A1.' : 'Respondiste bien todas las preguntas de A1 a B1.'} Haz el{' '}
+        <a href={result.startUnit === 'a2' ? '#/ruta/simulacro' : '#/ruta/simulacro/b1'}>simulacro {result.startUnit === 'a2' ? 'A1' : 'B1'}</a> para confirmarlo.
+      </p>
+    )
+  const prev = u.level === 'A2' ? ('A1' as const) : u.level === 'B1' ? ('A2' as const) : undefined
+  return (
     <p>
-      📍 Te recomendamos empezar en la <b>{unitLabel(u)}</b> ({u.titleEs}): ahí fallaste las primeras preguntas de nivel A1. Las unidades anteriores puedes repasarlas rápido o saltarlas; nada se bloquea.
-    </p>
-  ) : (
-    <p>
-      📍 Respondiste bien todas las preguntas A1. Haz el <a href="#/ruta/simulacro">simulacro A1</a> para confirmarlo; si lo apruebas, empieza en la <a href="#/ruta">Unidad A2-1 de la Ruta</a>.
+      📍 Te recomendamos empezar en la <b>{unitLabel(u)}</b> ({u.titleEs}): es la primera unidad donde fallaste preguntas.{' '}
+      {prev && (
+        <>
+          Respondiste bien todo lo anterior: si quieres confirmarlo, haz el <a href={mockHref(prev)}>simulacro {prev}</a>.{' '}
+        </>
+      )}
+      Las unidades anteriores puedes repasarlas rápido o saltarlas; nada se bloquea.
     </p>
   )
 }

@@ -92,13 +92,16 @@ export const TOPIC_ORDER: Record<string, string[]> = {
   grammar: ['g01', 'g02', 'g03', 'g04', 'g05', 'g11', 'g06', 'g19', 'g17', 'g07', 'g08', 'g09', 'g18', 'g10', 'g20', 'g12', 'g13', 'g22', 'g21', 'g14', 'g15', 'g16', 'g24', 'g23', 'g25', 'g26', 'g30', 'g27', 'g33', 'g29', 'g28', 'g32', 'g31'],
   // A1 por situación (17 temas, en el orden de la auditoría), luego A2.
   vocabulary: ['v13', 'v14', 'v01', 'v15', 'v04', 'v03', 'v02', 'v16', 'v11', 'v17', 'v18', 'v19', 'v10', 'v20', 'v21', 'v08', 'v09', 'v07', 'v22', 'v24', 'v25', 'v26', 'v27', 'v28', 'v29', 'v30', 'v23', 'v31', 'v32', 'v33', 'v34', 'v35', 'v36', 'v37', 'v38'],
-  listening: ['l01', 'l02', 'l03', 'l04', 'l05', 'l06', 'l09', 'l10', 'l07', 'l08', 'l11', 'l12'],
-  speaking: ['sp01', 'sp02', 'sp03', 'sp04', 'sp07', 'sp08', 'sp05', 'sp06', 'sp09', 'sp10'],
-  readwrite: ['rw01', 'rw03', 'rw05', 'rw08', 'rw09', 'rw02', 'rw04', 'rw06', 'rw07', 'rw10', 'rw11'],
-  da: ['v05', 'v06', 'v12', 'd01', 'd02', 'd03', 'd04', 'd05', 'd09', 'd10', 'd11', 'd12', 'd06', 'd07', 'd08', 'd13', 'd14', 'd15'],
+  listening: ['l01', 'l03', 'l04', 'l05', 'l09', 'l10', 'l11', 'l12'],
+  speaking: ['sp01', 'sp02', 'sp03', 'sp04', 'sp07', 'sp08', 'sp09', 'sp10'],
+  readwrite: ['rw01', 'rw05', 'rw08', 'rw09', 'rw10', 'rw11'],
+  // Workplace English (palabras) → Work Communication (escuchar, hablar, leer y escribir en el trabajo) → Data Analyst English.
+  da: ['v05', 'v06', 'v12', 'l02', 'l06', 'rw03', 'l07', 'l08', 'sp05', 'sp06', 'rw02', 'rw04', 'rw06', 'rw07', 'd01', 'd02', 'd03', 'd04', 'd05', 'd09', 'd10', 'd11', 'd12', 'd06', 'd07', 'd08', 'd13', 'd14', 'd15'],
 }
 /** Temas de vocabulario de trabajo: viven en Professional English (bloque Workplace English). */
 const WORKPLACE_VOCAB = new Set(['v05', 'v06', 'v12'])
+/** Temas de Listening, Speaking y Reading & Writing con situaciones de trabajo: viven en Professional English (bloque Work Communication). */
+const WORK_SKILLS = new Set(['l02', 'l06', 'l07', 'l08', 'sp05', 'sp06', 'rw02', 'rw03', 'rw04', 'rw06', 'rw07'])
 
 function ordered(moduleId: string, list: Topic[]): Topic[] {
   const order = TOPIC_ORDER[moduleId]
@@ -123,23 +126,24 @@ const wordTopics = (list: WordTopicSrc[], moduleId: string, skill: Skill, block?
     return { ...meta, ...buildWordTopic(src, wordLookup, phraseLookup), n: 0, moduleId, skill, block }
   })
 const vocabulary = ordered('vocabulary', wordTopics(vocabCourse.filter((t) => !WORKPLACE_VOCAB.has(t.id)), 'vocabulary', 'vocabulary'))
+const content = { dialogues, readings, speaking: speakingTasks, writing: writingTasks }
+const mediaTopics = (list: MediaTopicSrc[], moduleId: string, skill: Skill, block?: string): Topic[] =>
+  list.map((src) => {
+    const { dialogues: _d, speaking: _s, readings: _r, writing: _w, ...meta } = src
+    return { ...meta, ...buildMediaTopic(src, content), n: 0, moduleId, skill, block }
+  })
+const general = (list: MediaTopicSrc[]) => list.filter((t) => !WORK_SKILLS.has(t.id))
+const work = (list: MediaTopicSrc[]) => list.filter((t) => WORK_SKILLS.has(t.id))
+const listening = ordered('listening', mediaTopics(general(listeningCourse), 'listening', 'listening'))
+const speaking = ordered('speaking', mediaTopics(general(speakingCourse), 'speaking', 'speaking'))
+const readWrite = ordered('readwrite', mediaTopics(general(readWriteCourse), 'readwrite', 'reading'))
 const professional = ordered('da', [
   ...wordTopics(vocabCourse.filter((t) => WORKPLACE_VOCAB.has(t.id)), 'da', 'vocabulary', 'Workplace English'),
+  ...mediaTopics(work(listeningCourse), 'da', 'listening', 'Work Communication'),
+  ...mediaTopics(work(speakingCourse), 'da', 'speaking', 'Work Communication'),
+  ...mediaTopics(work(readWriteCourse), 'da', 'reading', 'Work Communication'),
   ...wordTopics(daCourse, 'da', 'vocabulary', 'Data Analyst English'),
 ])
-
-const content = { dialogues, readings, speaking: speakingTasks, writing: writingTasks }
-const mediaTopics = (list: MediaTopicSrc[], moduleId: string, skill: Skill): Topic[] =>
-  ordered(
-    moduleId,
-    list.map((src) => {
-      const { dialogues: _d, speaking: _s, readings: _r, writing: _w, ...meta } = src
-      return { ...meta, ...buildMediaTopic(src, content), n: 0, moduleId, skill }
-    }),
-  )
-const listening = mediaTopics(listeningCourse, 'listening', 'listening')
-const speaking = mediaTopics(speakingCourse, 'speaking', 'speaking')
-const readWrite = mediaTopics(readWriteCourse, 'readwrite', 'reading')
 
 // Las preguntas de las pruebas también vuelven como tarjetas de repaso si las fallas.
 for (const t of [...grammar, ...vocabulary, ...professional, ...listening, ...speaking, ...readWrite])
@@ -154,7 +158,7 @@ export const MODULES: Module[] = [
     icon: 'grammar',
     sk: 'grammar',
     intro:
-      'Veinte temas de gramática con ejemplos de la vida diaria, en el orden en que se necesitan: primero los 15 temas A1 (to be, presente, can, preguntas, cantidades, lugares, gustos, imperativo) y luego 5 temas A2 (pasado y futuro). Cada tema tiene fichas de teoría en español, un ejemplo resuelto, 40 ejercicios en 3 niveles y una prueba de dominio sin pistas (8 de 10).',
+      'Treinta y tres temas de gramática con ejemplos de la vida diaria, en el orden en que se necesitan: 15 temas A1 (to be, presente, can, preguntas, cantidades, lugares, gustos, imperativo), 9 temas A2 (pasado, futuro, comparativos, present perfect) y 9 temas B1 (condicionales, pasiva, relativas, estilo indirecto, conectores). Cada tema tiene fichas de teoría en español, un ejemplo resuelto, 40 ejercicios en 3 niveles y una prueba de dominio sin pistas (8 de 10).',
     topics: grammar,
   },
   {
@@ -164,7 +168,7 @@ export const MODULES: Module[] = [
     es: 'Vocabulario',
     icon: 'vocabulary',
     sk: 'vocabulary',
-    intro: `${vocabulary.length} temas con las palabras de la vida diaria, agrupadas por situación: primero 17 temas A1 (saludos, países, números, profesiones, familia, horarios, rutina, comida, ropa, la casa, objetos, la ciudad, compras, pasatiempos, adjetivos y emociones) y luego 3 temas A2 (transporte, números grandes y comunicación). Las palabras de oficina y de empleo están en Professional English. Cada tema tiene fichas, ejercicios en 3 niveles, una prueba de dominio y un botón para pasar sus palabras a tu repaso con tarjetas. El resto de las ${vocabOrder.length.toLocaleString('en-US')} palabras sigue en el Vocabulary Trainer.`,
+    intro: `${vocabulary.length} temas con las palabras de la vida diaria, agrupadas por situación: 17 temas A1 (saludos, países, números, profesiones, familia, horarios, rutina, comida, ropa, la casa, objetos, la ciudad, compras, pasatiempos, adjetivos y emociones), 10 temas A2 (transporte, viajes, restaurante, salud, clima, estudios, tecnología, relaciones) y 8 temas B1 (opiniones, etapas de la vida, problemas, noticias, medio ambiente, dinero, phrasal verbs y tendencias). Las palabras de oficina y de empleo están en Professional English. Cada tema tiene fichas, ejercicios en 3 niveles, una prueba de dominio y un botón para pasar sus palabras a tu repaso con tarjetas. El resto de las ${vocabOrder.length.toLocaleString('en-US')} palabras sigue en el Vocabulary Trainer.`,
     topics: vocabulary,
     links: [
       { href: '#/practice/vocab', label: 'Vocabulary Trainer (todas las palabras)' },
@@ -178,7 +182,7 @@ export const MODULES: Module[] = [
     es: 'Comprensión auditiva y pronunciación',
     icon: 'listening',
     sk: 'listening',
-    intro: `Ocho temas que agrupan los ${dialogues.length} diálogos por situación: presentaciones, oficina, horarios, vida diaria, llamadas, trabajo en curso, el pasado y los planes. En cada tema escuchas y respondes, completas lo que oyes y haces dictado; luego trabajas cada diálogo completo con shadowing.`,
+    intro: `${listening.length} temas de la vida diaria, de A1 a B1: presentaciones, horarios, vida diaria, llamadas, viajes, salud e invitaciones, historias de vida y noticias. En cada tema escuchas y respondes, completas lo que oyes y haces dictado; luego trabajas cada diálogo completo con shadowing. Las conversaciones de trabajo están en Professional English.`,
     topics: listening,
     links: [{ href: '#/practice/listening', label: `Listening Lab (${dialogues.length} diálogos)` }],
   },
@@ -189,7 +193,7 @@ export const MODULES: Module[] = [
     es: 'Conversación',
     icon: 'speaking',
     sk: 'speaking',
-    intro: `Seis temas con los ${speakingTasks.length} role-plays ordenados por situación: presentarte, tu día y tu trabajo, pedir ayuda, small talk, tu experiencia y la agenda. En cada tema eliges y armas la respuesta correcta y la escribes de oído; después la dices en voz alta en el role-play con micrófono.`,
+    intro: `${speaking.length} temas de role-plays de la vida diaria, de A1 a B1: presentarte, tu día y tu casa, pedir ayuda, conversaciones diarias, viajes, salud, opiniones y reclamos, y tu vida. En cada tema eliges y armas la respuesta correcta y la escribes de oído; después la dices en voz alta en el role-play con micrófono. Los role-plays de trabajo están en Professional English.`,
     topics: speaking,
     links: [
       { href: '#/practice/speaking', label: `Speaking Practice (${speakingTasks.length} role-plays)` },
@@ -203,7 +207,7 @@ export const MODULES: Module[] = [
     es: 'Lectura y escritura',
     icon: 'reading',
     sk: 'reading',
-    intro: `Siete temas que juntan las ${readings.length} lecturas con las ${writingTasks.length} tareas de escritura del mismo tema: sobre ti, correos de trabajo, trabajo remoto, datos y negocio, vida diaria, tu carrera y tus planes. Lees y respondes con el texto a la vista, ordenas oraciones y escribes oraciones modelo; luego redactas tu propio texto en el Writing Lab, con corrección por reglas.`,
+    intro: `${readWrite.length} temas que juntan lecturas y tareas de escritura de la vida diaria, de A1 a B1: sobre ti, vida diaria, blogs de viaje, correos personales, artículos de opinión, correos formales e historias. Lees y respondes con el texto a la vista, ordenas oraciones y escribes oraciones modelo; luego redactas tu propio texto en el Writing Lab, con corrección por reglas. Los correos y textos de trabajo están en Professional English.`,
     topics: readWrite,
     links: [
       { href: '#/practice/reading', label: `Reading Lab (${readings.length} lecturas)` },
@@ -217,9 +221,10 @@ export const MODULES: Module[] = [
     es: 'Inglés profesional: trabajo y análisis de datos',
     icon: 'data',
     sk: 'data',
-    intro: 'La especialización, en dos bloques. Workplace English: las palabras de la oficina, del trabajo diario y del empleo. Data Analyst English: presentarte como analista, datos y limpieza, SQL, Excel y Power BI, métricas, estadística, gráficos, presentar hallazgos, reuniones, la entrevista, pedir acceso a datos, explicar tu proceso, explicar errores o retrasos, negociar plazos y presentar tu portafolio. Complementa al inglés general y no cuenta para tu nivel general.',
+    intro: 'La especialización, en tres bloques. Workplace English: las palabras de la oficina, del trabajo diario y del empleo. Work Communication: escuchar, hablar, leer y escribir en el trabajo (la oficina, trabajo remoto, reuniones, correos, tu experiencia). Data Analyst English: presentarte como analista, datos y limpieza, SQL, Excel y Power BI, métricas, estadística, gráficos, presentar hallazgos, reuniones, la entrevista, pedir acceso a datos, explicar tu proceso, explicar errores o retrasos, negociar plazos y presentar tu portafolio. Complementa al inglés general y no cuenta para tu nivel general.',
     topics: professional,
     links: [
+      { href: '#/ruta/simulacro/pro', label: '🎯 Simulacro de Professional English (40 preguntas)' },
       { href: '#/practice/da', label: 'Todas las frases y términos' },
       { href: '#/practice/interview', label: 'Simulador de entrevista' },
     ],

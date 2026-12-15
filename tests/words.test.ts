@@ -47,7 +47,7 @@ describe('palabras del tema', () => {
 describe('pronunciación en los temas de palabras', () => {
   test('cada ejercicio y pregunta de prueba de Vocabulary y Data English tiene su audio', () => {
     for (const id of ['vocabulary', 'da']) {
-      for (const t of MODULES.find((m) => m.id === id)!.topics)
+      for (const t of MODULES.find((m) => m.id === id)!.topics.filter((t) => t.skill === 'vocabulary'))
         for (const e of [...t.exercises, ...t.test]) expect(t.media?.[e.id]?.say, e.id).toBeTruthy()
     }
   })

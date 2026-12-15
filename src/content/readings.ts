@@ -1,14 +1,14 @@
 // Lecturas graduadas (sábados): "## id | título | título es | nivel", párrafos, preguntas "? …"
 export const readingsSrc = `
 ## r01 | Meet Ariel | Conoce a Ariel | A1
-My name is Ariel. I am from Lima, Peru. I am a data analyst. I work with Excel, SQL and Power BI. I am 29 years old.
+My name is Ariel. I am from Lima, Peru. I am a data analyst. I live with my parents and my dog. I am 29 years old.
 I am not married. I have one sister. Her name is Lucía. She is a nurse in Arequipa. My mother is a teacher and my father is an engineer.
-My goal is to work for a company in the United States. My English is basic now, but I study every day. My favorite part of my job is finding answers in the data.
+My goal is to travel to the United States. My English is basic now, but I study every day. In my free time, I play soccer and watch movies.
 ? Where is Ariel from? | *Lima, Peru ~ Arequipa ~ The United States
 ? What is Lucía's job? | Teacher ~ *Nurse ~ Engineer
 ? Is Ariel married? | Yes ~ *No ~ The text doesn't say.
-? What is Ariel's goal? | To be a teacher ~ *To work for a US company ~ To live in Arequipa
-? What is his favorite part of the job? | Meetings ~ *Finding answers in the data ~ Excel
+? What is Ariel's goal? | To be a teacher ~ *To travel to the United States ~ To live in Arequipa
+? What does he do in his free time? | Reads books ~ *Plays soccer and watches movies ~ Cooks
 
 ## r02 | A job post | Una oferta de empleo | A1
 Junior Data Analyst – Remote – BrightMart (USA)
@@ -24,12 +24,12 @@ Salary: $2,500 – $3,200 per month for international contractors.
 
 ## r03 | My daily routine | Mi rutina diaria | A1
 I get up at 6 a.m. every day. First, I drink a cup of coffee. Then I study English for 45 minutes. I use an app, and I always practice speaking.
-I start work at 8 a.m. I check my emails and I update the sales dashboard. At 9 a.m. I have a short meeting with my team. We call it a "standup".
-I have lunch at 1 p.m. In the afternoon, I usually write SQL queries and make reports. I finish work at 5:30 p.m. Then I go to the gym. I go to bed at 10:30 p.m.
+I start work at 8 a.m. I take the bus, and I usually listen to music. At 11 a.m. I have a short break with my friends. We call it a "coffee break".
+I have lunch at 1 p.m. In the afternoon, I usually work at my desk. I finish work at 5:30 p.m. Then I go to the gym. I go to bed at 10:30 p.m.
 ? What does Ariel do first in the morning? | Studies English ~ *Drinks coffee ~ Checks emails
 ? How long does he study English? | 30 minutes ~ *45 minutes ~ One hour
-? What is a "standup"? | A lunch ~ *A short team meeting ~ An English class
-? What does he usually do in the afternoon? | Goes to the gym ~ *Writes SQL queries and makes reports ~ Studies
+? What is a "coffee break"? | A lunch ~ *A short break with friends ~ An English class
+? What does he do on the bus? | Studies English ~ *Listens to music ~ Sleeps
 ? What time does he go to bed? | 9:30 ~ *10:30 ~ 11:30
 
 ## r04 | An email from the manager | Un correo del gerente | A1
@@ -86,14 +86,14 @@ Common KPIs are revenue, number of new customers, and customer satisfaction. Dat
 ? Who looks at KPI dashboards every week? | Customers ~ *Managers ~ Only analysts
 
 ## r09 | My week | Mi semana | A1
-I am very busy this week. On Monday I have a meeting with the sales team. On Tuesday and Wednesday I am working on a new dashboard. On Thursday I am presenting the results to my manager.
-I am a little nervous about the presentation, but I am practicing every night. My friend Kim is helping me with my English. She is from Boston.
-This week I am not going to the gym. I don't have time! But on Saturday I am going to rest and watch a movie.
-? What is Ariel doing on Tuesday and Wednesday? | A presentation ~ *Working on a new dashboard ~ Resting
-? When is the presentation? | Monday ~ *Thursday ~ Saturday
-? Who is helping him with English? | His manager ~ *Kim ~ His sister
+I am very busy this week. On Monday I am having dinner with my parents. On Tuesday and Wednesday I am painting my bedroom. On Thursday I am singing at my cousin's birthday party.
+I am a little nervous about the song, but I am practicing every night. My friend Kim is helping me with the English words. She is from Boston.
+This week I am not going to the gym. I don't have time! But on Saturday I am staying at home and watching a movie.
+? What is Ariel doing on Tuesday and Wednesday? | Singing ~ *Painting his bedroom ~ Resting
+? When is the birthday party? | Monday ~ *Thursday ~ Saturday
+? Who is helping him with English? | His sister ~ *Kim ~ His cousin
 ? Is he going to the gym this week? | Yes ~ *No ~ Only on Monday
-? What is he going to do on Saturday? | Work ~ *Rest and watch a movie ~ Go to the gym
+? What is he doing on Saturday? | Working ~ *Staying at home and watching a movie ~ Going to the gym
 
 ## r10 | Remote work across time zones | Trabajo remoto y zonas horarias | A1
 Many companies in the US hire analysts in Latin America. One reason is the time zone. Lima has the same time as New York in winter and is one hour behind in summer.

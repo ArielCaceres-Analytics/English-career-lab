@@ -1,20 +1,20 @@
 // Diálogos: "## id | título | título en español | nivel | daily/work", líneas "Nombre: texto", preguntas "? pregunta | *correcta ~ otra ~ otra"
 export const dialogues1 = `
-## d01 | Nice to meet you | Mucho gusto | A1 | work
-Anna: Hi! I'm Anna. I'm the new project manager.
+## d01 | Nice to meet you | Mucho gusto | A1 | daily
+Anna: Hi! I'm Anna. I'm your new neighbor.
 Ariel: Hi, Anna. I'm Ariel. Nice to meet you.
-Anna: Nice to meet you too. Are you a developer?
+Anna: Nice to meet you too. Are you a student?
 Ariel: No, I'm not. I'm a data analyst.
 Anna: Great! Where are you from?
-Ariel: I'm from Peru. I'm in Lima.
+Ariel: I'm from Peru. I'm from Lima.
 Anna: Cool. I'm from Chicago.
-Ariel: Welcome to the team, Anna.
-? What is Ariel's job? | *Data analyst ~ Developer ~ Project manager
+Ariel: Welcome to the building, Anna.
+? What is Ariel's job? | *Data analyst ~ Student ~ Teacher
 ? Where is Anna from? | Lima ~ *Chicago ~ New York
-? Is Ariel a developer? | Yes, he is. ~ *No, he isn't. ~ We don't know.
+? Is Ariel a student? | Yes, he is. ~ *No, he isn't. ~ We don't know.
 
-## d02 | How do you spell that? | ¿Cómo se deletrea? | A1 | work
-Tom: Hello, this is Tom from HR. What's your full name?
+## d02 | How do you spell that? | ¿Cómo se deletrea? | A1 | daily
+Tom: Hello, welcome to the gym. What's your full name?
 Ariel: My name is Ariel Cáceres.
 Tom: How do you spell your last name?
 Ariel: C-A-C-E-R-E-S.
@@ -22,7 +22,7 @@ Tom: Thank you. And what's your email address?
 Ariel: It's ariel dot caceres at gmail dot com.
 Tom: Perfect. And your phone number?
 Ariel: It's 51 987 654 321.
-? Who is Tom? | A data analyst ~ *A person from HR ~ A client
+? Where is Tom? | At a bank ~ *At the gym ~ At a hospital
 ? How do you say "@" in an email? | dot ~ *at ~ arroba
 ? What does Tom ask first? | *Ariel's full name ~ Ariel's phone number ~ Ariel's job
 
@@ -78,18 +78,18 @@ Ariel: Great. See you later!
 ? What team is Sam in? | Data ~ *Marketing ~ Sales
 ? Where is the data team? | *On the third floor ~ On the second floor ~ Next to the kitchen
 
-## d07 | My email and my password | Mi correo y mi contraseña | A1 | work
-IT: Hi, this is IT support. Is your computer ready?
+## d07 | The Wi-Fi password | La contraseña del wifi | A1 | daily
+Sam: Hi, this is the front desk. Is the Wi-Fi working?
 Ariel: Yes, it is. But my password isn't correct.
-IT: What's your username?
-Ariel: It's A-C-A-C-E-R-E-S.
-IT: Okay. Your new password is in your email.
-Ariel: Sorry, my email isn't open. It's a new computer.
-IT: No problem. I'll send it to your phone.
+Sam: What's your room number?
+Ariel: It's room two oh five.
+Sam: Okay. The new password is on a card in your room.
+Ariel: Sorry, I'm not in my room. I'm at the restaurant.
+Sam: No problem. I'll send it to your phone.
 Ariel: Thank you very much.
-? Who calls Ariel? | His manager ~ *IT support ~ A client
-? What is the problem? | The computer is broken. ~ *The password isn't correct. ~ The phone isn't working.
-? Where will IT send the password? | To his email ~ *To his phone ~ To his manager
+? Who calls Ariel? | His mother ~ *The front desk ~ A friend
+? What is the problem? | The phone is broken. ~ *The password isn't correct. ~ The room is dirty.
+? Where will Sam send the password? | To his email ~ *To his phone ~ To his room
 
 ## d08 | This is my desk | Este es mi escritorio | A1 | work
 Kim: Is this your desk?
@@ -221,18 +221,18 @@ Ariel: You should try it!
 ? What does Ariel do on Sundays? | Nothing ~ *A test and conversation practice ~ He works.
 ? Who does he visit on Sunday afternoon? | His sister ~ His boss ~ *His mom
 
-## d18 | A new coworker | Un compañero nuevo | A1 | work
-Kim: Do you know the new analyst?
+## d18 | A new neighbor | Un vecino nuevo | A1 | daily
+Kim: Do you know the new neighbor?
 Ariel: Yes, his name is Raj. He's from India.
 Kim: What does he do?
-Ariel: He works with Python and machine learning.
+Ariel: He's a doctor. He works at the hospital.
 Kim: Does he speak Spanish?
 Ariel: No, he doesn't, but he speaks English very well.
-Kim: Where does he live?
-Ariel: He lives in Toronto. He works remotely.
+Kim: Does he live alone?
+Ariel: No, he doesn't. He lives with his wife and two children.
 ? Where is Raj from? | Toronto ~ *India ~ Peru
-? What does Raj work with? | Excel ~ *Python and machine learning ~ Power BI
-? Where does Raj live? | India ~ *Toronto ~ Lima
+? What does Raj do? | He's a teacher. ~ *He's a doctor. ~ He's a data analyst.
+? Who does Raj live with? | Alone ~ *His wife and two children ~ His parents
 
 ## d19 | Schedules | Horarios | A1 | work
 Lisa: When does the office open?
