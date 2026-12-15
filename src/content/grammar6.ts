@@ -498,7 +498,7 @@ T: Une con while | My mom was cooking. I was studying. | While my mom was cookin
 E: I was tired, because I went to bed. | I was tired, so I went to bed. | Resultado → so.
 E: Although it was cold, but we went out. | Although it was cold, we went out. | No uses although y but juntos.
 E: We stayed home because the rain. | We stayed home because of the rain. | Sustantivo → because of.
-E: The food was good, however the service was slow. | The food was good. However, the service was slow. ~ The food was good, but the service was slow. | However empieza una oración nueva.
+E: However the food was good, the service was slow. | Although the food was good, the service was slow. ~ The food was good. However, the service was slow. | Al inicio de la oración, para contrastar dentro de ella → Although.
 E: I won't go unless you don't come. | I won't go unless you come. | unless ya es negativo.
 E: Because I was sick so I stayed home. | Because I was sick, I stayed home. ~ I was sick, so I stayed home. | No uses because y so juntos.`,
   },

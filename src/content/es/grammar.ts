@@ -1435,6 +1435,7 @@ While my mom was cooking, I was studying. | Mientras mi mamá cocinaba, yo estud
 I was tired, so I went to bed. | Estaba cansado, así que me fui a dormir.
 Although it was cold, we went out. | Aunque hacía frío, salimos.
 We stayed home because of the rain. | Nos quedamos en casa por la lluvia.
+Although the food was good, the service was slow. | Aunque la comida estuvo buena, el servicio fue lento.
 I won't go unless you come. | No iré a menos que tú vengas.
 Because I was sick, I stayed home. | Como estaba enfermo, me quedé en casa.
 I couldn't sleep because of the noise. | No pude dormir por el ruido.
