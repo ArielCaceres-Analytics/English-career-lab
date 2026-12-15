@@ -112,8 +112,8 @@ describe('módulos Vocabulary y Professional English', () => {
 describe('módulos Listening, Speaking y Reading & Writing', () => {
   const mods = MODULES.filter((m) => ['listening', 'speaking', 'readwrite'].includes(m.id))
   const topics = mods.flatMap((m) => m.topics)
-  it('tienen 8, 6 y 7 temas con fichas, ejemplo y material', () => {
-    expect(mods.map((m) => m.topics.length)).toEqual([8, 6, 7])
+  it('tienen 10, 8 y 9 temas con fichas, ejemplo y material', () => {
+    expect(mods.map((m) => m.topics.length)).toEqual([10, 8, 9])
     for (const t of topics) {
       expect(t.fichas.length, t.id).toBeGreaterThanOrEqual(2)
       expect(t.antes.length, t.id).toBeGreaterThanOrEqual(2)
@@ -170,7 +170,7 @@ describe('General English y Professional English', () => {
     }
     const ids = MODULES.flatMap((m) => m.topics.map((t) => t.id))
     expect(new Set(ids).size).toBe(ids.length)
-    expect(ids.length).toBe(85)
+    expect(ids.length).toBe(91)
   })
 
   it('ningún tema tiene material de un nivel más alto que el del tema', () => {
@@ -183,6 +183,6 @@ describe('General English y Professional English', () => {
     const p = profile({ d03: { tests: [{ ts: 5, date: '2026-12-10', ok: 9, total: 10, passed: true }], confirmations: [] } })
     expect(trackSummary('general', p, []).mastered).toBe(0)
     expect(trackSummary('professional', p, []).mastered).toBe(1)
-    expect(trackSummary('general', p, []).topics + trackSummary('professional', p, []).topics).toBe(85)
+    expect(trackSummary('general', p, []).topics + trackSummary('professional', p, []).topics).toBe(91)
   })
 })

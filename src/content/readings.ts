@@ -269,4 +269,55 @@ It wasn't easy. Some days I was tired and I didn't want to study. But I studied 
 ? What was his dictation accuracy at the end? | 55% ~ *82% ~ 100%
 ? What did he do when he was tired? | He stopped. ~ *He studied anyway, even for 20 minutes. ~ He slept.
 ? What is his next goal? | Learn Python ~ *Talk about his experience and describe charts ~ Move to the US
+## r27 | Three days in Arequipa | Tres días en Arequipa | A2
+Last month I traveled to Arequipa with my sister. We took the night bus from Lima and arrived early in the morning. Our hotel was small but very clean, and the room had a beautiful view of the Misti volcano.
+On the first day we went sightseeing in the city center. We visited the Plaza de Armas and the Santa Catalina Monastery. It was sunny and warm during the day, but the evenings were cold.
+On the second day we took a tour to the Colca Canyon. Our guide was very friendly. We saw condors flying over the canyon! It was the most amazing thing on the trip.
+On the last day we had lunch at a traditional restaurant. I tried rocoto relleno for the first time. It was spicy but delicious. Arequipa is quieter than Lima, and the food is fantastic. I have never been to a better place for a short vacation.
+? How did they travel to Arequipa? | By plane ~ *By night bus ~ By car
+? What could they see from the room? | The sea ~ *The Misti volcano ~ The Plaza de Armas
+? What was the weather like in the evenings? | Hot ~ *Cold ~ Rainy
+? What did they see in the Colca Canyon? | Dolphins ~ *Condors ~ Whales
+? How does the writer compare Arequipa and Lima? | Arequipa is bigger. ~ *Arequipa is quieter. ~ Lima is cheaper.
+
+## r28 | An email to a friend | Un correo a una amiga | A2
+Hi Carla,
+How are you? Sorry I didn't reply to your message last week. I was very busy with my exams at the university. But now the semester is over, and I passed all my subjects!
+I have some news: my brother Pedro is getting married in March! His girlfriend, Ana, is really nice. They met three years ago at a friend's party. The wedding is going to be at a small hotel near the beach.
+Would you like to come? Pedro said I can invite a friend. It's on Saturday, March 15, at 5 p.m. After the ceremony there's a dinner and a party.
+Let me know if you can come. I hope you can!
+Love,
+Lucía
+? Why didn't Lucía reply last week? | She was sick. ~ *She was busy with her exams. ~ She was on vacation.
+? Who is getting married? | Lucía ~ *Her brother Pedro ~ Carla
+? Where did Pedro and Ana meet? | At the university ~ *At a friend's party ~ At the beach
+? Where is the wedding going to be? | At a church in Lima ~ *At a small hotel near the beach ~ At Lucía's house
+? What does Lucía want Carla to do? | Call Pedro ~ *Come to the wedding ~ Buy a gift
+
+## r29 | Hotel information | Información del hotel | A2
+Welcome to Hotel Sol de Cusco!
+Check in: from 2 p.m. Check out: until 11 a.m. If you need a late check out, please ask at reception.
+Breakfast: 6:30 to 10 a.m. in the restaurant on the first floor. Breakfast is included in the price of your room.
+Wifi: free in all rooms. The password is on your key card.
+Altitude: Cusco is 3,400 meters above sea level. On your first day you should rest and drink coca tea. You shouldn't eat big meals at night.
+Tours: our reception can book tours to Machu Picchu and the Sacred Valley. Please book at least one day before.
+? What time is check out? | 12 noon ~ *11 a.m. ~ 2 p.m.
+? Is breakfast included? | No, it's extra. ~ *Yes, it's in the price of the room. ~ Only on weekends.
+? Where is the wifi password? | At reception ~ *On the key card ~ In the restaurant
+? What should you do on your first day? | Go on a tour ~ *Rest and drink coca tea ~ Eat a big dinner
+? When should you book a tour? | On the same day ~ *At least one day before ~ One week before
+
+## r30 | Five tips for a healthy life | Cinco consejos para una vida sana | A2
+Do you want to feel better and have more energy? Here are five simple tips.
+1. Sleep well. Adults should sleep seven to eight hours every night. Don't use your phone in bed.
+2. Eat more fruit and vegetables. They are healthier than fast food, and they are usually cheaper too.
+3. Move every day. You don't have to go to the gym. Walking for thirty minutes is enough.
+4. Drink enough water. Many people only drink coffee or soda. Try to drink six to eight glasses of water a day.
+5. See your friends. People who spend time with friends and family are usually happier.
+Remember: small changes are easier than big ones. Start with one tip this week!
+? How many hours should adults sleep? | Five or six ~ *Seven to eight ~ Ten
+? Why are fruit and vegetables better than fast food? | They are faster. ~ *They are healthier and usually cheaper. ~ They are sweeter.
+? Do you have to go to the gym? | Yes, every day. ~ *No, walking 30 minutes is enough. ~ Only on weekends.
+? How many glasses of water should you drink? | Two or three ~ *Six to eight ~ Twelve
+? What is the main advice at the end? | Change everything now. ~ *Start with one small change. ~ Go to the doctor.
 `

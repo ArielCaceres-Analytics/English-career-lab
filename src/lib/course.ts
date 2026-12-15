@@ -91,9 +91,9 @@ export const TOPIC_ORDER: Record<string, string[]> = {
   grammar: ['g01', 'g02', 'g03', 'g04', 'g05', 'g11', 'g06', 'g19', 'g17', 'g07', 'g08', 'g09', 'g18', 'g10', 'g20', 'g12', 'g13', 'g22', 'g21', 'g14', 'g15', 'g16', 'g24', 'g23'],
   // A1 por situación (17 temas, en el orden de la auditoría), luego A2.
   vocabulary: ['v13', 'v14', 'v01', 'v15', 'v04', 'v03', 'v02', 'v16', 'v11', 'v17', 'v18', 'v19', 'v10', 'v20', 'v21', 'v08', 'v09', 'v07', 'v22', 'v24', 'v25', 'v26', 'v27', 'v28', 'v29', 'v30', 'v23'],
-  listening: ['l01', 'l02', 'l03', 'l04', 'l05', 'l06', 'l07', 'l08'],
-  speaking: ['sp01', 'sp02', 'sp03', 'sp04', 'sp05', 'sp06'],
-  readwrite: ['rw01', 'rw03', 'rw05', 'rw02', 'rw04', 'rw06', 'rw07'],
+  listening: ['l01', 'l02', 'l03', 'l04', 'l05', 'l06', 'l09', 'l10', 'l07', 'l08'],
+  speaking: ['sp01', 'sp02', 'sp03', 'sp04', 'sp07', 'sp08', 'sp05', 'sp06'],
+  readwrite: ['rw01', 'rw03', 'rw05', 'rw08', 'rw09', 'rw02', 'rw04', 'rw06', 'rw07'],
   da: ['v05', 'v06', 'v12', 'd01', 'd02', 'd03', 'd04', 'd05', 'd06', 'd07', 'd08', 'd09', 'd10'],
 }
 /** Temas de vocabulario de trabajo: viven en Professional English (bloque Workplace English). */

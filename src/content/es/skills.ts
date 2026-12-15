@@ -938,4 +938,164 @@ Second, you shouldn't trust data without checking it. | Segundo, no deberías co
 There are many duplicate customers. | Hay muchos clientes duplicados.
 Some days I was tired and I didn't want to study. | Algunos días estaba cansado y no quería estudiar.
 How long will the cleaning project take? => Probably two months | ¿Cuánto tomará el proyecto de limpieza? → Probablemente dos meses.
+# l09
+How many nights is the reservation for? => Two | ¿Para cuántas noches es la reserva? → Dos.
+Where is breakfast? => On the first floor | ¿Dónde es el desayuno? → En el primer piso.
+What time is check out? => 12 noon | ¿A qué hora es la salida? → A las 12 del mediodía.
+What does the waiter recommend? => The fish | ¿Qué recomienda el mozo? → El pescado.
+How does Lucía want the fish? => Without chili | ¿Cómo quiere Lucía el pescado? → Sin ají.
+What is missing on the table? => A fork | ¿Qué falta en la mesa? → Un tenedor.
+What's the weather like during the day? => Sunny | ¿Cómo está el clima de día? → Soleado.
+How cold is it at night? => About 2 degrees | ¿Cuánto frío hace en la noche? → Unos 2 grados.
+Why should Ariel take sunglasses? => The sun is very strong. | ¿Por qué Ariel debe llevar lentes de sol? → El sol es muy fuerte.
+Where is Ariel going? => Arequipa | ¿A dónde va Ariel? → A Arequipa.
+Which bus is cheaper? => The night bus | ¿Qué bus es más barato? → El bus de la noche.
+How much is the ticket? => 90 soles | ¿Cuánto cuesta el pasaje? → 90 soles.
+Good evening. Welcome to Hotel Plaza. How can I help you? | Buenas noches. Bienvenido al Hotel Plaza. ¿En qué puedo ayudarle?
+Sure, here you are. What time is breakfast? | Claro, aquí tiene. ¿A qué hora es el desayuno?
+Is breakfast included in the price? | ¿El desayuno está incluido en el precio?
+Yes, it is. Do you need help with your luggage? | Sí. ¿Necesita ayuda con su equipaje?
+No, thanks. I only have a small backpack. | No, gracias. Solo tengo una mochila pequeña.
+Thank you. What time is check out? | Gracias. ¿A qué hora es la salida?
+Almost. What do you recommend? | Casi. ¿Qué nos recomienda?
+A little. We can make it without chili. | Un poco. Podemos prepararlo sin ají.
+And I'd like the chicken soup. Do you have vegetarian dishes? | Y yo quisiera la sopa de pollo. ¿Tienen platos vegetarianos?
+Yes, we have a vegetable rice. And to drink? | Sí, tenemos un arroz con verduras. ¿Y para tomar?
+Of course. I'll bring it right away. | Claro. Se lo traigo enseguida.
+Are you ready for your trip to Cusco? | ¿Estás listo para tu viaje a Cusco?
+Almost. What's the weather like there now? | Casi. ¿Cómo está el clima allá ahora?
+Wow! I should take my warm jacket. | ¡Guau! Debería llevar mi casaca abrigadora.
+And an umbrella. Sometimes it rains in the afternoon. | Y un paraguas. A veces llueve en la tarde.
+Good idea. Is it windy, too? | Buena idea. ¿También hace viento?
+Excuse me. I'd like a ticket to Arequipa, please. | Disculpe. Quisiera un pasaje a Arequipa, por favor.
+Yes. What time is the next bus? | Sí. ¿A qué hora sale el próximo bus?
+About sixteen hours. | Unas dieciséis horas.
+OK, one ticket for the night bus, please. How much is it? | Bien, un pasaje para el bus de la noche, por favor. ¿Cuánto cuesta?
+Just one suitcase and a backpack. | Solo una maleta y una mochila.
+# l10
+What are Ariel's symptoms? => A headache and a sore throat | ¿Qué síntomas tiene Ariel? → Dolor de cabeza y de garganta.
+When did it start? => Two days ago | ¿Cuándo empezó? → Hace dos días.
+How often should he take the medicine? => Three times a day | ¿Cada cuánto debe tomar la medicina? → Tres veces al día.
+What is Sofía celebrating? => Her birthday | ¿Qué celebra Sofía? → Su cumpleaños.
+What time does the party start? => At eight | ¿A qué hora empieza la fiesta? → A las ocho.
+Who does Ariel want to bring? => His cousin | ¿A quién quiere llevar Ariel? → A su prima.
+What is Lucía's problem? => A stomachache | ¿Qué problema tiene Lucía? → Dolor de estómago.
+What did she eat yesterday? => Seafood | ¿Qué comió ayer? → Mariscos.
+What should she do if she doesn't feel better? => See a doctor | ¿Qué debe hacer si no se siente mejor? → Ir al médico.
+Where did Ariel go on Saturday? => To the beach | ¿A dónde fue Ariel el sábado? → A la playa.
+What did they see while they were swimming? => Some dolphins | ¿Qué vieron mientras nadaban? → Unos delfines.
+Why did Ben sleep all weekend? => He was sick. | ¿Por qué Ben durmió todo el fin de semana? → Estaba enfermo.
+Good morning. What's the problem? | Buenos días. ¿Cuál es el problema?
+I don't feel well. I have a headache and a sore throat. | No me siento bien. Tengo dolor de cabeza y me duele la garganta.
+When did it start? | ¿Cuándo empezó?
+Do you have a cough? | ¿Tiene tos?
+OK. Thank you, doctor. | Bien. Gracias, doctor.
+Hi, Ariel! Are you free on Saturday night? | ¡Hola, Ariel! ¿Estás libre el sábado en la noche?
+I think so. Why? | Creo que sí. ¿Por qué?
+At eight. My brother is making pizzas, and we're going to dance. | A las ocho. Mi hermano va a hacer pizzas y vamos a bailar.
+Sounds great. Can I bring something? | Suena genial. ¿Puedo llevar algo?
+Of course! The more, the merrier. | ¡Claro! Mientras más, mejor.
+Hello. Can I help you? | Hola. ¿En qué le puedo ayudar?
+I'm sorry. What did you eat yesterday? | Lo siento. ¿Qué comió ayer?
+I ate seafood at the beach. I think it was the ceviche. | Comí mariscos en la playa. Creo que fue el ceviche.
+No, I don't. But I feel very tired. | No. Pero me siento muy cansada.
+Can I eat normally? | ¿Puedo comer normalmente?
+Hi, Ariel! How was your weekend? | ¡Hola, Ariel! ¿Qué tal tu fin de semana?
+Lucky you! Was it sunny? | ¡Qué suerte! ¿Hizo sol?
+Yes, it was hot. We were swimming when we saw some dolphins! | Sí, hizo calor. ¡Estábamos nadando cuando vimos unos delfines!
+What did you watch? | ¿Qué viste?
+A new comedy. It was funnier than I expected. And you? | Una comedia nueva. Fue más graciosa de lo que esperaba. ¿Y tú?
+# sp07
+Hi. I have a reservation for three nights. My name is Ariel Cáceres. | Hola. Tengo una reserva para tres noches. Me llamo Ariel Cáceres.
+Yes, what's the wifi password? And can I have an extra towel, please? | Sí, ¿cuál es la contraseña del wifi? ¿Y me puede dar una toalla extra, por favor?
+Yes. What do you recommend? | Sí. ¿Qué me recomienda?
+OK, I'd like the chicken with rice, please. Is it spicy? | Bien, quisiera el pollo con arroz, por favor. ¿Es picante?
+No, thanks. Can I have the bill, please? | No, gracias. ¿Me trae la cuenta, por favor?
+Hi. I'd like a ticket to Trujillo, please. | Hola. Quisiera un pasaje a Trujillo, por favor.
+For tomorrow morning. What time does the first bus leave? | Para mañana en la mañana. ¿A qué hora sale el primer bus?
+How much is it? | ¿Cuánto cuesta?
+OK, one ticket, please. Can I pay by card? | Bien, un pasaje, por favor. ¿Puedo pagar con tarjeta?
+# sp08
+I don't feel well. I have a fever and a bad cough. | No me siento bien. Tengo fiebre y mucha tos.
+It started three days ago. | Empezó hace tres días.
+Yes, my throat hurts, and I have a headache. | Sí, me duele la garganta y tengo dolor de cabeza.
+OK. Should I stay home tomorrow? | Bien. ¿Debería quedarme en casa mañana?
+I'd love to! What time does the movie start? | ¡Me encantaría! ¿A qué hora empieza la película?
+I'm sorry, I can't. I'm visiting my grandmother on Sunday. | Lo siento, no puedo. Voy a visitar a mi abuela el domingo.
+Sure. Why don't we have lunch together next week? | Claro. ¿Por qué no almorzamos juntos la próxima semana?
+See you on Friday, then. | Entonces nos vemos el viernes.
+I went to Arequipa with my family. | Fui a Arequipa con mi familia.
+It was great. The weather was sunny and the food was delicious. | Fue genial. Hizo sol y la comida estuvo deliciosa.
+We visited the Santa Catalina Monastery and we tried rocoto relleno. | Visitamos el Monasterio de Santa Catalina y probamos el rocoto relleno.
+Yes, I have. I went there in 2022. It's colder than Arequipa! | Sí. Fui en 2022. ¡Es más frío que Arequipa!
+# rw08
+How did they travel to Arequipa? => By night bus | ¿Cómo viajaron a Arequipa? → En bus de noche.
+What could they see from the room? => The Misti volcano | ¿Qué podían ver desde el cuarto? → El volcán Misti.
+What was the weather like in the evenings? => Cold | ¿Cómo era el clima en las noches? → Frío.
+What did they see in the Colca Canyon? => Condors | ¿Qué vieron en el Cañón del Colca? → Cóndores.
+How does the writer compare Arequipa and Lima? => Arequipa is quieter. | ¿Cómo compara el autor Arequipa y Lima? → Arequipa es más tranquila.
+What time is check out? => 11 a.m. | ¿A qué hora es la salida? → A las 11 a. m.
+Is breakfast included? => Yes, it's in the price of the room. | ¿El desayuno está incluido? → Sí, está en el precio del cuarto.
+Where is the wifi password? => On the key card | ¿Dónde está la contraseña del wifi? → En la tarjeta llave.
+What should you do on your first day? => Rest and drink coca tea | ¿Qué debes hacer el primer día? → Descansar y tomar mate de coca.
+When should you book a tour? => At least one day before | ¿Cuándo debes reservar un tour? → Al menos un día antes.
+Last month I traveled to Arequipa with my sister. | El mes pasado viajé a Arequipa con mi hermana.
+On the first day we went sightseeing in the city center. | El primer día recorrimos el centro de la ciudad.
+We visited the Plaza de Armas and the Santa Catalina Monastery. | Visitamos la Plaza de Armas y el Monasterio de Santa Catalina.
+We saw condors flying over the canyon! | ¡Vimos cóndores volando sobre el cañón!
+On the last day we had lunch at a traditional restaurant. | El último día almorzamos en un restaurante tradicional.
+Welcome to Hotel Sol de Cusco! | ¡Bienvenido al Hotel Sol de Cusco!
+Check in: from 2 p.m. | Ingreso: desde las 2 p. m.
+If you need a late check out, please ask at reception. | Si necesita salir más tarde, pregunte en recepción.
+Breakfast is included in the price of your room. | El desayuno está incluido en el precio de su habitación.
+Wifi: free in all rooms. | Wifi: gratis en todas las habitaciones.
+Last year I visited Cusco with my family. | El año pasado visité Cusco con mi familia.
+The best thing was Machu Picchu. | Lo mejor fue Machu Picchu.
+The hotel was cheap and very clean. | El hotel era barato y muy limpio.
+The food was delicious. | La comida estuvo deliciosa.
+The weather is sunny and warm. | El clima está soleado y templado.
+Tomorrow we are going to visit the desert. | Mañana vamos a visitar el desierto.
+I miss you! | ¡Los extraño!
+Love, Ariel | Con cariño, Ariel
+# rw09
+Why didn't Lucía reply last week? => She was busy with her exams. | ¿Por qué Lucía no respondió la semana pasada? → Estaba ocupada con sus exámenes.
+Who is getting married? => Her brother Pedro | ¿Quién se va a casar? → Su hermano Pedro.
+Where did Pedro and Ana meet? => At a friend's party | ¿Dónde se conocieron Pedro y Ana? → En la fiesta de un amigo.
+Where is the wedding going to be? => At a small hotel near the beach | ¿Dónde va a ser la boda? → En un hotel pequeño cerca de la playa.
+What does Lucía want Carla to do? => Come to the wedding | ¿Qué quiere Lucía que haga Carla? → Que vaya a la boda.
+How many hours should adults sleep? => Seven to eight | ¿Cuántas horas deben dormir los adultos? → De siete a ocho.
+Why are fruit and vegetables better than fast food? => They are healthier and usually cheaper. | ¿Por qué las frutas y verduras son mejores que la comida rápida? → Son más sanas y normalmente más baratas.
+Do you have to go to the gym? => No, walking 30 minutes is enough. | ¿Tienes que ir al gimnasio? → No, caminar 30 minutos es suficiente.
+How many glasses of water should you drink? => Six to eight | ¿Cuántos vasos de agua debes tomar? → De seis a ocho.
+What is the main advice at the end? => Start with one small change. | ¿Cuál es el consejo principal al final? → Empezar con un cambio pequeño.
+How are you? | ¿Cómo estás?
+Sorry I didn't reply to your message last week. | Perdón por no responder tu mensaje la semana pasada.
+But now the semester is over, and I passed all my subjects! | ¡Pero ya terminó el semestre y aprobé todos mis cursos!
+After the ceremony there's a dinner and a party. | Después de la ceremonia hay una cena y una fiesta.
+I hope you can! | ¡Espero que puedas!
+Do you want to feel better and have more energy? | ¿Quieres sentirte mejor y tener más energía?
+Here are five simple tips. | Aquí tienes cinco consejos sencillos.
+They are healthier than fast food, and they are usually cheaper too. | Son más sanas que la comida rápida y, además, normalmente más baratas.
+You don't have to go to the gym. | No tienes que ir al gimnasio.
+People who spend time with friends and family are usually happier. | Las personas que pasan tiempo con amigos y familia suelen ser más felices.
+Hi Carla! | ¡Hola, Carla!
+I had a great weekend. | Tuve un fin de semana genial.
+On Saturday I went to the beach with my cousins. | El sábado fui a la playa con mis primos.
+See you soon, Ariel | Nos vemos pronto, Ariel
+Hi Ana! | ¡Hola, Ana!
+I'd love to come. | Me encantaría ir.
+It's my birthday on Saturday. | El sábado es mi cumpleaños.
+Thanks for the invitation to your birthday party on Saturday. | Gracias por la invitación a tu fiesta de cumpleaños del sábado.
+What time does it start? | ¿A qué hora empieza?
+Can I bring something to drink? | ¿Puedo llevar algo para tomar?
+See you on Saturday! | ¡Nos vemos el sábado!
+I'd love to come! | ¡Me encantaría ir!
+Arequipa is quieter. | Arequipa es más tranquila.
+He was sick. | Estaba enfermo.
+No, walking 30 minutes is enough. | No, caminar 30 minutos es suficiente.
+She was busy with her exams. | Estaba ocupada con sus exámenes.
+Start with one small change. | Empieza con un cambio pequeño.
+The sun is very strong. | El sol es muy fuerte.
+They are healthier and usually cheaper. | Son más sanas y normalmente más baratas.
+Yes, it's in the price of the room. | Sí, está en el precio del cuarto.
 `

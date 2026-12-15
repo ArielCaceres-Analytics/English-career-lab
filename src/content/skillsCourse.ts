@@ -102,6 +102,30 @@ export const listeningCourse: MediaTopicSrc[] = [
     ],
     ejemplo: { enunciado: 'Escuchas: "We\'re gonna launch the dashboard next week, so you should test it on Monday."', pasos: ['gonna launch = van a lanzar (plan).', 'next week = la próxima semana.', 'you should test = deberías probar (consejo).'], resultado: 'Lanzan el dashboard la próxima semana; **te aconsejan probarlo el lunes**.', porque: 'Gonna anuncia el plan y should el consejo.' },
   },
+  {
+    id: 'l09', level: 'A2', title: 'Travel, hotels and restaurants', titleEs: 'Viajes, hoteles y restaurantes',
+    dialogues: L('d66, d67, d70, d71'),
+    porque: 'En un viaje escuchas a recepcionistas, mozos y vendedores que hablan rápido y dan datos: horas, precios, números de habitación. Si los entiendes a la primera, viajas tranquilo.',
+    antes: ['Captar horas, precios y números en una recepción o un terminal.', 'Entender lo que te recomienda un mozo.', 'Entender un pronóstico del clima.'],
+    pista: 'Antes de escuchar, lee las preguntas: te dicen qué dato buscar (una hora, un precio, un lugar).',
+    fichas: [
+      { grupo: 'Lo que vas a oír', titulo: 'Horas, precios y lugares', resumen: 'Los datos que más se piden en un viaje.', para: 'Anotar lo importante sin entender cada palabra.', estructura: 'Breakfast is **from 7 to 10**. · Check out is **at 12 noon**.\nIt\'s **90 soles**. · Your room is **305** (three-oh-five).\nThe elevator is **on the right**. · Platform **6**.', ojo: 'Los números de habitación se leen por partes: 305 = "three-oh-five".', ejemplos: ['What time is check out? — Check out is at 12 noon.'] },
+      { grupo: 'Cómo escuchar', titulo: 'Ofrecimientos y recomendaciones', resumen: 'Frases fijas del personal de servicio.', para: 'Responder rápido a un mozo o recepcionista.', estructura: 'How can I help you? · Are you ready to order?\nThe fish is very good today. · And to drink?\nEnjoy your stay! · Here\'s your ticket.', ojo: 'And to drink? es una pregunta aunque no tenga verbo: responde con lo que quieres tomar.', ejemplos: ['Are you ready to order? — Almost. What do you recommend?'] },
+    ],
+    ejemplo: { enunciado: 'Escuchas en el terminal: "There\'s one at 4 p.m. and another one at 9 p.m. The night bus is cheaper."', pasos: ['Idea general: hay dos buses.', 'Datos: **4 p.m.** y **9 p.m.**', 'Comparativo: **cheaper** = más barato → el de la noche.'], resultado: 'Hay buses a las 4 p. m. y a las 9 p. m.; **el de la noche es más barato**.', porque: 'Primero la idea general y luego los datos; el comparativo te dice cuál conviene.' },
+  },
+  {
+    id: 'l10', level: 'A2', title: 'Health, invitations and weekends', titleEs: 'Salud, invitaciones y fines de semana',
+    dialogues: L('d68, d69, d72, d73'),
+    porque: 'Entender a un médico o farmacéutico, una invitación o lo que te cuenta un amigo de su fin de semana son situaciones reales donde no puedes pedir que te escriban todo.',
+    antes: ['Entender síntomas y consejos de un médico.', 'Captar el día, la hora y el lugar de una invitación.', 'Seguir una historia en pasado (simple y continuo).'],
+    pista: 'En consejos busca should / shouldn\'t; en invitaciones, Would you like…? y la hora; en historias, el orden de los hechos.',
+    fichas: [
+      { grupo: 'Lo que vas a oír', titulo: 'En el médico y la farmacia', resumen: 'Preguntas y consejos de salud.', para: 'Entender qué hacer cuando estás enfermo.', estructura: 'What\'s the problem? · When did it start?\nYou should rest. · You shouldn\'t go to work.\nTake this medicine **three times a day**, **after meals**.', ojo: 'three times a day = tres veces al día; every eight hours = cada ocho horas.', ejemplos: ['You should rest and drink a lot of water.'] },
+      { grupo: 'Cómo escuchar', titulo: 'Historias en pasado', resumen: 'El pasado continuo da el fondo; el pasado simple, lo que pasó.', para: 'Seguir lo que te cuenta un amigo.', estructura: 'On Saturday I **went** to the beach.\nWe **were swimming** when we **saw** some dolphins!\nI **was** sick, so I **slept** all weekend.', ojo: 'Los pasados irregulares suenan muy distintos: saw (see), went (go), slept (sleep).', ejemplos: ['How was your weekend? — It was great!'] },
+    ],
+    ejemplo: { enunciado: 'Escuchas: "It\'s my birthday, and I\'m having a party at my house. Would you like to come? … At eight."', pasos: ['Motivo: **birthday**.', 'Lugar: **at my house**.', 'Hora: **at eight**.'], resultado: 'Fiesta de cumpleaños en su casa, **a las 8**.', porque: 'En una invitación siempre busca motivo, lugar y hora.' },
+  },
 ]
 
 export const speakingCourse: MediaTopicSrc[] = [
@@ -176,6 +200,30 @@ export const speakingCourse: MediaTopicSrc[] = [
       { grupo: 'Las frases', titulo: 'Dar consejos', resumen: 'Should + verbo base.', para: 'Ayudar a un compañero.', estructura: 'You should check the data first.\nMaybe you could…\nI think it\'s a good idea to…', ojo: 'Maybe you could… suena más suave que You should.', ejemplos: ['You should add a filter for the year.'] },
     ],
     ejemplo: { enunciado: 'Te invitan a una reunión el martes a las 9, pero no puedes.', pasos: ['Agradece y rechaza: Thanks, but I\'m sorry, I can\'t make it.', 'Propón: How about Wednesday at 9?', 'Cierra: Let me know.'], resultado: 'Thanks for the invitation, but I\'m sorry, I can\'t make it on Tuesday. How about Wednesday at 9? Let me know.', porque: 'Rechazar con una alternativa mantiene la cortesía.' },
+  },
+  {
+    id: 'sp07', level: 'A2', title: 'Travel and eating out', titleEs: 'Viajar y comer fuera',
+    speaking: L('s22, s23, s27'),
+    porque: 'Registrarte en un hotel, pedir comida y comprar un pasaje son las conversaciones que sí o sí tendrás en un viaje. Si las practicas en voz alta, el día del viaje te salen solas.',
+    antes: ['Registrarte en un hotel y pedir lo que necesitas.', 'Pedir comida con I\'d like y pedir la cuenta.', 'Comprar un pasaje y preguntar horas y precios.'],
+    pista: 'Para pedir con cortesía: I\'d like… / Can I have…? / Could you…? Evita I want…',
+    fichas: [
+      { grupo: 'Las frases', titulo: 'Pedir con cortesía', resumen: 'I\'d like, Can I have, Could you.', para: 'Hoteles, restaurantes y terminales.', estructura: 'I\'d like a ticket to Trujillo, please.\nCan I have the bill, please?\nCould you call a taxi for me?', ojo: 'I want… suena brusco al pedir un servicio; I\'d like… es lo normal.', ejemplos: ['I\'d like the chicken with rice, please.'] },
+      { grupo: 'Las frases', titulo: 'Preguntar datos', resumen: 'What time…? How much…? How long…?', para: 'Conseguir la información que necesitas.', estructura: 'What time is breakfast? · What time does the bus leave?\nHow much is it? · How long is the trip?\nWhat\'s the wifi password?', ojo: 'What time **does** the bus **leave**? (does + verbo base).', ejemplos: ['How much is it? — It\'s 70 soles.'] },
+    ],
+    ejemplo: { enunciado: 'En la recepción: pide una toalla extra y la contraseña del wifi.', pasos: ['Pedido → **Can I have** an extra towel, please?', 'Dato → **What\'s** the wifi password?', 'Cierra con Thank you.'], resultado: 'Can I have an extra towel, please? And what\'s the wifi password? Thank you!', porque: 'Can I have…? para pedir y What\'s…? para un dato.' },
+  },
+  {
+    id: 'sp08', level: 'A2', title: 'Health, invitations and stories', titleEs: 'Salud, invitaciones e historias',
+    speaking: L('s24, s25, s26'),
+    porque: 'Explicar qué te duele, aceptar o rechazar una invitación sin ser descortés y contar un viaje son conversaciones de todos los días con amigos, familia y en el examen oral.',
+    antes: ['Explicar síntomas al médico.', 'Invitar, aceptar y rechazar con una excusa.', 'Contar un viaje con pasado simple y present perfect.'],
+    pista: 'Rechazar con cortesía: I\'m sorry, I can\'t + excusa. Experiencia sin fecha → I have been…; con fecha → I went…',
+    fichas: [
+      { grupo: 'Las frases', titulo: 'Invitar, aceptar, rechazar', resumen: 'Would you like to…? / I\'d love to! / I\'m sorry, I can\'t.', para: 'Hacer planes con amigos.', estructura: 'Would you like to go to the cinema?\nI\'d love to! / Sounds great!\nI\'m sorry, I can\'t. I\'m visiting my grandmother.\nWhy don\'t we… next week?', ojo: 'Si rechazas, da una excusa y propone otro plan: suena mucho más amable.', ejemplos: ['I\'m sorry, I can\'t. I\'m busy on Sunday.'] },
+      { grupo: 'Las frases', titulo: 'Contar un viaje', resumen: 'Pasado simple para los hechos; present perfect para la experiencia.', para: 'Responder Where did you go? y Have you ever…?', estructura: 'I **went** to Arequipa with my family.\nThe food **was** delicious.\nHave you ever been to Cusco? — Yes, I **have**. I **went** there in 2022.', ojo: 'Con una fecha (in 2022, last year) vuelve al pasado simple.', ejemplos: ['It was great. The weather was sunny.'] },
+    ],
+    ejemplo: { enunciado: 'Te preguntan "Have you ever been to Cusco?" y sí fuiste el año pasado.', pasos: ['Respuesta corta → **Yes, I have.**', 'Con fecha → **I went there last year.**', 'Agrega un detalle con comparativo.'], resultado: 'Yes, I have. I went there last year. It\'s colder than Lima, but it\'s beautiful.', porque: 'Present perfect para la experiencia y pasado simple en cuanto das la fecha.' },
   },
 ]
 
@@ -263,5 +311,29 @@ export const readWriteCourse: MediaTopicSrc[] = [
       { grupo: 'Cómo escribir', titulo: 'Un consejo', resumen: 'Should / shouldn\'t + verbo base.', para: 'Ayudar a un compañero por chat.', estructura: 'You should check the data first.\nYou shouldn\'t share raw files with clients.\nI recommend using a template.', ojo: 'Sin "to" después de should.', ejemplos: ['You should ask questions early.'] },
     ],
     ejemplo: { enunciado: 'Escribe tu plan de la próxima semana en 3 oraciones.', pasos: ['Lunes: On Monday I\'m going to clean the data.', 'Miércoles: On Wednesday I\'m going to build the charts.', 'Viernes: I will present the results on Friday.'], resultado: 'On Monday I\'m going to clean the data. On Wednesday I\'m going to build the charts. I will present the results on Friday.', porque: 'Going to para el plan, will para el compromiso final.' },
+  },
+  {
+    id: 'rw08', level: 'A2', title: 'Travel blogs and hotel information', titleEs: 'Blogs de viaje e información de hoteles',
+    readings: L('r27, r29'), writing: L('w20, w21'),
+    porque: 'Antes de viajar lees blogs, reseñas e información de hoteles; después, escribes tu propia reseña. Es lectura real y útil, y practica comparativos, superlativos y el pasado.',
+    antes: ['Entender un relato de viaje en pasado.', 'Encontrar horarios y reglas en un aviso de hotel.', 'Escribir una reseña corta con comparativos y superlativos.'],
+    pista: 'En un aviso, busca palabras clave (check in, breakfast, wifi) y luego el dato que está al lado.',
+    fichas: [
+      { grupo: 'Cómo leer', titulo: 'Avisos e información práctica', resumen: 'Se leen buscando, no de principio a fin.', para: 'Encontrar rápido el dato que necesitas.', estructura: '1. Lee la pregunta: ¿qué dato buscas?\n2. Busca la palabra clave (check out, breakfast).\n3. Lee solo esa línea con atención.', ojo: 'Should / shouldn\'t en un aviso son recomendaciones importantes.', ejemplos: ['Check out: until 11 a.m. — Salida: hasta las 11 a. m.'] },
+      { grupo: 'Cómo escribir', titulo: 'Una reseña de viaje', resumen: 'Dónde fuiste, cómo fue, qué fue lo mejor.', para: 'Contar tu viaje en un blog o una red social.', estructura: 'Last year I visited Cusco.\nIt is **smaller than** Lima, but **more beautiful**.\n**The best** thing was Machu Picchu.\nI **have never seen** a more amazing place.', ojo: 'Con una fecha usa el pasado simple; para la experiencia en general, present perfect.', ejemplos: ['The food was delicious.'] },
+    ],
+    ejemplo: { enunciado: 'Escribe dos oraciones sobre un viaje a Paracas comparándolo con Lima.', pasos: ['Pasado con fecha → **Last summer I went** to Paracas.', 'Comparativo → **quieter than** Lima.', 'Superlativo → **the best** part.'], resultado: 'Last summer I went to Paracas. It is quieter than Lima, and the best part was the boat tour.', porque: 'Pasado para los hechos, comparativo y superlativo para opinar.' },
+  },
+  {
+    id: 'rw09', level: 'A2', title: 'Personal emails and invitations', titleEs: 'Correos personales e invitaciones',
+    readings: L('r28, r30'), writing: L('w18, w19'),
+    porque: 'Escribir a amigos y familia (contar noticias, invitar, responder) es lo que más escribirás en inglés fuera del trabajo, y es una tarea típica de los exámenes A2.',
+    antes: ['Entender un correo personal con noticias e invitación.', 'Entender un texto de consejos.', 'Escribir un correo informal contando tu fin de semana.', 'Escribir una invitación y su respuesta.'],
+    pista: 'Correo informal: Hi + nombre → pregunta amable → noticias → pregunta o invitación → despedida (See you soon, Love).',
+    fichas: [
+      { grupo: 'Cómo escribir', titulo: 'Correo informal', resumen: 'Saludo, noticias y despedida.', para: 'Escribir a amigos y familia.', estructura: 'Hi Carla,\nHow are you? Sorry I didn\'t reply…\nI have some news: …\nLet me know if you can come.\nLove, / See you soon,', ojo: 'En un correo informal puedes usar contracciones (I\'m, didn\'t) y frases cortas.', ejemplos: ['Sorry I didn\'t reply to your message. — Perdón por no responder tu mensaje.'] },
+      { grupo: 'Cómo escribir', titulo: 'Invitar y responder', resumen: 'Qué, cuándo, dónde y la respuesta.', para: 'Invitar a un cumpleaños o una boda.', estructura: 'It\'s my birthday **on Saturday**. I\'m having a party **at my house at 8 p.m.**\nWould you like to come?\n→ Thanks for the invitation! I\'d love to come.\n→ I\'m sorry, I can\'t. I\'m traveling that weekend.', ojo: 'Día con on, hora con at, lugar con at / in.', ejemplos: ['Would you like to come? — ¿Te gustaría venir?'] },
+    ],
+    ejemplo: { enunciado: 'Responde a la invitación de boda de Lucía (r28): aceptas y preguntas qué regalo les gustaría.', pasos: ['Agradece → **Thanks for the invitation!**', 'Acepta → **I\'d love to come.**', 'Pregunta → **What gift would they like?**'], resultado: 'Hi Lucía! Thanks for the invitation! I\'d love to come. What gift would Pedro and Ana like? Love, Carla', porque: 'Agradecer, responder y preguntar: tres oraciones cortas bastan.' },
   },
 ]
