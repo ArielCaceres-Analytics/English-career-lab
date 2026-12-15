@@ -76,10 +76,12 @@ describe('Ruta de aprendizaje A1, A2 y B1', () => {
     expect(noListening.ready).toBe(false)
   })
 
-  it('el diagnóstico recomienda la primera unidad A1 con errores', () => {
+  it('el diagnóstico recomienda la primera unidad con errores (A1 → A2 → B1)', () => {
     const units = ROUTE.map((u) => u.id)
     const a = (unit: string, correct: boolean) => ({ level: 'A1' as const, skill: 'grammar' as const, correct, unit })
     expect(scoreDiagnostic([a('a1-1', true), a('a1-2', true), a('a1-3', false), a('a1-5', false)], units).startUnit).toBe('a1-3')
-    expect(scoreDiagnostic([a('a1-1', true), a('a1-6', true)], units).startUnit).toBe('a2')
+    expect(scoreDiagnostic([a('a1-1', true), a('a1-6', true), a('a2-3', false), a('b1-1', false)], units).startUnit).toBe('a2-3')
+    expect(scoreDiagnostic([a('a1-1', true), a('a2-1', true), a('b1-2', false)], units).startUnit).toBe('b1-2')
+    expect(scoreDiagnostic([a('a1-1', true), a('a2-1', true), a('b1-5', true)], units).startUnit).toBe('b2')
   })
 })
